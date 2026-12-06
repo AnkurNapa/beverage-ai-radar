@@ -10791,5 +10791,566 @@
   ],
   "first_seen": "2026-11-18",
   "last_seen": "2026-02-03"
+ },
+ {
+  "name": "Jaco Fourie",
+  "role": "Founder, Vinalytics",
+  "company": "Vinalytics",
+  "location": "Paarl, South Africa",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "winery sales data consolidation and business intelligence",
+  "ai_maturity": "shipping",
+  "short_description": "Founder of Vinalytics, a Paarl based cloud platform that consolidates South African winery sales data from tasting rooms, e-shops, exports and loyalty clubs into benchmarking and stock analysis. He previously spent eight years on market analysis for Concha y Toro's Africa and Middle East branch. Sources describe analytics and forecasting but do not mention AI or machine learning.",
+  "source_urls": [
+   "https://www.wineland.co.za/revolutionise-your-winery-data",
+   "https://vinalytics.co.za"
+  ],
+  "first_seen": "2023-07-31",
+  "last_seen": "2023-07-31"
+ },
+ {
+  "name": "Mauritz van Nieuwenhuizen",
+  "role": "Analytics and Insights Manager, Distell",
+  "company": "Distell",
+  "company_is_current": null,
+  "location": "South Africa",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey",
+   "wine"
+  ],
+  "ai_use_case": "self-service supply chain analytics on Tableau",
+  "ai_maturity": "shipping",
+  "short_description": "Named as Analytics and Insights Manager at Distell, the South African wine, spirits and cider group, in a Feb 2023 ITWeb article and a Keyrus case study. He worked on a Tableau Server supply chain analytics build with Keyrus that includes what-if scenarios and trend tracking and improved SAP data quality. Sources do not mention AI or machine learning. Distell was acquired by Heineken in 2023, so the role may be past tense.",
+  "source_urls": [
+   "https://www.itweb.co.za/article/distell-future-proofs-operations-through-fully-automated-self-service-analytics/VgZeyqJlQBB7djX9",
+   "https://keyrus.com/za/en/insights/distell-futureproofs-its-operations-through-fully-automated-self-service"
+  ],
+  "first_seen": "2023-02-16",
+  "last_seen": "2023-02-16"
+ },
+ {
+  "name": "Ori Fingerer",
+  "role": "Co-founder and VP Business Development, WeissBeerger",
+  "company": "WeissBeerger (acquired by AB InBev)",
+  "company_is_current": null,
+  "location": "Tel Aviv, Israel",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "smart tap beer consumption analytics",
+  "ai_maturity": "shipping",
+  "short_description": "Co-founder of WeissBeerger, the Tel Aviv startup whose tap sensors and cloud analytics track beer consumption and give pubs and brewers recommendations on waste and marketing. AB InBev acquired it in 2018 and it was expected to become the brewer's Israel R&D centre. Sources describe analytics, not AI. They do not say whether he is still there.",
+  "source_urls": [
+   "https://archive.israel21c.org/meet-the-google-analytics-of-beer/",
+   "https://www.calcalistech.com/ctech/articles/0,7340,L-3730487,00.html"
+  ],
+  "first_seen": "2013-09-12",
+  "last_seen": "2018-01-26"
+ },
+ {
+  "name": "Omer Agiv",
+  "role": "CEO, WeissBeerger",
+  "company": "WeissBeerger (acquired by AB InBev)",
+  "company_is_current": null,
+  "location": "Israel",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "smart tap beer consumption analytics",
+  "ai_maturity": "shipping",
+  "short_description": "Named as CEO of WeissBeerger in 2013 and 2015 coverage. The company's tap sensors and cloud platform track pours, free drinks and beer temperature for bars and breweries. AB InBev acquired the company in 2018. Sources do not say whether he remains in post.",
+  "source_urls": [
+   "https://archive.israel21c.org/meet-the-google-analytics-of-beer/",
+   "https://en.globes.co.il/en/article-israeli-beer-analytics-startup-raises-4-million-1001071057"
+  ],
+  "first_seen": "2013-09-12",
+  "last_seen": "2015-10-01"
+ },
+ {
+  "name": "Yishai Netzer",
+  "role": "Researcher in applied vine physiology and irrigation, Ariel University and Eastern R&D Center",
+  "company": "Ariel University",
+  "company_is_current": null,
+  "location": "Israel",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "sensor and AI based stem water potential for wine grape irrigation",
+  "ai_maturity": "research",
+  "short_description": "Described in 2021 as an agronomy PhD at Ariel University and the Eastern R&D Center who ran a Sauvignon Blanc irrigation trial in which SupPlant's AI driven sensors predicted midday stem water potential with about 90 percent accuracy versus a pressure chamber. Co-author of a 2022 Computers and Electronics in Agriculture paper on grapevine stem water potential estimation by sensor fusion.",
+  "source_urls": [
+   "https://wineindustryadvisor.com/2021/11/03/supplants-plant-sensors-replace-grape-pressure-chamber",
+   "https://doi.org/10.1016/j.compag.2022.107016"
+  ],
+  "first_seen": "2021-11-03",
+  "last_seen": "2021-11-03"
+ },
+ {
+  "name": "Noa Ohana-Levi",
+  "role": "Data scientist and lead author, grapevine water stress research",
+  "company": "Not stated in sources",
+  "company_is_current": null,
+  "location": "Israel",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning estimation of grapevine stem water potential",
+  "ai_maturity": "research",
+  "short_description": "Named as the data scientist on the 2021 SupPlant and Eastern R&D Center Sauvignon Blanc experiment. First author of a 2022 paper on grapevine stem water potential estimation by sensor fusion and of a 2023 paper linking stem water potential to yield and red wine quality. Affiliation is not stated in the sources read.",
+  "source_urls": [
+   "https://wineindustryadvisor.com/2021/11/03/supplants-plant-sensors-replace-grape-pressure-chamber",
+   "https://doi.org/10.1016/j.compag.2022.107016"
+  ],
+  "first_seen": "2021-11-03",
+  "last_seen": "2021-11-03"
+ },
+ {
+  "name": "Srdjan Tadic",
+  "role": "CTO, Atfield Technologies",
+  "company": "Atfield Technologies",
+  "company_is_current": true,
+  "location": "Becej, Serbia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "vineyard micro-climate and disease prediction models",
+  "ai_maturity": "shipping",
+  "short_description": "Srdjan Tadic is CTO of Atfield Technologies, the Serbian company behind the WineSense vineyard platform. WineSense combines sensors, weather intelligence and predictive analytics. Its micro-climate and disease prediction models were validated in EIT Food Test Farms in Northern Spain. Atfield reports supporting more than 150 wineries in 10 countries including Romania and Czechia.",
+  "source_urls": [
+   "https://www.eitfood.eu/impact-stories/atfield-technologies-real-time-vineyard-intelligence-for-resilient-agriculture",
+   "https://www.eit.europa.eu/node/22199"
+  ],
+  "last_seen": "2026-08-13"
+ },
+ {
+  "name": "Tobias Zollo",
+  "role": "Technical Director and Master Brewer, Bayerische Staatsbrauerei Weihenstephan",
+  "company": "Bayerische Staatsbrauerei Weihenstephan",
+  "company_is_current": true,
+  "location": "Freising, Germany",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "predictive maintenance from plant sensor data",
+  "ai_maturity": "pilot",
+  "short_description": "First master brewer and operations manager at Weihenstephan brewery. In a September 2024 SRF report he describes AI that scans sensor data from the new fermentation and storage cellar and raises an alarm when a valve opens slower than normal, so it can be repaired before it fails. The same report says an AI for recipe suggestions is planned for the future.",
+  "source_urls": [
+   "https://www.srf.ch/wissen/kuenstliche-intelligenz/bierbrauereien-hopfen-und-malz-ki-erhalt-s",
+   "https://www.about-drinks.com/hopfen-mit-herkunft-tobias-zollo-ueber-die-auswahlstrategie-von-weihenstephan/"
+  ],
+  "last_seen": "2024-09-27"
+ },
+ {
+  "name": "Kai Voss-Fels",
+  "role": "Professor and Head of Plant Breeding, Hochschule Geisenheim University",
+  "company": "Hochschule Geisenheim University",
+  "company_is_current": true,
+  "location": "Geisenheim, Germany",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "genomic and hyperspectral prediction for grapevine breeding",
+  "ai_maturity": "research",
+  "short_description": "Leads the Department of Plant Breeding at Geisenheim. At the GBG 2026 grapevine symposium he gave an oral talk on prediction-based approaches (genomic and phenomic prediction) for grapevine improvement. He is also senior author of a poster using hyperspectral reflectance with PLSR to predict cluster architecture and juice traits. The pages do not name machine learning as such.",
+  "source_urls": [
+   "https://ives-openscience.eu/63458/",
+   "https://ives-openscience.eu/64348/"
+  ],
+  "last_seen": "2026-06-22"
+ },
+ {
+  "name": "Satoru Shimofuji",
+  "role": "Researcher, Kochi Prefecture Industrial Technology Center",
+  "company": "Kochi Prefecture Industrial Technology Center",
+  "company_is_current": null,
+  "location": "Kochi, Japan",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning on sake quality and fermentation data",
+  "ai_maturity": "research",
+  "short_description": "Lead author of two Japan Journal of Food Engineering papers applying machine learning to sake. The 2020 paper used random forest and other methods on 173 commercial sake samples to relate physicochemical features to overall evaluation. The 2021 paper predicted sake component values from e-nose and e-tongue data. Affiliation is as printed on the papers.",
+  "source_urls": [
+   "https://www.jstage.jst.go.jp/article/jsfe/21/1/21_19560/_article/-char/en",
+   "https://www.jstage.jst.go.jp/article/jsfe/22/1/22_20577/_article/-char/en"
+  ],
+  "last_seen": "2021-03-15",
+  "first_seen": "2020-03-15"
+ },
+ {
+  "name": "Soichi Sakashita",
+  "role": "Sapporo Breweries (title not stated)",
+  "company": "Sapporo Breweries",
+  "company_is_current": null,
+  "location": "Japan",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "AI recipe generation for new alcoholic drinks",
+  "ai_maturity": "shipping",
+  "short_description": "Quoted as speaking for Sapporo Breweries on the AI system it built with IBM Japan to speed new product development. He said it can theoretically produce over one trillion combinations and could double the speed of the testing cycle. Sources print no job title. The role may be past tense.",
+  "source_urls": [
+   "https://kr-asia.com/sapporo-taps-ai-to-quench-japans-thirst-for-cocktails-in-a-can",
+   "https://technology.inquirer.net/121986/sapporo-drink-ai-helps-make-new-flavors/amp"
+  ],
+  "last_seen": "2023-03-14",
+  "first_seen": "2023-03-14"
+ },
+ {
+  "name": "Joong Sul Bae",
+  "role": "CEO, Beonam Brewery and co-founder, Chunpoong Brewery",
+  "company": "Beonam Brewery",
+  "company_is_current": null,
+  "location": "Jangsu, Jeollabuk-do, Korea",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "AI fermentation control from century of brewing data",
+  "ai_maturity": "pilot",
+  "short_description": "Third-generation owner of Beonam Brewery (since 1919) and co-founder of Chunpoong Brewery. His brewery's process data feeds Chunpoong's Makgeolli Brewing Technology System, which uses IoT sensors and AI to control makgeolli fermentation. Both sources are lifestyle and trade pieces, so maturity is as described there.",
+  "source_urls": [
+   "https://www.epicureasia.com/?p=39081",
+   "https://thesoulofseoul.net/chunpoong-brewery-makgeolli-seoul/"
+  ],
+  "last_seen": "2025-03-07",
+  "first_seen": "2025-03-07"
+ },
+ {
+  "name": "Dan Strengier",
+  "role": "Co-Founder and Chief Technology Officer, InnoVint",
+  "company": "InnoVint",
+  "company_is_current": true,
+  "location": "USA",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai work orders and lab data capture for wineries",
+  "ai_maturity": "shipping",
+  "short_description": "Co-founder and CTO of InnoVint, a winery software platform. Wine Industry Advisor (June and October 2026) describes InnoVint's AI features launched in early 2026: photo import of handwritten notes and lab results, plain language reports and voice or text work order creation. He is quoted in the October piece on ingesting analysis data into structured records.",
+  "source_urls": [
+   "https://www.innovint.us/team/",
+   "https://wineindustryadvisor.com/2026/10/26/winery-business-decision-making-empowered-by-ai-data-capture/"
+  ],
+  "last_seen": "2026-10-26"
+ },
+ {
+  "name": "Richard Yau",
+  "role": "CEO and co-founder, Bright Cellars",
+  "company": "Bright Cellars",
+  "company_is_current": null,
+  "location": "Milwaukee, USA",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning wine matching for a subscription club",
+  "ai_maturity": "shipping",
+  "short_description": "MIT alumnus who is CEO of Bright Cellars, a wine club in Milwaukee. MIT News (2015) says member ratings feed a machine learning algorithm that improves wine matches. A 2017 Journal Sentinel piece reprinted by Machine Learning Times describes its data clusters and custom wines. Both sources are dated, so his current role is unconfirmed.",
+  "source_urls": [
+   "https://news.mit.edu/index.php/2015/alumni-wine-matching-startup-bright-cellars-0903",
+   "https://www.predictiveanalyticsworld.com/machinelearningtimes/analytics-make-bright-cellars-pandora-wine-clubs/8776/"
+  ],
+  "last_seen": "2017-07-13"
+ },
+ {
+  "name": "Joe Laurendi",
+  "role": "CTO and co-founder, Bright Cellars",
+  "company": "Bright Cellars",
+  "company_is_current": null,
+  "location": "Milwaukee, USA",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning wine matching for a subscription club",
+  "ai_maturity": "shipping",
+  "short_description": "MIT mathematics and computer science graduate who is CTO of Bright Cellars, a Milwaukee wine club. MIT News (2015) describes the machine learning algorithm that learns from member ratings. A 2017 Machine Learning Times reprint names him as co-founder. Both sources are dated, so his current role is unconfirmed.",
+  "source_urls": [
+   "https://news.mit.edu/index.php/2015/alumni-wine-matching-startup-bright-cellars-0903",
+   "https://www.predictiveanalyticsworld.com/machinelearningtimes/analytics-make-bright-cellars-pandora-wine-clubs/8776/"
+  ],
+  "last_seen": "2017-07-13"
+ },
+ {
+  "name": "Martin Janousek",
+  "role": "Co-founder and material scientist, Bespoken Spirits",
+  "company": "Bespoken Spirits",
+  "company_is_current": null,
+  "location": "Silicon Valley, USA",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "machine learning guided accelerated spirit maturation",
+  "ai_maturity": "pilot",
+  "short_description": "Co-founder of Bespoken Spirits, a Silicon Valley company. TechCrunch (October 2020) reports its ACTivation process combines accelerated whiskey aging with a machine learning approach fed by process data and tasting panel notes. Decanter quotes him as co-founder and material scientist. Current role is unconfirmed after 2020.",
+  "source_urls": [
+   "https://techcrunch.com/2020/10/07/bespoken-spirits-raises-2-6m-in-seed-funding-to-combine-machine-learning-and-accelerated-whiskey-aging",
+   "https://www.decanter.com/wine-news/barrel-aged-spirits-days-bespoken-446106/"
+  ],
+  "last_seen": "2020-10-07"
+ },
+ {
+  "name": "Andrew Sussman",
+  "role": "Co-Founder and Chief Technology Officer, Preferabli",
+  "company": "Preferabli",
+  "company_is_current": null,
+  "location": "USA",
+  "linkedin": null,
+  "vertical": "multiple",
+  "verticals": [
+   "wine",
+   "whiskey",
+   "beer"
+  ],
+  "ai_use_case": "taste preference recommendation engine for wine and spirits retailers",
+  "ai_maturity": "shipping",
+  "short_description": "Co-founder and CTO of Preferabli, which sells product discovery and recommendation software to wine and spirits retailers. A Grocery Impact 2023 speaker page lists his session on generative AI for wine, spirits and food sales. CDO Magazine (September 2023) describes the preference engine as curating on over 500 attributes. Neither source states a later role.",
+  "source_urls": [
+   "https://events.progressivegrocer.com/groceryimpact/speaker/957873/andrew-sussman",
+   "https://www.cdomagazine.tech/digital-transformation/video-preferabli-co-founder-and-cto-we-curate-products-based-on-over-500-attributes"
+  ],
+  "last_seen": "2023-09-21"
+ },
+ {
+  "name": "Devin Nagy",
+  "role": "Director of Emerging Technology and Platforms, Diageo North America",
+  "company": "Diageo",
+  "company_is_current": null,
+  "location": "USA",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "whiskey flavour matching platform and generative AI marketing",
+  "ai_maturity": "pilot",
+  "short_description": "Leads digital innovation and emerging technology at Diageo North America per an Advertising Week 2023 speaker page. Fortune (February 2024) credits him with Diageo's What's Your Whiskey flavour matching platform and generative AI experiments on packaging. Current role is unconfirmed after 2024.",
+  "source_urls": [
+   "https://fortune.com/2024/02/08/ai-make-business-better-liquor-industry/",
+   "https://archive.advertisingweek.com/events/ny/2023/speakers/?id=21141"
+  ],
+  "last_seen": "2024-02-08"
+ },
+ {
+  "name": "Tim Alexander",
+  "role": "Operations Technology Manager, Deschutes Brewery",
+  "company": "Deschutes Brewery",
+  "company_is_current": null,
+  "location": "USA",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "predictive fermentation analytics and machine learning",
+  "ai_maturity": "shipping",
+  "short_description": "Operations technology manager at Deschutes Brewery who has driven its digital transformation. Smart Industry (June 2018) quotes him on predictive analytics that forecast fermentation sampling points and added about 4 percent capacity. The 2020 OSIsoft PI World session page lists him on predictive models that delayed a chiller purchase. Current role is unconfirmed.",
+  "source_urls": [
+   "https://smartindustry.com/articles/2018/a-digital-approach-to-an-ancient-craft",
+   "https://www.aveva.com/en/perspectives/presentations/2020/deschutes-brewery-uses-predictive-analytics-to-delay-glycol-capacity-expansion/"
+  ],
+  "last_seen": "2018-06-01"
+ },
+ {
+  "name": "Kate Whitney",
+  "role": "Chief Digital and Technology Officer, Treasury Wine Estates",
+  "company": "Treasury Wine Estates",
+  "company_is_current": true,
+  "location": "Melbourne, Australia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai agents over consumer data for wine marketing",
+  "ai_maturity": "pilot",
+  "short_description": "Leads the digital, data and technology functions globally at Treasury Wine Estates, which she joined in January 2023. A July 2025 Mi3 feature describes her Consumer HQ portal that gives Penfolds marketers self-service research data. The Penfolds CMO says the team can now use AI agents to access it.",
+  "source_urls": [
+   "https://www.tweglobal.com/about/executive-leadership-team/kate-whitney",
+   "https://www.mi-3.com.au/cmo-awards/14-07-2025/brand-funnels-demand-power-what-treasury-wine-estates-tech-and-marketing-chiefs-are"
+  ],
+  "first_seen": "2025-07-14",
+  "last_seen": "2025-07-14"
+ },
+ {
+  "name": "Robb Simpson",
+  "role": "Executive General Manager, Digital and Technology, LION",
+  "company": "LION",
+  "company_is_current": true,
+  "location": "Australia",
+  "linkedin": null,
+  "vertical": "multiple",
+  "verticals": [
+   "beer",
+   "whiskey",
+   "wine"
+  ],
+  "ai_use_case": "demand forecasting and enterprise generative ai rollout",
+  "ai_maturity": "shipping",
+  "short_description": "Executive General Manager of Digital and Technology at LION, the Australian and New Zealand brewer. In April 2026 he was quoted on LION's OpenAI collaboration, with ChatGPT Enterprise rolled out to about 2,500 staff and used for demand forecasting across beer, pre-mixed drinks, wine and spirits.",
+  "source_urls": [
+   "https://www.itnews.com.au/news/lion-to-embed-ai-across-its-operations-625407",
+   "https://itbrief.com.au/story/lion-openai-deploy-chatgpt-enterprise-across-business"
+  ],
+  "first_seen": "2026-04-28",
+  "last_seen": "2026-04-28"
+ },
+ {
+  "name": "Jacob Manning",
+  "role": "Co-founder and CEO, Winely",
+  "company": "Winely",
+  "company_is_current": null,
+  "location": "Dunedin, New Zealand",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "real-time ai fermentation analysis with iot sensors",
+  "ai_maturity": "shipping",
+  "short_description": "Co-founder and CEO of Winely, a Dunedin startup that gives winemakers real-time fermentation analysis using IoT sensors, AI and cloud software. In October 2020 the company closed a 2 million dollar seed round. A later Starter Story interview, undated, mentions a Series A round.",
+  "source_urls": [
+   "https://nzbusiness.co.nz/finance/kiwi-wine-tech-startup-raises-2-million",
+   "https://www.starterstory.com/stories/winely"
+  ],
+  "first_seen": "2020-10-29",
+  "last_seen": "2020-10-29"
+ },
+ {
+  "name": "Pauline Paterson",
+  "role": "Global Business Solutions Manager, Pernod Ricard",
+  "company": "Pernod Ricard",
+  "company_is_current": null,
+  "location": "Australia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai production scheduling on wine lines",
+  "ai_maturity": "shipping",
+  "short_description": "Quoted in July 2017 as Pernod Ricard global business solutions manager saying the company uses Ailytic's AI scheduling mainly on production lines to find the most efficient way to run changeovers, bottle counts and wine order. Role is as stated in 2017.",
+  "source_urls": [
+   "https://www.foodnavigator.com/Article/2017/07/26/Aussie-wine-firms-turn-to-AI-to-streamline-manufacturing/",
+   "https://www.foodprocessing.com.au/content/processing/article/machine-use-optimisation-in-australian-wineries-223724255"
+  ],
+  "first_seen": "2017-07-26",
+  "last_seen": "2017-07-26"
+ },
+ {
+  "name": "Eduardo Martinez Corveira",
+  "role": "Supply Chain Director, Mahou San Miguel",
+  "company": "Mahou San Miguel",
+  "company_is_current": null,
+  "location": "Madrid, Spain",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "machine learning in brewer supply chain",
+  "ai_maturity": "pilot",
+  "short_description": "Supply Chain director at Mahou San Miguel since March 2023, previously 14 years at Danone and corporate supply chain director at Natra. In a May 2023 Alimarket interview titled 'Los proyectos de Machine Learning son complejos y requieren de un aprendizaje continuo' he discussed adopting machine learning in the brewer's supply chain. Role is as of 2023 sources, so current status is unconfirmed.",
+  "source_urls": [
+   "https://www.alimarket.es/logistica/noticia/371515/eduardo-martinez--mahou-san-miguel----los-proyectos-de-machine-learning-son-complejos-y-requieren-de-un-aprendizaje-continuo-",
+   "https://www.alimarket.es/logistica/noticia/367743/mahou-san-miguel-reorienta-su-direccion-logistica-con-su-ultimo-nombramiento"
+  ],
+  "first_seen": "2023-03-14",
+  "last_seen": "2023-05-23"
+ },
+ {
+  "name": "Nicolas Castrejon",
+  "role": "Director General de Operaciones, Mahou San Miguel",
+  "company": "Mahou San Miguel",
+  "company_is_current": null,
+  "location": "Madrid, Spain",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "predictive AI for plant monitoring and demand forecasting",
+  "ai_maturity": "shipping",
+  "short_description": "Operations director general at Mahou San Miguel. At an April 2025 Wake Up, Spain! event he said predictive AI monitors processes to avoid supply interruptions and forecasts demand with higher accuracy than the sales team, reducing obsolete stock. In a 2020 Alimarket article, then as Industrial Director, he wrote about real-time data and operational intelligence for more predictive plants.",
+  "source_urls": [
+   "https://elespanol.com/eventos/2025/wake-up-spain/20250403/castrejon-mahou-san-miguel-fabricas-eeuu-aranceles-impactan-menor-medida/1003743696758_0.html",
+   "https://www.alimarket.es/alimentacion/noticia/311334/las-personas--la-verdadera-revolucion-de-la-industria-4-0"
+  ],
+  "first_seen": "2020-03-17",
+  "last_seen": "2025-04-03"
+ },
+ {
+  "name": "Yeqi Huang",
+  "role": "Researcher, School of Informatics, University of Edinburgh",
+  "company": "University of Edinburgh",
+  "location": "Edinburgh, United Kingdom",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "carbon footprint calculator for single malt scotch production",
+  "ai_maturity": "shipping",
+  "short_description": "Co-author with Heriot-Watt's Shiwen Zhuang and Annie Hill and Edinburgh's Luo Mai of a free web-based carbon footprint calculator for single malt Scotch whisky, branded AI4Whisky. The Journal of the Institute of Brewing paper tests it on a simulated 3,000 LPA batch distillery. The sources give no job title beyond the School of Informatics affiliation.",
+  "source_urls": [
+   "https://jib.cibd.org.uk/index.php/jib/article/view/77",
+   "https://www.brewersjournal.info/why-data-and-ai-are-key-to-realising-brewings-decarbonisation-targets/"
+  ],
+  "first_seen": "2025-08-19",
+  "last_seen": "2026-07-14",
+  "company_is_current": null
+ },
+ {
+  "name": "Ketao Zhang",
+  "role": "Senior Lecturer in Robotics, Queen Mary University of London",
+  "company": "Queen Mary University of London",
+  "company_is_current": null,
+  "location": "London, United Kingdom",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai robotic grape harvesting and ripeness sensing",
+  "ai_maturity": "pilot",
+  "short_description": "Co-leads with Lei Su a Queen Mary project with Extend Robotics and Saffron Grange vineyard on an AI-powered robotic grape picker that judges ripeness with sensors and picks with pressure-sensitive fingers. His part covers cloud-connected AI components and robotic manipulation. Roles are as stated in the 2024 sources.",
+  "source_urls": [
+   "https://www.qmul.ac.uk/news/latest-news/2024/se/bringing-robotics-into-wine-making.html",
+   "https://www.seresearch.qmul.ac.uk/news/4825/queen-mary-researchers-pioneer-advanced-ai-and-robotics-to-transform-vineyard-harvests/"
+  ],
+  "first_seen": "2024-02-06",
+  "last_seen": "2024-10-25"
  }
 ]

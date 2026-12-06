@@ -898,5 +898,57 @@
     "vertical": "food",
     "speaking": false,
     "summary": "Taiwan's international food trade show at Taipei Nangang Exhibition Center, for food and beverage exhibitors and buyers."
+  },
+  {
+    "title": "ProWine São Paulo 2027",
+    "url": "https://www.prowinesaopaulo.com/",
+    "organiser": "Messe Düsseldorf South America",
+    "location": "Expo Center Norte, São Paulo",
+    "country": "Brazil",
+    "mode": "in-person",
+    "start": "2027-10-05",
+    "end": "2027-10-07",
+    "vertical": "wine",
+    "speaking": false,
+    "summary": "Trade fair for wine and spirits producers, importers, distributors and buyers across the Americas, with a forum programme and a spirits hall."
+  },
+  {
+    "title": "Vinexpo Americas 2027",
+    "url": "https://vinexpo-americas.com/newfront",
+    "organiser": "Vinexposium",
+    "location": "Miami",
+    "country": "United States",
+    "mode": "in-person",
+    "start": "2027-05-11",
+    "end": "2027-05-12",
+    "vertical": "wine",
+    "speaking": false,
+    "summary": "Two day wine and spirits trade show in Miami for producers, importers, distributors and retailers selling into the US and Latin America."
+  },
+  {
+    "title": "SITEVI 2027",
+    "url": "https://www.sitevi.com/en/content/infos-pratiques",
+    "organiser": "AgriVitiEvents",
+    "location": "Montpellier Exhibition Centre, Montpellier",
+    "country": "France",
+    "mode": "in-person",
+    "start": "2027-11-30",
+    "end": "2027-12-02",
+    "vertical": "wine",
+    "speaking": false,
+    "summary": "Biennial equipment and technology show for the vine, wine, arboriculture and olive sectors, attended by growers, winemakers and cellar equipment suppliers."
+  },
+  {
+    "title": "World Bulk Wine Exhibition 2027",
+    "url": "https://www.worldbulkwine.com/",
+    "organiser": "Vinexposium",
+    "location": "Amsterdam RAI, Amsterdam",
+    "country": "Netherlands",
+    "mode": "in-person",
+    "start": "2027-11-30",
+    "end": "2027-12-01",
+    "vertical": "wine",
+    "speaking": false,
+    "summary": "Trade exhibition for the bulk wine market, bringing together producers, négociants, bottlers and buyers."
   }
 ]
