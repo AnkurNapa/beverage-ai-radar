@@ -4388,10 +4388,11 @@
     "short_description": "Sovos ShipCompliant is the incumbent compliance platform for beverage alcohol shipping, product registration and reporting in the United States, serving more than 2,000 wineries, breweries, distilleries, importers, distributors, carriers and government agencies including Constellation Brands, Sazerac and Pernod Ricard. It holds a direct integration to the TTB COLA database and encodes state-by-state rules for direct-to-consumer shipping and brand registration. The product page makes no artificial intelligence or machine learning claim, so this is a rules-engine system of record rather than an ML product. It matters to the beverage data landscape because it holds the compliance and shipment data other analytics tools depend on.",
     "source_urls": [
       "https://sovos.com/shipcompliant/",
-      "https://govos.com/blog/how-alcohol-and-tobacco-license-software-improves-compliance/"
+      "https://govos.com/blog/how-alcohol-and-tobacco-license-software-improves-compliance/",
+      "https://www.prweb.com/releases/sovos-shipcompliant-and-bw166-partner-to-expand-us-beverage-alcohol-market-intelligence-302942081.html"
     ],
     "first_seen": "2026-08-01",
-    "last_seen": "2026-08-01",
+    "last_seen": "2026-11-17",
     "discovered_by": "scout:aws",
     "verified": false
   },
@@ -7328,10 +7329,11 @@
     "source_urls": [
       "https://www.bw166.com/",
       "https://bw166.com/services/data-science-services/",
-      "https://www.marketpour.com/about/"
+      "https://www.marketpour.com/about/",
+      "https://www.prweb.com/releases/sovos-shipcompliant-and-bw166-partner-to-expand-us-beverage-alcohol-market-intelligence-302942081.html"
     ],
     "first_seen": "2026-08-04",
-    "last_seen": "2026-10-12",
+    "last_seen": "2026-11-17",
     "key_people": "Jon Moramarco (Managing Partner)",
     "people": [
       {
@@ -28346,7 +28348,8 @@
       "https://www.winnowsolutions.com/why-winnow/company?hsLang=en",
       "https://www.winnowsolutions.com/resources/news?hsLang=en",
       "https://pulse2.com/winnow-acquires-lumitics-to-expand-food-waste-technology-across-asia-pacific/",
-      "https://www.winnowsolutions.com/resources/case-studies/fresher-food-less-waste-hilton-vienna-park-reduces-overproduction-by-64-with-winnow-foresight"
+      "https://www.winnowsolutions.com/resources/case-studies/fresher-food-less-waste-hilton-vienna-park-reduces-overproduction-by-64-with-winnow-foresight",
+      "https://lumitics.com/winnow-solidifies-asia-pacific-leadership-through-acquisition-of-lumitics/"
     ],
     "first_seen": "2026-10-20",
     "last_seen": "2026-11-03",
@@ -30290,7 +30293,8 @@
     "source_urls": [
       "https://frigid.cloud",
       "https://frigid.cloud/case-studies/kaesler-wines-reduces-energy-consumption-by-52-percent/",
-      "https://frigid.cloud/about/"
+      "https://frigid.cloud/about/",
+      "https://www.bevnet.com/pr/2025/09/09/brewing-sustainably-pure-project-cuts-20000-kwh--with-cloudpowered-frigidcloud"
     ],
     "first_seen": "2025-03-27",
     "last_seen": "2026-08-25",
@@ -34169,6 +34173,140 @@
     "first_seen": "2020-11-25",
     "last_seen": "2022-05-19",
     "discovered_by": "scout:wine",
+    "verified": false
+  },
+  {
+    "name": "Coca-Cola HBC",
+    "domain": "coca-colahellenic.com",
+    "hq_location": "Zug, Switzerland",
+    "vertical": "non_alcoholic",
+    "ai_use_case": "ai digital twins of production and internal ai knowledge chatbot",
+    "ai_maturity": "pilot",
+    "short_description": "Strategic bottling partner of The Coca-Cola Company. Its own digital and technology careers page describes AI and IoT digital replicas of manufacturing processes to optimise energy, an AI-powered VR sales training experience and an AI knowledge hub chatbot. The page gives no dates, metrics or model detail, so these are self-described uses. A 2023 Genpact partnership covers finance process automation and analytics, not a stated AI product.",
+    "source_urls": [
+      "https://www.coca-colahellenic.com/en/working-with-us/careers-in-digital-and-technology",
+      "https://cxotoday.com/media-coverage/coca-cola-hbc-and-genpact-partner-to-transform-operations-and-drive-future-growth/"
+    ],
+    "last_seen": "2023-06-23",
+    "discovered_by": "scout:browser_pw",
+    "verified": false
+  },
+  {
+    "name": "Coca-Cola Europacific Partners",
+    "domain": "cocacolaep.com",
+    "hq_location": "London, United Kingdom",
+    "vertical": "non_alcoholic",
+    "ai_use_case": "ai enablement across operations and ai-assisted crop breeding venture",
+    "ai_maturity": "pilot",
+    "short_description": "Largest independent Coca-Cola bottler by volume. Its 11 December 2025 investment article lists digital transformation and AI enablement for how it makes, moves and sells drinks, plus a technology, data and AI learning programme. Its Ventures page describes a partnership with Avalo, which uses AI to develop sugarcane that needs less water and fertiliser. The statements are high level and give no model or metric detail.",
+    "source_urls": [
+      "https://www.cocacolaep.com/news-and-stories/investing-for-sustainable-growth-cceps-1-billion-commitment-to-future-ready-operations/",
+      "https://www.cocacolaep.com/sustainability/ventures/"
+    ],
+    "first_seen": "2025-12-11",
+    "last_seen": "2025-12-11",
+    "discovered_by": "scout:browser_pw",
+    "verified": false
+  },
+  {
+    "name": "AIWine",
+    "domain": "aiwine.co.nz",
+    "hq_location": "Martinborough, New Zealand",
+    "vertical": "wine",
+    "ai_use_case": "ai sommelier recommendations over live winery catalogues in a direct-to-consumer marketplace",
+    "ai_maturity": "shipping",
+    "short_description": "New Zealand wine discovery and online marketplace launched by Tim Roach of Martinborough. An AI sommelier with six selectable personalities recommends wines from participating winery catalogues. Customers buy through the platform while wineries stay the seller and ship the orders. Its site lists 142 wines and offers a free account where the sommelier remembers the drinker palate. The Post and Wairarapa Times-Age covered the launch on 12 November 2026.",
+    "source_urls": [
+      "https://aiwine.co.nz",
+      "https://www.thepost.co.nz/nz-news/361112756/martinborough-winemaker-launches-ai-wine-selector"
+    ],
+    "first_seen": "2026-11-12",
+    "last_seen": "2026-11-12",
+    "key_people": "Tim Roach (Founder)",
+    "discovered_by": "scout:browser_pw",
+    "verified": false
+  },
+  {
+    "name": "Mondelez International",
+    "domain": "mondelezinternational.com",
+    "hq_location": "Chicago, United States",
+    "vertical": "food",
+    "ai_use_case": "generative ai platform for personalised marketing content",
+    "ai_maturity": "shipping",
+    "short_description": "Global snacking group. On 26 September 2024 it announced a new platform with Accenture and Publicis Groupe that uses AI and generative AI to create personalised text, images and video for its brands, on a data core that processes real-time data. The evidence is a marketing and content platform, not production or supply chain AI. No later dated evidence was read in this pass.",
+    "source_urls": [
+      "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-joins-forces-accenture-and-publicis",
+      "https://newsroom.accenture.com/news/2024/mondelez-international-joins-forces-with-accenture-and-publicis-groupe-to-advance-ai-powered-marketing-capabilities"
+    ],
+    "first_seen": "2024-09-26",
+    "last_seen": "2024-09-26",
+    "discovered_by": "scout:browser_pw",
+    "verified": false
+  },
+  {
+    "name": "FrieslandCampina",
+    "domain": "frieslandcampina.com",
+    "hq_location": "Amersfoort, Netherlands",
+    "vertical": "food",
+    "ai_use_case": "predictive maintenance machine learning and ai for regional launch planning",
+    "ai_maturity": "shipping",
+    "short_description": "Dutch dairy cooperative. A 16 December 2025 SAP sponsored article in Emerce says it is moving to one global SAP S/4HANA platform by 2028 and uses AI to pick the best French regions for a new foodservice dairy concept from its own sales data plus public market data. It also says machine learning on plant sensor data, SAP history and a Databricks data platform supports predictive maintenance and energy management. It adds that an AI governance board sets the rules. Its own innovation page says it uses data, AI and smart technologies to speed product development.",
+    "source_urls": [
+      "https://www.frieslandcampina.com/about-us/innovation/",
+      "https://www.emerce.nl/wire/frieslandcampina-maakt-supplychain-slimmer-ai-n-wereldwijd-sapplatform"
+    ],
+    "first_seen": "2025-12-16",
+    "last_seen": "2025-12-16",
+    "discovered_by": "scout:browser_pw",
+    "verified": false
+  },
+  {
+    "name": "Reyes Holdings (Reyes Beer Division)",
+    "domain": "reyesholdings.com",
+    "hq_location": "Rosemont, United States",
+    "vertical": "beer",
+    "ai_use_case": "machine learning demand forecasting for beer distribution",
+    "ai_maturity": "shipping",
+    "short_description": "Large US food and beverage distributor. A Supply Chain Management Review article dated 3 September 2019 says its Beer Division began building predictive models in June 2018 and uses AI and machine learning to improve demand forecasting across seasonality, events, weather, promotions and a widening SKU range. Only an excerpt of the article is public and the Reyes site carries no AI statement, so the evidence is a single 2019 trade article.",
+    "source_urls": [
+      "https://www.reyesholdings.com",
+      "https://www.scmr.com/article/from_excel_to_ai_how_reyes_brought_predictive_modeling_to_beer_distribution/Innovation"
+    ],
+    "first_seen": "2019-09-03",
+    "last_seen": "2019-09-03",
+    "discovered_by": "scout:browser_pw",
+    "verified": false
+  },
+  {
+    "name": "Lumitics",
+    "domain": "lumitics.com",
+    "founded_year": 2017,
+    "vertical": "food",
+    "ai_use_case": "image recognition food waste tracking in commercial kitchens",
+    "ai_maturity": "shipping",
+    "short_description": "Lumitics sells a food waste tracker for hotel, airline, cruise and dining hall kitchens that combines image recognition, AI and data analytics to show what is thrown away. Its own about page states the AI claim. On 16 July 2026 Winnow announced it had acquired Lumitics, describing it as an early Asia-Pacific commercialiser of AI and computer vision for kitchen food waste with deployments in more than 20 countries. Food service focus, not a beverage producer.",
+    "source_urls": [
+      "https://lumitics.com/about/",
+      "https://lumitics.com/winnow-solidifies-asia-pacific-leadership-through-acquisition-of-lumitics/"
+    ],
+    "last_seen": "2026-07-16",
+    "discovered_by": "scout:browser_curl",
+    "verified": false
+  },
+  {
+    "name": "Brewtarget",
+    "domain": "brewtarget.beer",
+    "vertical": "beer",
+    "ai_use_case": "open source beer recipe calculator",
+    "ai_maturity": "none",
+    "short_description": "Brewtarget is a free open source beer recipe creation tool for Linux, Mac and Windows that calculates colour, bitterness and other parameters, with priming sugar, OG correction, mash design and water chemistry tools. It reads and writes BeerXML, BeerJSON and the new dotBeer format. It makes no AI or machine learning claim, so it is listed as part of the brewing data landscape only. Version 5.3.0 was announced on 17 November 2026.",
+    "funding_stage": "open source (GPL-3.0)",
+    "source_urls": [
+      "https://www.brewtarget.beer/",
+      "https://github.com/Brewtarget/brewtarget"
+    ],
+    "last_seen": "2026-11-17",
+    "discovered_by": "scout:browser_curl",
     "verified": false
   }
 ]

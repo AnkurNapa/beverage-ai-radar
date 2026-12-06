@@ -3140,5 +3140,19 @@
   "surface": "uk_ireland",
   "found": 4,
   "added": 2
+ },
+ {
+  "date": "2026-12-06",
+  "lane": "companies",
+  "surface": "browser_pw",
+  "found": 9,
+  "added": 6
+ },
+ {
+  "date": "2026-12-06",
+  "lane": "companies",
+  "surface": "browser_curl",
+  "found": 2,
+  "added": 2
  }
 ]
