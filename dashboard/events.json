@@ -1,21 +1,5 @@
 [
   {
-    "title": "Vinitech-Sifel 2026",
-    "url": "https://www.vinitech-sifel.com/en",
-    "organiser": "Vinitech-Sifel",
-    "location": "Bordeaux Exhibition Centre, Bordeaux, France",
-    "country": "France",
-    "vertical": "wine",
-    "summary": "The big vineyard and winery equipment show, now in its 25th edition, with a start-up village aimed at the climate, cost and digital pressures on wine producers.",
-    "speakers": [],
-    "mode": "in-person",
-    "speaking": false,
-    "start": "2026-12-01",
-    "end": "2026-12-03",
-    "state": "upcoming",
-    "sort": "2026-12-01"
-  },
-  {
     "title": "Unified Wine & Grape Symposium 2027",
     "url": "https://www.unifiedsymposium.org/",
     "organiser": "ASEV and California Association of Winegrape Growers",
@@ -750,6 +734,22 @@
     "end": "",
     "state": "undated",
     "sort": "1900-01-01"
+  },
+  {
+    "title": "Vinitech-Sifel 2026",
+    "url": "https://www.vinitech-sifel.com/en",
+    "organiser": "Vinitech-Sifel",
+    "location": "Bordeaux Exhibition Centre, Bordeaux, France",
+    "country": "France",
+    "vertical": "wine",
+    "summary": "The big vineyard and winery equipment show, now in its 25th edition, with a start-up village aimed at the climate, cost and digital pressures on wine producers.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2026-12-01",
+    "end": "2026-12-03",
+    "state": "past",
+    "sort": "2026-12-01"
   },
   {
     "title": "SIMEI 2026",
