@@ -336,6 +336,22 @@
     "sort": "2027-04-20"
   },
   {
+    "title": "Vinexpo Americas 2027",
+    "url": "https://vinexpo-americas.com/newfront",
+    "organiser": "Vinexposium",
+    "location": "Miami",
+    "country": "United States",
+    "vertical": "wine",
+    "summary": "Two day wine and spirits trade show in Miami for producers, importers, distributors and retailers selling into the US and Latin America.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-05-11",
+    "end": "2027-05-12",
+    "state": "upcoming",
+    "sort": "2027-05-11"
+  },
+  {
     "title": "London Wine Fair 2027",
     "url": "https://www.londonwinefair.com/",
     "organiser": "London Wine Fair",
@@ -560,6 +576,22 @@
     "sort": "2027-10-04"
   },
   {
+    "title": "ProWine São Paulo 2027",
+    "url": "https://www.prowinesaopaulo.com/",
+    "organiser": "Messe Düsseldorf South America",
+    "location": "Expo Center Norte, São Paulo",
+    "country": "Brazil",
+    "vertical": "wine",
+    "summary": "Trade fair for wine and spirits producers, importers, distributors and buyers across the Americas, with a forum programme and a spirits hall.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-10-05",
+    "end": "2027-10-07",
+    "state": "upcoming",
+    "sort": "2027-10-05"
+  },
+  {
     "title": "Anuga 2027",
     "url": "https://www.anuga.com/",
     "organiser": "Koelnmesse",
@@ -574,6 +606,38 @@
     "end": "2027-10-13",
     "state": "upcoming",
     "sort": "2027-10-09"
+  },
+  {
+    "title": "SITEVI 2027",
+    "url": "https://www.sitevi.com/en/content/infos-pratiques",
+    "organiser": "AgriVitiEvents",
+    "location": "Montpellier Exhibition Centre, Montpellier",
+    "country": "France",
+    "vertical": "wine",
+    "summary": "Biennial equipment and technology show for the vine, wine, arboriculture and olive sectors, attended by growers, winemakers and cellar equipment suppliers.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-11-30",
+    "end": "2027-12-02",
+    "state": "upcoming",
+    "sort": "2027-11-30"
+  },
+  {
+    "title": "World Bulk Wine Exhibition 2027",
+    "url": "https://www.worldbulkwine.com/",
+    "organiser": "Vinexposium",
+    "location": "Amsterdam RAI, Amsterdam",
+    "country": "Netherlands",
+    "vertical": "wine",
+    "summary": "Trade exhibition for the bulk wine market, bringing together producers, négociants, bottlers and buyers.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-11-30",
+    "end": "2027-12-01",
+    "state": "upcoming",
+    "sort": "2027-11-30"
   },
   {
     "title": "Alimentaria and Hostelco 2028",
