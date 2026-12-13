@@ -2160,5 +2160,53 @@
     "url": "https://www.youtube.com/watch?v=569hn5TGZ-k",
     "vertical": "wine",
     "summary": "Heat waves, drought and powdery mildew: every season leaves less room for error in the vineyard. VitiGuard DSS is a vineyard ..."
+  },
+  {
+    "title": "How AI Crafted the Perfect Beer",
+    "channel": "Super Data Science: ML & AI Podcast with Jon Krohn",
+    "video_id": "22RQsMMt2LE",
+    "url": "https://www.youtube.com/watch?v=22RQsMMt2LE",
+    "vertical": "beer",
+    "summary": "Learn about ChatGPT applications and data-driven beer. Beer brewer and Super Data Science regular listener Beau Warren talks ..."
+  },
+  {
+    "title": "Artificial intelligence crafts beer to customers' tastes",
+    "channel": "AP Archive",
+    "video_id": "w14ZzpEG-2s",
+    "url": "https://www.youtube.com/watch?v=w14ZzpEG-2s",
+    "vertical": "beer",
+    "summary": "(18 Dec 2016) LEAD IN: It's Christmas party season for millions across the globe and stocking up on favourite drinks is a priority."
+  },
+  {
+    "title": "Beyond AI Slop: Practical AI for Small Breweries",
+    "channel": "Craft Beer Professionals",
+    "video_id": "1B9BOSyink8",
+    "url": "https://www.youtube.com/watch?v=1B9BOSyink8",
+    "vertical": "beer",
+    "summary": "AI can help small breweries do more with limited time, but it's not a replacement for the people who know the business. Thomas ..."
+  },
+  {
+    "title": "10 AI Tools for Breweries and Wineries",
+    "channel": "AI Dollar Lab US",
+    "video_id": "qqz6vm8K6MI",
+    "url": "https://www.youtube.com/watch?v=qqz6vm8K6MI",
+    "vertical": "beer",
+    "summary": "Harvest week and a double brew day land in the same seven days, the glycol chiller is humming louder than it should, ..."
+  },
+  {
+    "title": "11 Controversial Whisky Opinions: Geoff Argues with a Computer about a Drink",
+    "channel": "Gwhisky",
+    "video_id": "np8fBCGKzGg",
+    "url": "https://www.youtube.com/watch?v=np8fBCGKzGg",
+    "vertical": "whiskey",
+    "summary": "Hey guys. Today I'll be raging against the machine. I told AI to go through 11 of the most controversial whisky 'hot takes' on the ..."
+  },
+  {
+    "title": "Wine quality prediction \\\\python\\\\Ml\\\\ PROJECT-20\\\\TECHALPHA ANJU",
+    "channel": "TechAlpha Anju",
+    "video_id": "aHJKla6DtiY",
+    "url": "https://www.youtube.com/watch?v=aHJKla6DtiY",
+    "vertical": "wine",
+    "summary": ""
   }
 ]
