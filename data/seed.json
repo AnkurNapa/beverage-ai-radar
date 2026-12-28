@@ -28789,7 +28789,7 @@
     "vertical": "food",
     "ai_use_case": "ai sensory intelligence for taste and smell",
     "ai_maturity": "pilot",
-    "short_description": "Start-up building AI sensory intelligence software and the MP6 file format for digitising taste, smell and tasting impressions for food product developers. Its own site says MP6 was released as a public open framework in April 2026 (day not given, last_seen set to the 1st) and that it is expanding public testing; the base application is offered as a mock-up on demand. EIT Digital (Sep 2024, backfill) reports it as a portfolio company with about 90% of its business in Japan. No named customer result found.",
+    "short_description": "Start-up building AI sensory intelligence software and the MP6 file format for digitising taste, smell and tasting impressions for food product developers. Its own site says MP6 was released as a public open framework in April 2026 (day not given) and that it is expanding public testing; the base application is offered as a mock-up on demand. EIT Digital (Sep 2024, backfill) reports it as a portfolio company with about 90% of its business in Japan. No named customer result found.",
     "source_urls": [
       "https://www.ajinomatrix.org/",
       "https://www.eit.europa.eu/news-events/news/ai-meets-gastronomy-how-ajinomatrix-revolutionising-food-industry"
@@ -34482,7 +34482,7 @@
     "vertical": "food",
     "ai_use_case": "offline video recognition of retail shelves for field sales teams",
     "ai_maturity": "shipping",
-    "short_description": "French SaaS retail execution app: field reps film the shelf and on-device AI video recognition turns it into availability, share of shelf and planogram KPIs. It serves consumer packaged goods brands including food and beverage, with Nestle France named as a user; no beer, whiskey or wine client is named on the pages checked. FORM announced on 16 December 2026 a definitive agreement to acquire it.",
+    "short_description": "French SaaS retail execution app: field reps film the shelf and on-device AI video recognition turns it into availability, share of shelf and planogram KPIs. It serves consumer packaged goods brands including food and beverage, with Nestlé France named as a user; no beer, whisky or wine client is named on the pages checked. FORM announced on 16 December 2026 a definitive agreement to acquire it.",
     "source_urls": [
       "https://easypicky.com/en/our-clients/",
       "https://easypicky.com/en/about/",
@@ -34527,7 +34527,7 @@
     "vertical": "multiple",
     "ai_use_case": "electric and biomass boilers for malt kilning",
     "ai_maturity": "none",
-    "short_description": "Maltster supplying mostly distilleries, plus brewers. Its Berwick-upon-Tweed energy centre, run by AMP, has a 12MW electric boiler on otherwise curtailed wind and three 6MW biomass boilers; group emissions fell 47% from 2024 to 2025. No AI claim.",
+    "short_description": "Maltster supplying mostly distilleries, plus brewers. Its Berwick-upon-Tweed energy centre, run by AMP, has a 12MW electric boiler that runs on wind power that would otherwise go unused and three 6MW biomass boilers; group emissions fell 47% from 2024 to 2025. No AI claim.",
     "source_urls": [
       "https://www.simpsonsmalt.co.uk/latest/case-studies/energy-centre/",
       "https://www.brewersjournal.info/carbon-missions-down-nearly-50-at-simpsons-malt/"
@@ -34587,7 +34587,7 @@
     "vertical": "beer",
     "ai_use_case": "electric heat battery for brewery process steam",
     "ai_maturity": "none",
-    "short_description": "Heat battery supplier that turns renewable electricity into stored heat and steam. HEINEKEN and EDP contracted a 100 MWh unit for the Central de Cervejas brewery and malting plant in Portugal; Diageo North America named it for two US sites in a 2024 DOE selection. No AI claim.",
+    "short_description": "Heat battery supplier that turns renewable electricity into stored heat and steam. HEINEKEN and EDP contracted a 100 MWh unit for the Central de Cervejas brewery and malting plant in Portugal; Diageo North America named it for two US sites in a 2024 US Department of Energy selection. No AI claim.",
     "source_urls": [
       "https://www.rondo.com/news-press/rondo-and-edp-to-deploy-heat-battery-for-heineken",
       "https://www.rondo.com/news-press/heineken-is-trying-a-heat-battery-to-generate-steam-for-brewing",
@@ -34605,7 +34605,7 @@
     "vertical": "beer",
     "ai_use_case": "air source steam heat pump for breweries",
     "ai_maturity": "none",
-    "short_description": "Makes Boiler 2.0, a high temperature air source heat pump producing industrial steam. A 650 kW unit was piloted at New Belgium Brewing in Fort Collins in 2025, with measured COP of 1.73 at 11.5C. No AI claim.",
+    "short_description": "Makes Boiler 2.0, a high temperature air source heat pump producing industrial steam. A 650 kW unit was piloted at New Belgium Brewing in Fort Collins in 2025, with a measured COP (heat out per unit of electricity in) of 1.73 at 11.5C. No AI claim.",
     "source_urls": [
       "https://atmoszero.energy/a-brewery-scale-proof-point-for-zero-emissions-steam/",
       "https://www.facilitiesdive.com/news/brewery-heat-pump-new-belgium-diageo-atmoszero-skyven/803587/"
@@ -34689,7 +34689,7 @@
     "vertical": "multiple",
     "ai_use_case": "industrial ai agents and smart brewing factory",
     "ai_maturity": "shipping",
-    "short_description": "Chinese baijiu producer. Its own site (December 2026) describes a smart brewing factory with a lakehouse data platform, inspection and filling robots, in-house mechanism models plus industrial AI agents, with AI in 62 percent of scenarios. It also reports live marketing and customer service agents and a place on the 2026 national excellence smart factory list. Figures are the company's own.",
+    "short_description": "Chinese baijiu producer. Its own site (December 2026) describes a smart brewing factory with a lakehouse data platform, inspection and filling robots, in-house process models and industrial AI agents, with AI in 62 percent of scenarios. It also reports live marketing and customer service agents and a place on the 2026 national excellence smart factory list. Figures are the company's own.",
     "source_urls": [
       "https://www.chinayanghe.com/news/xwzx/company/8354.html",
       "https://www.chinayanghe.com/news/xwzx/company/8289.html",
@@ -34708,7 +34708,7 @@
     "vertical": "whiskey",
     "ai_use_case": "ai and analytics for demand forecasting and supply planning",
     "ai_maturity": "pilot",
-    "short_description": "Listed Indian spirits company (Officer's Choice and ICONiQ White whiskies). Its group CDIO described in November 2026 the use of AI, data analytics and automation for sales forecasting, production and supply planning and procurement, with practical AI use cases still being identified. Only the interview summary was read, not the video.",
+    "short_description": "Listed Indian spirits company (Officer's Choice and ICONiQ White whiskies). Its group CDIO described in November 2026 the use of AI, data analytics and automation for sales forecasting, production and supply planning and procurement, with practical AI use cases still being identified. This rests on the published summary of a video interview.",
     "source_urls": [
       "https://www.abdindia.com/",
       "https://www.expresscomputer.in/interviews/brewing-business-intelligence-how-abd-is-using-ai-to-drive-smarter-decisions/141642/"
@@ -34764,7 +34764,7 @@
     "vertical": "wine",
     "ai_use_case": "applied AI research for vineyards and wineries",
     "ai_maturity": "research",
-    "short_description": "AIR Institute is a private AI research centre in Castilla y Leon. In VID VISION (June 2024 to September 2026) it worked with Pago de Carraovejas and SpectralGeo on deep learning to detect and count missing vines from aerial and satellite imagery. Its earlier Expand IntelWines work covered a palletising system for the same winery. last_seen is the VID VISION end month, day not stated.",
+    "short_description": "AIR Institute is a private AI research centre in Castilla y Leon. In VID VISION (June 2024 to September 2026) it worked with Pago de Carraovejas and SpectralGeo on deep learning to detect and count missing vines from aerial and satellite imagery. Its earlier Expand IntelWines work covered a palletising system for the same winery.",
     "source_urls": [
       "https://air-institute.com/es/proyectos/vid-vision",
       "https://air-institute.com/en/blog/expand-intelwines-ai-and-blockchain-wine-industry"
@@ -34781,7 +34781,7 @@
     "vertical": "multiple",
     "ai_use_case": "product recommendation engine for drinks retailers and brands",
     "ai_maturity": "shipping",
-    "short_description": "Matcha sells a recommendation engine and retail media tool to retailers, covering wine, beer, spirits and other categories. In 2018 and 2022 it was described as an AI wine adviser delivered as an API, chatbot or in store QR code, with Heineken and Kronenbourg named as clients in 2022. The current homepage describes a model per category without using the term AI.",
+    "short_description": "Matcha sells a recommendation engine and retail media tool to retailers, covering wine, beer, spirits and other categories. In 2018 and 2022 it was described as an AI wine adviser delivered as an API, chatbot or in-store QR code, with Heineken and Kronenbourg named as clients in 2022. The current homepage describes a model per category without using the term AI. The latest AI wording found is from 2022.",
     "source_urls": [
       "https://www.matcha.wine",
       "https://tastefranceforbusiness.com/en/french-winetech-is-bubbling-with-ideas/",
@@ -34807,7 +34807,7 @@
     "vertical": "wine",
     "ai_use_case": "ai optical grape sorting",
     "ai_maturity": "pilot",
-    "short_description": "Italian maker of optical sorting machines built in Imola, mainly for grain, seeds, dried fruit and recycling. Its Enovision grape sorter won a SIMEI 2026 New Technology recognition; the jury describes proprietary AI algorithms with RGB, NIR and SWIR imaging. The company's own pages read do not yet describe Enovision or the AI and no winery customer was found.",
+    "short_description": "Italian maker of optical sorting machines built in Imola, mainly for grain, seeds, dried fruit and recycling. Its Enovision grape sorter won a SIMEI 2026 New Technology recognition; the jury describes proprietary AI algorithms with RGB, NIR and SWIR imaging. The company's own pages read do not yet describe Enovision or the AI and no trial or winery customer was found.",
     "source_urls": [
       "https://www.3uvision.com/italiano/chi-siamo",
       "https://www.simei.it/innovation-challenge/aziende-premiate-2026/3u-vision?bz=1"
@@ -34867,7 +34867,7 @@
     "vertical": "multiple",
     "ai_use_case": "no ai claim on drinks use; inventory and manufacturing software",
     "ai_maturity": "none",
-    "short_description": "Horizontal inventory and manufacturing software built around QuickBooks, with a winery case study from Prince Michel Vineyard and Winery in Virginia covering inventory accuracy and cost of manufacture. The site markets Fishbowl AI and AI Insights in general, but the winery case shows no AI. last_seen is the sitemap lastmod of the case page, which carries no date of its own.",
+    "short_description": "Horizontal inventory and manufacturing software built around QuickBooks, with a winery case study from Prince Michel Vineyard and Winery in Virginia covering inventory accuracy and cost of manufacture. The site markets Fishbowl AI and AI Insights in general, but the winery case shows no AI. The case page carries no date.",
     "source_urls": [
       "https://www.fishbowl.ai/customers/prince-michel-vineyard-and-winery",
       "https://www.fishbowl.ai/industries",
@@ -35018,7 +35018,7 @@
     "vertical": "food",
     "ai_use_case": "ai refrigeration and process control for cold storage and food plants",
     "ai_maturity": "shipping",
-    "short_description": "Its ATLAS software-defined control platform optimises refrigeration energy, demand response and process control in cold storage and food and beverage plants, with Lineage, Americold and US Foods in its customer stories. The company describes physics-based machine learning and AI. AWS described its AURA agentic investigation system in November 2026. It reports an average 21 percent cut in facility energy cost across its sites, which is its own figure.",
+    "short_description": "Industrial controls software company. Its ATLAS platform optimises refrigeration energy, demand response and process control in cold storage and food and beverage plants, with Lineage, Americold and US Foods in its customer stories. The company describes physics-based machine learning and AI. AWS described its AURA agentic investigation system in November 2026. It reports an average 21 percent cut in facility energy cost across its sites, which is its own figure.",
     "source_urls": [
       "https://crossnokaye.com",
       "https://crossnokaye.com/success-stories",
@@ -35061,7 +35061,7 @@
     "vertical": "food",
     "ai_use_case": "farm and footprint data platform for ingredient supply chains",
     "ai_maturity": "none",
-    "short_description": "Food ingredient supplier (cocoa, coffee, dairy, nuts, spices) whose AtSource platform gives food and beverage customers farm-level, traceability and environmental footprint data, with a Carbon Trust certified footprint calculator. It reported a 16 percent cut in cocoa Scope 3 FLAG emissions in 2025 against 2020. ofi has mentioned third-party AI tools (BeeHome hives, Ai Palette trend research), but no AI claim was found for AtSource or its ESG data programme.",
+    "short_description": "Food ingredient supplier (cocoa, coffee, dairy, nuts, spices) whose AtSource platform gives food and beverage customers farm-level, traceability and environmental footprint data, with a Carbon Trust certified footprint calculator. It reported a 16 percent cut in cocoa supply chain (Scope 3) land and farming emissions in 2025 against 2020. ofi has mentioned third-party AI tools (BeeHome hives, Ai Palette trend research), but no AI claim was found for AtSource or its ESG data programme.",
     "source_urls": [
       "https://www.ofi.com/en-gb/sustainability/sustainability-with-atsource",
       "https://esgnews.com/ofi-cocoa-compass-2025-flag-emissions-regenerative-agriculture/",
@@ -35078,7 +35078,7 @@
     "vertical": "food",
     "ai_use_case": "food ingredient sourcing matching and agents",
     "ai_maturity": "shipping",
-    "short_description": "B2B food sourcing platform linking farmers, aggregators and processors with enterprise buyers, including FMCG, animal feed and alcohol beverage customers. It says AI matches suppliers with buyers, runs KYC and compliance checks and that FarMartOS AI agents were deployed in 2026. The core business is transaction facilitation, so the AI is an operating layer rather than the product sold.",
+    "short_description": "B2B food sourcing platform linking farmers, aggregators and processors with enterprise buyers, including FMCG, animal feed and alcoholic drinks customers. It says AI matches suppliers with buyers and runs customer identity and compliance checks. It also says FarMartOS AI agents were deployed in 2026. The core business is transaction facilitation, so the AI is an operating layer rather than the product sold.",
     "source_urls": [
       "https://farmart.co/",
       "https://farmart.co/about-us",
@@ -35142,7 +35142,7 @@
     "vertical": "food",
     "ai_use_case": "ai supply chain agent and dairy data platform",
     "ai_maturity": "shipping",
-    "short_description": "Chinese dairy major. China Daily reports an intelligent agent built with Alibaba's Tongyi Qianwen that covers about 70 percent of Yili's supply chain scenarios, including order fulfilment, inventory and logistics. Yili's own site reports an AI supply chain platform agreement with JD (2021), an AI-driven infant nutrition research approach (2025) and the launch of a global dairy data hub and dataset factory (2026).",
+    "short_description": "Large Chinese dairy company. China Daily reports an intelligent agent built with Alibaba's Tongyi Qianwen that covers about 70 percent of Yili's supply chain scenarios, including order fulfilment, inventory and logistics. Yili's own site reports an AI supply chain platform agreement with JD (2021), an AI-driven infant nutrition research approach (2025) and the launch of a global dairy data hub and dataset factory (2026).",
     "source_urls": [
       "https://www.yili.com/news/company/5271",
       "https://www.yili.com/en/news/company/5147",
@@ -35161,9 +35161,9 @@
     "domain": "mbrf.com",
     "key_people": "Jose Ignacio Scoseria (VP Finance, Investor Relations, Management and Technology)",
     "vertical": "food",
-    "ai_use_case": "poultry weight prediction, delivery routing, autonomous purchasing and hr agents",
+    "ai_use_case": "poultry weight prediction, delivery routing and autonomous purchasing",
     "ai_maturity": "shipping",
-    "short_description": "Brazilian meat and food group formed from BRF and Marfrig. Its December 2026 release says smart sensors and scales on farms improved broiler production estimates by up to 20 percent, dynamic routing cut delays 5 percent over 16,000 deliveries. An autonomous agent handles about half of tactical purchases. It also reports a mapping of more than 2,500 further AI and automation opportunities. In July 2020 BRF announced an AI system and app for its integrated farm producers.",
+    "short_description": "Brazilian meat and food group formed from BRF and Marfrig. Its December 2026 release says smart sensors and scales on farms improved broiler production estimates by up to 20 percent and that dynamic routing cut delays by 5 percent over 16,000 deliveries. An autonomous agent handles about half of tactical purchases. It also reports a mapping of more than 2,500 further AI and automation opportunities. In July 2020 BRF announced an AI system and app for its integrated farm producers.",
     "source_urls": [
       "https://www.mbrf.com/noticia/mbrf-conclui-mapeamento-global-de-oportunidades-com-ia-e-prepara-nova-onda-de-eficiencia-com-a-tecnologia/",
       "https://www.mbrf.com/noticia/mbrf-faz-uso-de-ia-para-resequenciamento-de-rotas-e-otimiza-a-logistica-de-entregas/",
@@ -35251,7 +35251,7 @@
     "vertical": "food",
     "ai_use_case": "ai enabled packaging data platform",
     "ai_maturity": "shipping",
-    "short_description": "Phantm is an Australian packaging data platform that reads supplier documents, structures component-level packaging data and chases gaps for EPR and PPWR reporting. Trade press reports Phantm AI launched in October 2025 and names Thomas Foods International among customers. Its own site cites artificial intelligence expertise in the team but does not detail a model.",
+    "short_description": "Phantm is an Australian packaging data platform that reads supplier documents, structures component-level packaging data and chases gaps for packaging waste reporting (EPR and PPWR). Trade press reports Phantm AI launched in October 2025 and names Thomas Foods International among customers. Its own site cites artificial intelligence expertise in the team but does not detail a model.",
     "source_urls": [
       "https://www.phantm.com/about",
       "https://www.phantm.com/blog/next-generation-phantm-platform",
@@ -35289,7 +35289,7 @@
     "vertical": "food",
     "ai_use_case": "deep learning humanoid robot plating food in bento and side dish lines",
     "ai_maturity": "shipping",
-    "short_description": "Japanese robotics firm whose Foodly collaborative robot uses deep learning (TensorFlow) vision to pick single irregular items such as fried chicken from a bulk crate and place them in trays beside human workers. In 2020 the company reported 700 to 800 servings an hour at 80 to 95 percent success, depending on the food (its own figures, prototype stage). From 2022 it ran on production lines at food makers including Ichibiki, Hirai and Fujimoto Foods. Latest dated item seen (September 2026) is about a different robot.",
+    "short_description": "Japanese robotics firm whose Foodly collaborative robot uses deep learning (TensorFlow) vision to pick single irregular items such as fried chicken from a bulk crate and place them in trays beside human workers. In 2020 the company reported 700 to 800 servings an hour at 80 to 95 percent success, depending on the food (its own figures, prototype stage). In March 2022 it reported Foodly working on real production lines after trials at Ichibiki, Hirai and Fujimoto Foods. No later dated evidence for Foodly was found.",
     "source_urls": [
       "https://rt-net.jp/service/foodly",
       "https://web.archive.org/web/20200703142309/https://rt-net.jp/service/foodly/",
@@ -35297,7 +35297,7 @@
       "https://rt-net.jp"
     ],
     "first_seen": "2020-07-03",
-    "last_seen": "2026-09-25",
+    "last_seen": "2022-03-29",
     "key_people": "Yukiko Nakagawa (CEO)",
     "people": [
       {
@@ -35350,7 +35350,7 @@
     "vertical": "food",
     "ai_use_case": "ai platform for food formulation and bioactive discovery",
     "ai_maturity": "shipping",
-    "short_description": "Food intelligence company whose FIOS platform does formulation, reformulation and sensory and cost optimisation. LEAP does scientific discovery. Both use machine learning and knowledge graphs. Its site names Mars, AG1 and Life Extension as customers. Drinks crossover: a 2023 partnership with EverGrain on protein upcycled from brewer's spent grain and news of an AI study on upcycled Chardonnay wine grapes.",
+    "short_description": "Food intelligence company whose FIOS platform does formulation, reformulation and sensory and cost optimisation. A second platform, LEAP, is for scientific discovery. Both use machine learning and knowledge graphs. Its site names Mars, AG1 and Life Extension as customers. Drinks crossover: a 2023 partnership with EverGrain on protein upcycled from brewer's spent grain and news of an AI study on upcycled Chardonnay wine grapes.",
     "source_urls": [
       "https://pipacorp.com/company/about",
       "https://pipacorp.com/resources/news/food-beverage-magazine-how-fios-uses-digital-twins-to-redesign-food",
@@ -35520,7 +35520,7 @@
     "vertical": "food",
     "ai_use_case": "ai image recognition and laser delousing for farmed salmon",
     "ai_maturity": "shipping",
-    "short_description": "Underwater units with cameras and lasers use machine learning to find sea lice on farmed salmon and shoot them and collect fish welfare data. Press coverage in November 2026, citing Tom's Hardware, reports more than 3,500 units on Norwegian farms.",
+    "short_description": "Underwater units with cameras and lasers use machine learning to find sea lice on farmed salmon and kill the lice with lasers. The units also collect fish welfare data. Press coverage in November 2026, citing Tom's Hardware, reports more than 3,500 units on Norwegian farms.",
     "source_urls": [
       "https://www.stingray.no/en/technology/",
       "https://gigazine.net/gsc_news/en/20261112-stingray-marine-solutions-ai-robots-salmon/"
@@ -35711,7 +35711,7 @@
     "vertical": "food",
     "ai_use_case": "genomic pathogen testing with machine learning risk assessment",
     "ai_maturity": "shipping",
-    "short_description": "Genomics company whose Clear Safety platform sequences Listeria and Salmonella for food producers and testing labs. It says AI and machine learning provide trends, environmental maps and predictive risk assessments. The company now also sells clinical sequencing products; no dated food safety evidence after 2020 was found, so last_seen reflects that.",
+    "short_description": "Genomics company whose Clear Safety platform sequences Listeria and Salmonella for food producers and testing labs. It says AI and machine learning provide trends, environmental maps and predictive risk assessments. The company now also sells clinical sequencing products; no dated food safety evidence after 2020 was found.",
     "source_urls": [
       "https://www.clearlabs.com/clear-safety/",
       "https://www.thepacker.com/news/food-safety/clear-labs-receives-food-safety-innovation-award",
@@ -35756,7 +35756,7 @@
     "vertical": "food",
     "ai_use_case": "grocery fresh markdown, short date detection and order recommendations",
     "ai_maturity": "shipping",
-    "short_description": "France-based software for food retailers that finds short dated products, sets markdown discounts with AI and recommends fresh orders. In January 2026 it reported completing a rollout across 39 Vallarta Supermarkets stores in the US. Waste and margin figures are the company's own.",
+    "short_description": "France-based software for food retailers that finds short-dated products, sets markdown discounts with AI and recommends fresh orders. In January 2026 it reported completing a rollout across 39 Vallarta Supermarkets stores in the US. Waste and margin figures are the company's own.",
     "source_urls": [
       "https://smartway.ai",
       "https://smartway.ai/company",
@@ -35858,7 +35858,7 @@
     "vertical": "food",
     "ai_use_case": "restaurant sales forecasting, automated ordering and staffing",
     "ai_maturity": "shipping",
-    "short_description": "Tokyo company serving restaurant chains. HANZO uses AI sales forecasts, including weather and recent order trends, to place ingredient orders and plan staffing. In September 2026 it reported rollout of automated ordering to about 720 Karaoke Manekineko outlets and in October a chain wide staffing rollout at Gong cha Japan.",
+    "short_description": "Tokyo company serving restaurant chains. HANZO uses AI sales forecasts, including weather and recent order trends, to place ingredient orders and plan staffing. In September 2026 it reported rollout of automated ordering to about 720 Karaoke Manekineko outlets and in October a chain-wide staffing rollout at Gong cha Japan.",
     "source_urls": [
       "https://goals.co.jp/",
       "https://hanzo.goals.co.jp/order",
@@ -35900,7 +35900,7 @@
     "vertical": "wine",
     "ai_use_case": "ai wine concierge for winery discovery and trail planning",
     "ai_maturity": "shipping",
-    "short_description": "Membership organisation created by and for independent wineries producing under 5,000 cases a year. In November 2026 it launched Vitibot, its own AI wine concierge on microwineryguild.com that matches travellers to member wineries and builds wine trails from winery-specific information. The release names no model or technology partner.",
+    "short_description": "Membership organisation for independent wineries producing under 5,000 cases a year. In November 2026 it launched Vitibot, its own AI wine concierge on microwineryguild.com that matches travellers to member wineries and builds wine trails from winery-specific information. The release names no model or technology partner.",
     "source_urls": [
       "https://microwineryguild.com",
       "https://microwineryguild.com/micro-winery-guild-launches-vitibot-the-only-ai-concierge-built-to-put-small-wineries-on-travelers-maps/",
@@ -35942,9 +35942,9 @@
     "hq_location": "Adelaide, Australia",
     "founded_year": 2025,
     "vertical": "wine",
-    "ai_use_case": "predictive alerts to cut wine loss on bottling lines",
+    "ai_use_case": "past accolade wines system to cut wine loss on bottling lines (2020)",
     "ai_maturity": "shipping",
-    "short_description": "Australian headquartered wine company formed in 2025 from Accolade Wines and Pernod Ricard Winemakers. Accolade, with ML6, ran sensors, dashboards, rule based and machine learning alerts on Google Cloud across three bottling lines at The Park near Bristol, UK, reporting losses cut by more than half. The evidence dates from 2020 and nothing confirms the system still runs under Vinarchy.",
+    "short_description": "Australian-headquartered wine company formed in 2025 from Accolade Wines and Pernod Ricard Winemakers. Accolade, with ML6, ran sensors, dashboards and alerts (rule-based and machine learning) on Google Cloud across three bottling lines at The Park near Bristol, UK, reporting losses cut by more than half. The evidence dates from 2020 and nothing confirms the system still runs under Vinarchy.",
     "source_urls": [
       "https://vinarchy.com/pages/about-us",
       "https://www.ml6.eu/en/customers/cases/saving-1-million-litres-of-wine-per-year-with-ai",
@@ -36046,7 +36046,7 @@
     "vertical": "multiple",
     "ai_use_case": "automated order picking and keg handling for beverage warehouses",
     "ai_maturity": "none",
-    "short_description": "Intralogistics automation integrator, part of Murata Machinery, that supplies robotic picking, automated high-bay storage and warehouse control software to beverage producers. Olvi brewery in Finland has used it since 2005, including a keg gripper and a second high-bay warehouse announced in 2024 and The Glenmore Distillery in the USA is quoted as a customer. No AI claim was found on its beverage page.",
+    "short_description": "Intralogistics automation integrator, part of Murata Machinery, that supplies robotic picking, automated high-bay storage and warehouse control software to beverage producers. Olvi brewery in Finland has used it since 2005, including a keg gripper and a second high-bay warehouse announced in 2024. The Glenmore Distillery in the USA is quoted as a customer. No AI claim was found on its beverage page.",
     "source_urls": [
       "https://cimcorp.com/automation-solutions/warehouse-and-distribution/beverage-warehouse-automation/",
       "https://cimcorp.com/insights/cases/olvi-brewery-refreshed-with-automation/",
@@ -36063,7 +36063,7 @@
     "vertical": "multiple",
     "ai_use_case": "retail demand forecasting and replenishment",
     "ai_maturity": "shipping",
-    "short_description": "Demand forecasting, promotion and replenishment software for retail chains. Its drinks customers include GoodWine, a wine and spirits retailer in Kyiv and SV Group's Leprekon draught beer and cider chain. Its 2018 site described neural network and machine learning sales forecasting and the current site adds an AI assistant called Ally.",
+    "short_description": "Demand forecasting, promotion and replenishment software for retail chains. Its drinks customers include GoodWine (a wine and spirits retailer in Kyiv) and Leprekon (SV Group's draught beer and cider chain). Its 2018 site described neural network and machine learning sales forecasting and the current site adds an AI assistant called Ally.",
     "source_urls": [
       "https://www.mysales-labs.com/en/industries/liquor-stores/",
       "https://www.mysales-labs.com/en/case-studies/goodwine/",
@@ -36089,7 +36089,7 @@
     "vertical": "wine",
     "ai_use_case": "winery erp extension for business central, no ai in the module",
     "ai_maturity": "none",
-    "short_description": "Valencia IT consultancy (3L Sysnetcom S.L.) that published 3L Bodegas, a Spanish-language Business Central extension for denomination of origin wineries. It covers growers and parcels, harvest weighbridge and grower settlement, tanks and barrels, cellar operations, bottling and INFOVI and SILICIE declarations. The company markets AI services in general, but the winery module makes no AI claim.",
+    "short_description": "Valencia IT consultancy (3L Sysnetcom S.L.) that published 3L Bodegas, a Spanish-language Business Central extension for denomination of origin wineries. It covers growers and parcels, harvest weighbridge and grower settlement, tanks and barrels, cellar operations, bottling plus the INFOVI and SILICIE declarations Spanish wineries must file. The company markets AI services in general, but the winery module makes no AI claim.",
     "source_urls": [
       "https://www.3lsystems.es/business-central-bodegas.html",
       "https://catalogapi.azure.com/offers?api-version=2018-08-01-beta&storefront=appsource&$filter=offerId%20eq%20%273l-bodegas%27"
@@ -36123,7 +36123,7 @@
     "vertical": "wine",
     "ai_use_case": "ai wine assistant for pairing and discovery questions with label scanning",
     "ai_maturity": "shipping",
-    "short_description": "Wine passport and tasting journal app launched on 23 November 2026 by Joe and Jesse Patz Vineyard. Members scan labels, record tasting notes and ask an AI Wine Assistant about pairings and what to try next, with paid tiers that have the assistant remember likes and dislikes. Wineries can claim profiles to tell their own stories. The site does not say which model sits behind the assistant.",
+    "short_description": "Wine passport and tasting journal app launched on 23 November 2026 by Joe and Jesse Patz Vineyard. Members scan labels, record tasting notes and ask an AI Wine Assistant about pairings and what to try next, with paid tiers that have the assistant remember likes and dislikes. Wineries can claim their own profiles. The site does not say which model sits behind the assistant.",
     "source_urls": [
       "https://vnyrd.ai/",
       "https://www.alleywatch.com/2026/12/vnyrd-wine-discovery-app-ai-wine-assistant-label-scanner-joe-patz-vineyard/",
@@ -36151,7 +36151,7 @@
     "vertical": "wine",
     "ai_use_case": "flavour based wine selector for tasting rooms, retailers and restaurants",
     "ai_maturity": "none",
-    "short_description": "Branded wine selector that wineries, shops and restaurants offer guests by QR code or web link, filtering their own list by the flavours a guest likes, using what it calls a patented flavor filter methodology developed with winemakers, wine educators and Cornell sensory scientists. It makes no AI or machine learning claim on its own site; a 2018 podcast by The Spoon billed founder Amy Gross's work as an AI powered sommelier. Still publishing in December 2026.",
+    "short_description": "Branded wine selector that wineries, shops and restaurants offer guests by QR code or web link, filtering their own list by the flavours a guest likes, using what it calls a patented flavour filter methodology developed with winemakers, wine educators and Cornell sensory scientists. It makes no AI or machine learning claim on its own site; a 2018 podcast by The Spoon billed founder Amy Gross's work as an AI-powered sommelier. Still publishing in December 2026.",
     "source_urls": [
       "https://vinesleuth.com/about/",
       "https://thespoon.tech/podcast-the-ai-powered-sommelier-with-amy-gross/",
@@ -36212,7 +36212,7 @@
     "vertical": "non_alcoholic",
     "ai_use_case": "predictive sales ordering and vending assortment for coca-cola bottlers",
     "ai_maturity": "shipping",
-    "short_description": "IT services company for the 11 largest Coca-Cola bottlers in North America. Its own site describes OrderSmart, a predictive ordering system using proprietary AI and ML that it says is at scale for 170,000 convenience store customers and VendPrime, a recommendation system for vending machine stocking. Its myCoke B2B platform is built on Salesforce with partner Cloudgaia. Soft drinks only, no beer, wine or spirits.",
+    "short_description": "IT services company for the 11 largest Coca-Cola bottlers in North America. Its own site describes two systems. OrderSmart is a predictive ordering system using proprietary AI and ML that it says is at scale for 170,000 convenience store customers. VendPrime recommends what to stock in vending machines. Its myCoke B2B platform is built on Salesforce with partner Cloudgaia. Soft drinks only, no beer, wine or spirits.",
     "source_urls": [
       "https://www.conaservices.com/innovation/",
       "https://cloudgaia.com/en/cona-services-enhances-customer-engagement-with-salesforce/",
@@ -36231,7 +36231,7 @@
     "ai_use_case": "machine learning demand forecasting and supply chain planning",
     "ai_maturity": "shipping",
     "funding_stage": "private equity backed",
-    "short_description": "Enterprise planning platform with offices in Dallas and Bengaluru that uses machine learning for demand forecasting, S&OP and supply planning. AB InBev runs it across major markets, including a touchless planning model. A vendor case study, naming only one of the world's largest brewers, says o9 replaced SAP APO and spreadsheets there, with algorithms written in R and Python. Raised a USD 116 million round in July 2023.",
+    "short_description": "Enterprise planning platform with offices in Dallas and Bengaluru that uses machine learning for demand forecasting, S&OP and supply planning. AB InBev runs it across major markets, including a touchless planning model. A separate vendor case study about a large brewer it does not name says o9 replaced SAP APO and spreadsheets there, with algorithms written in R and Python. Raised a USD 116 million round in July 2023.",
     "source_urls": [
       "https://o9solutions.com/videos/aim10x-digital-2026-ab-inbev",
       "https://o9solutions.com/case-studies/beer-brand",
@@ -36279,8 +36279,8 @@
     "hq_location": "Daye, China",
     "vertical": "multiple",
     "ai_use_case": "ai multi-sensor distillate cut system at the still",
-    "ai_maturity": "shipping",
-    "short_description": "Chinese health liquor and baijiu producer (Chinese Jin Jiu, Mao Pu). A December 2026 Sichuan Online report on a liquor digitalisation event says its Nanxi site showed a smart brewing architecture and an AI multi-sensor system for making the distillate cut.",
+    "ai_maturity": "pilot",
+    "short_description": "Chinese health liquor and baijiu producer (Chinese Jin Jiu, Mao Pu). A December 2026 Sichuan Online report on a liquor digitalisation event says its Nanxi site showed a smart brewing architecture and an AI multi-sensor system for making the distillate cut. The report does not say whether it runs in routine production.",
     "source_urls": [
       "https://www.jingpai.com/col95/1162",
       "https://sichuan.scol.com.cn/ggxw/202612/83378070.html"
@@ -36296,8 +36296,8 @@
     "hq_location": "Hangzhou, China",
     "vertical": "multiple",
     "ai_use_case": "time series foundation model for process control",
-    "ai_maturity": "shipping",
-    "short_description": "Chinese industrial automation vendor whose TPT time-series large model and industrial AI applications are sold mainly to process industries. In December 2026 Luzhou Laojiao's brewing company signed a strategic agreement with it at a Sichuan liquor digitalisation meeting. No baijiu deployment of TPT was seen.",
+    "ai_maturity": "pilot",
+    "short_description": "Chinese industrial automation vendor whose TPT time-series large model and industrial AI applications are sold mainly to process industries. In December 2026 Luzhou Laojiao's brewing company signed a strategic agreement with it at a Sichuan liquor digitalisation meeting. No baijiu deployment of TPT was seen, so the grade reflects the drinks agreement only.",
     "source_urls": [
       "https://www.supcon.com",
       "https://sichuan.scol.com.cn/ggxw/202612/83378070.html"
@@ -36314,7 +36314,7 @@
     "vertical": "food",
     "ai_use_case": "ai vision inspection for food and beverage packaging lines",
     "ai_maturity": "shipping",
-    "short_description": "Indian supplier of AI vision inspection, automation and robotics, including defect and label verification for food and beverage packaging lines. Listed as an exhibitor at drinktec India 2026. No named beer, whiskey or wine customer was seen.",
+    "short_description": "Indian supplier of AI vision inspection, automation and robotics, including defect and label verification for food and beverage packaging lines. Listed as an exhibitor at drinktec India 2026. No named beer, whisky or wine customer was seen.",
     "source_urls": [
       "https://pixoravision.com/vision-inspection/",
       "https://drinktec-india.com/wp-content/uploads/2026/10/DTI-PMAE-PFIE-Exhibitor-List.pdf"
@@ -36331,9 +36331,9 @@
     "founded_year": 2002,
     "vertical": "wine",
     "ai_use_case": "multispectral and deep learning grape crate inspection at harvest",
-    "ai_maturity": "shipping",
+    "ai_maturity": "pilot",
     "last_seen": "2023-09-15",
-    "short_description": "French optics and imaging engineering firm. Its ITRIA machine (Instrument de Tri de Raisin par IA) checks crates of harvest grapes for foreign objects, mildew, berry size and colour, developed with the UPR Champagne Le Mesnil cooperative using deep learning. ITRIA won a bronze SITEVI Innovation Award in 2021.",
+    "short_description": "French optics and imaging engineering firm. Its ITRIA machine (Instrument de Tri de Raisin par IA) checks crates of harvest grapes for foreign objects, mildew, berry size and colour, developed with the UPR Champagne Le Mesnil cooperative using deep learning. The firm calls it an industrial prototype whose algorithms are updated each harvest. ITRIA won a bronze SITEVI Innovation Award in 2021.",
     "source_urls": [
       "https://rd-vision.com/du-bronze-pour-notre-machine-itria-aux-sitevi-innovation-awards/",
       "https://rd-vision.com/cas-clients/analyse-de-recolte-de-raisins/",
@@ -36350,7 +36350,7 @@
     "vertical": "wine",
     "ai_use_case": "voice ai that turns vineyard field notes into structured records",
     "ai_maturity": "shipping",
-    "short_description": "Voice AI assistant for agriculture: calls, voice notes and photos become spray registers, plot observations and tasks. Lists viticulture and cider among the crops served and exhibits at SIVAL 2027, where the product is marked as a SIVAL d'argent innovation award. Horizontal farm tool, not wine only.",
+    "short_description": "Voice AI assistant for agriculture: calls, voice notes and photos become spray registers, plot observations and tasks. Lists viticulture and cider among the crops served and exhibits at SIVAL 2027, where the product is listed with a SIVAL d'argent (silver) innovation award. Horizontal farm tool, not wine only.",
     "source_urls": [
       "https://www.tellia.com/",
       "https://www.sival-angers.com/produit/tellia/",
@@ -36368,7 +36368,7 @@
     "vertical": "wine",
     "ai_use_case": "connected pest traps with image recognition and agroclimatic risk data",
     "ai_maturity": "shipping",
-    "short_description": "Provides the CapTrap connected insect traps and the metIS agroclimatic risk service, with viticulture among the sectors served. Its SIVAL 2027 listing says that, depending on the model, the traps use motion detection or deep learning image recognition to identify and count pests. The AI statement comes from the exhibitor listing, not the vendor page fetched.",
+    "short_description": "Provides the CapTrap connected insect traps and the metIS agroclimatic risk service, with viticulture among the sectors served. Its SIVAL 2027 listing says that, depending on the model, the traps use motion detection or deep learning image recognition to identify and count pests. The AI statement comes from the exhibitor listing, not the company's own product page.",
     "source_urls": [
       "https://www.cap2020.online/captrap",
       "https://www.sival-angers.com/produit/pieges-connectes-captrap/",
@@ -36386,7 +36386,7 @@
     "vertical": "wine",
     "ai_use_case": "ai species identification from vineyard cameras and audio for biodiversity reporting",
     "ai_maturity": "shipping",
-    "short_description": "Biodiversity observatory that installs cameras, sound and ultrasound recorders on sites including wine estates. Its BioAtlas platform uses automatic recognition algorithms with validation by ecologists and reports indicators for labels and CSRD.",
+    "short_description": "Biodiversity observatory that installs cameras, sound and ultrasound recorders on sites including wine estates. Its BioAtlas platform uses AI to identify species, with checks by ecologists. It reports indicators for labels and EU sustainability reporting (CSRD).",
     "source_urls": [
       "https://every1counts.life/fr/",
       "https://every1counts.life/fr/mentions-legales",
@@ -36559,7 +36559,7 @@
     "vertical": "wine",
     "ai_use_case": "emotion based wine recommendation by qr questionnaire",
     "ai_maturity": "none",
-    "short_description": "QR based wine choice method used by restaurants, shops and wineries: a short questionnaire about mood, company and occasion returns matching wines from that venue's own list. Cabrero e Hijos put it in its four AltoAragon cash and carry stores in December 2026. It makes no AI claim and says it works from psychology, not an algorithm.",
+    "short_description": "QR-based wine choice method used by restaurants, shops and wineries: a short questionnaire about mood, company and occasion returns matching wines from that venue's own list. Cabrero e Hijos put it in its four AltoAragon cash and carry stores in December 2026. It makes no AI claim and says it works from psychology, not an algorithm.",
     "source_urls": [
       "https://winemind.cloud/",
       "https://www.eldiariodehuesca.com/sociedad/cash-carry-cabrero-hijos-implantan-sumiller-eres-tu-facilitar-vino-idoneo-traves-emociones_30000133_102.html"

@@ -10637,7 +10637,7 @@
   ],
   "ai_use_case": "machine learning grapevine phenotyping and prediction",
   "ai_maturity": "research",
-  "short_description": "Co-author of grapevine ML papers at MATE. A 2022 paper evaluates grapevine cultivar classification from morphological traits with the random forest method. A 2026 paper uses RGB phenotyping of leaves to discriminate cultivars. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "Co-author of grapevine ML papers at MATE. A 2022 paper evaluates grapevine cultivar classification from morphological traits with the random forest method. A 2026 paper uses RGB phenotyping of leaves to discriminate cultivars. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.3390/plants11243428",
    "https://doi.org/10.1556/446.2026.00335"
@@ -10658,7 +10658,7 @@
   ],
   "ai_use_case": "machine learning grapevine phenotyping and prediction",
   "ai_maturity": "research",
-  "short_description": "Co-author of a 2024 Biosystems Engineering paper on predicting grapevine berry sunburn damage with machine learning and of RGB leaf phenotyping papers on grapevine at MATE. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "Co-author of a 2024 Biosystems Engineering paper on predicting grapevine berry sunburn damage with machine learning and of RGB leaf phenotyping papers on grapevine at MATE. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.1016/j.biosystemseng.2024.12.006",
    "https://doi.org/10.1556/446.2026.00335"
@@ -10679,7 +10679,7 @@
   ],
   "ai_use_case": "machine learning grapevine phenotyping and prediction",
   "ai_maturity": "research",
-  "short_description": "Author of grapevine leaf disease segmentation (2023) and proximal aerial image disease detection (2024) papers from Cluj-Napoca, plus a 2025 precision viticulture review. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "Author of grapevine leaf disease segmentation (2023) and proximal aerial image disease detection (2024) papers from Cluj-Napoca, plus a 2025 precision viticulture review. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.15439/2023f7053",
    "https://doi.org/10.1016/j.heliyon.2024.e34017"
@@ -10700,7 +10700,7 @@
   ],
   "ai_use_case": "machine learning grapevine phenotyping and prediction",
   "ai_maturity": "research",
-  "short_description": "Co-author of grapevine leaf disease segmentation evaluation (2023) and of a vine disease detection paper using proximal aerial images (2024), with the Cluj-Napoca group. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "Co-author of grapevine leaf disease segmentation evaluation (2023) and of a vine disease detection paper using proximal aerial images (2024), with the Cluj-Napoca group. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.15439/2023f7053",
    "https://doi.org/10.1016/j.heliyon.2024.e34017"
@@ -10721,7 +10721,7 @@
   ],
   "ai_use_case": "ai and iot grapevine disease detection",
   "ai_maturity": "pilot",
-  "short_description": "First author of a 2023 paper on intelligent grapevine disease detection with an IoT sensor network and a 2025 IEEE Access AIoT study, run with the Murfatlar Research Station for Viticulture and Enology. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "First author of a 2023 paper on intelligent grapevine disease detection with an IoT sensor network and a 2025 IEEE Access AIoT study, run with the Murfatlar Research Station for Viticulture and Enology. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.3390/bioengineering10091021",
    "https://doi.org/10.1109/access.2025.3567454"
@@ -10742,7 +10742,7 @@
   ],
   "ai_use_case": "machine learning wine recognition from nmr and raman data",
   "ai_maturity": "research",
-  "short_description": "Co-author of a 2025 Beverages paper on machine learning for wine recognition from 1H-NMR spectroscopy and a 2024 Food Chemistry paper fusing NMR and Raman data for wine recognition models. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "Co-author of a 2025 Beverages paper on machine learning for wine recognition from 1H-NMR spectroscopy and a 2024 Food Chemistry paper fusing NMR and Raman data for wine recognition models. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.3390/beverages11020045",
    "https://doi.org/10.1016/j.foodchem.2024.140245"
@@ -10763,7 +10763,7 @@
   ],
   "ai_use_case": "wine quality prediction under climate change",
   "ai_maturity": "research",
-  "short_description": "Co-author of a 2025 Beverages paper combining machine learning, statistics and systems thinking to predict wine quality under climate change and a 2026 Kybernetes study on ML and system dynamics for Slovenian viticulture. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "Co-author of a 2025 Beverages paper combining machine learning, statistics and systems thinking to predict wine quality under climate change and a 2026 Kybernetes study on ML and system dynamics for Slovenian viticulture. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.3390/beverages11040116",
    "https://doi.org/10.1108/k-04-2025-1069"
@@ -10784,7 +10784,7 @@
   ],
   "ai_use_case": "wine quality prediction under climate change",
   "ai_maturity": "research",
-  "short_description": "Co-author with Skraba of the 2025 Beverages wine quality and climate machine learning paper and the 2026 study on ML and system dynamics for climate-resilient Slovenian viticulture. Role and current employment are taken from paper affiliations and may be out of date; no last_seen date is set.",
+  "short_description": "Co-author with Skraba of the 2025 Beverages wine quality and climate machine learning paper and the 2026 study on ML and system dynamics for climate-resilient Slovenian viticulture. Role and current employment are taken from paper affiliations and may be out of date.",
   "source_urls": [
    "https://doi.org/10.3390/beverages11040116",
    "https://doi.org/10.1108/k-04-2025-1069"
@@ -11473,7 +11473,7 @@
   ],
   "ai_use_case": "machine learning for wine authentication from nmr data",
   "ai_maturity": "research",
-  "short_description": "Dana Alina Magdas is listed on the INCDTIM staff page as Senior Researcher I and Scientific Director, in the isotopic, elemental and molecular fingerprinting group. Magdas co-authored a 2025 paper on machine learning for wine recognition based on 1H-NMR spectroscopy. The last-seen date is the modification date in the staff page metadata.",
+  "short_description": "Dana Alina Magdas is listed on the INCDTIM staff page as Senior Researcher I and Scientific Director, in the isotopic, elemental and molecular fingerprinting group. Magdas co-authored a 2025 paper on machine learning for wine recognition based on 1H-NMR spectroscopy.",
   "source_urls": [
    "https://ro.itim-cj.ro/acasa/personal/",
    "https://doi.org/10.3390/beverages11020045"
@@ -11557,7 +11557,7 @@
   ],
   "ai_use_case": "convolutional neural networks for malting barley quality",
   "ai_maturity": "research",
-  "short_description": "Michał Kozłowski is first author of a 2024 study that classifies malting barley kernel defects and varieties with a deep neural network and a mechanical sorting system. Kozłowski also co-authored a 2019 chapter on barley defect identification with convolutional neural networks. The current post rests on the paper affiliation only. The 2019 record gives a year without a day, so first_seen uses the 2024 paper.",
+  "short_description": "Michał Kozłowski is first author of a 2024 study that classifies malting barley kernel defects and varieties with a deep neural network and a mechanical sorting system. Kozłowski also co-authored a 2019 chapter on barley defect identification with convolutional neural networks. The current post rests on the paper affiliation only.",
   "source_urls": [
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11436987/",
    "https://doi.org/10.1007/978-3-030-23762-2_17"
@@ -11727,7 +11727,7 @@
   ],
   "ai_use_case": "machine learning prediction of whisky odour from molecular composition",
   "ai_maturity": "research",
-  "short_description": "First author of a 2024 study from Fraunhofer IVV that combined automated chemical analysis, an 11 person sensory panel and machine learning to predict the odour of whiskies from their molecules. Also co-authored the OWSum odour prediction algorithm. The role is as stated in those papers.",
+  "short_description": "First author of a 2024 study from Fraunhofer IVV that combined automated chemical analysis, an 11-person sensory panel and machine learning to predict the odour of whiskies from their molecules. Also co-authored the OWSum odour prediction algorithm. The role is as stated in those papers.",
   "source_urls": [
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659623/",
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164323/"
@@ -11773,7 +11773,7 @@
   ],
   "ai_use_case": "object detection and tracking of grape bunches from drone video",
   "ai_maturity": "research",
-  "short_description": "Researcher in the Wageningen Information Technology Group and first author of GrapeMOTS, a drone vineyard dataset with annotated grape bunches for object detection and tracking (2024). Co-authored a 2025 AI framework for smartphone based grape detection and vineyard management. The role is as stated in those papers.",
+  "short_description": "Researcher in the Wageningen Information Technology Group and first author of GrapeMOTS, a drone vineyard dataset with annotated grape bunches for object detection and tracking (2024). Co-authored a 2025 AI framework for smartphone-based grape detection and vineyard management. The role is as stated in those papers.",
   "source_urls": [
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11063988/",
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11869025/"
@@ -11815,7 +11815,7 @@
   ],
   "ai_use_case": "preference ai linking beer components to consumer liking",
   "ai_maturity": "shipping",
-  "short_description": "Researcher at the Kirin Holdings Institute for Future Beverages who developed FJWLA, a preference AI that combines consumer survey and component analysis data. ITmedia reported in November 2026 that Kirin Beer used it for the first time on a product in the Harekaze renewal. The article gives the name as 藤原優人 and the English spelling here is unconfirmed.",
+  "short_description": "Researcher at the Kirin Holdings Institute for Future Beverages who developed FJWLA, a preference AI that combines consumer survey and component analysis data. ITmedia reported in November 2026 that Kirin Beer used it on a product for the first time in relaunching Harekaze. The article gives the name as 藤原優人 and the English spelling here is unconfirmed.",
   "source_urls": [
    "https://www.itmedia.co.jp/business/articles/2611/11/news008.html",
    "https://www.kirinholdings.com/jp/newsroom/release/2025/1212_01.html"
@@ -12005,7 +12005,7 @@
   ],
   "ai_use_case": "image-based yeast counting and fermentation data for craft breweries",
   "ai_maturity": "pilot",
-  "short_description": "Leads the team behind Microbrew.ar, a web and mobile platform for yeast reuse and fermentation records in craft breweries, built with the software company Innqube. The automatic cell count and viability estimate from photographs was still in validation in November 2026. The two news articles cited appear to rest on the same CONICET material and count as one source; the second source is a 2025 brewing yeast paper.",
+  "short_description": "Leads the team behind Microbrew.ar, a web and mobile platform for yeast reuse and fermentation records in craft breweries, built with the software company Innqube. The automatic cell count and viability estimate from photographs was still in validation in November 2026. The two news articles cited appear to rest on the same CONICET material.",
   "source_urls": [
    "https://www.rionegro.com.ar/sociedad/ciencia-e-inteligencia-artificial-al-servicio-de-la-cerveza-artesanal-cientificos-del-conicet-crearon-microbrew-ar-4801535/",
    "https://www.lagaceta.com.ar/nota/1162788/sociedad/datos-e-ia-para-mejorar-cerveza-artesanal-asi-funciona-plataforma-creada-argentina.html",
@@ -12027,7 +12027,7 @@
   ],
   "ai_use_case": "data platform and ai cell counting for brewery yeast management",
   "ai_maturity": "pilot",
-  "short_description": "Member of the Microbrew.ar team at IPATEC, quoted in November 2026 on why small breweries struggle to run yeast controls without a laboratory. The platform combines fermentation records with an AI cell counting feature still in validation. The two news articles appear to rest on the same CONICET material and count as one source; the second source is a 2025 paper on brewing applications of Saccharomyces eubayanus.",
+  "short_description": "Member of the Microbrew.ar team at IPATEC, quoted in November 2026 on why small breweries struggle to run yeast controls without a laboratory. The platform combines fermentation records with an AI cell counting feature still in validation. The two news articles appear to rest on the same CONICET material. Burini also has a 2025 paper on brewing applications of Saccharomyces eubayanus.",
   "source_urls": [
    "https://www.rionegro.com.ar/sociedad/ciencia-e-inteligencia-artificial-al-servicio-de-la-cerveza-artesanal-cientificos-del-conicet-crearon-microbrew-ar-4801535/",
    "https://www.lagaceta.com.ar/nota/1162788/sociedad/datos-e-ia-para-mejorar-cerveza-artesanal-asi-funciona-plataforma-creada-argentina.html",
@@ -12049,7 +12049,7 @@
   ],
   "ai_use_case": "ai agent that composed a cachaca blend",
   "ai_maturity": "shipping",
-  "short_description": "Founding partner of the AI consultancy Futuristas.ai, which worked with the Middas cachaca brand. Middas released a 2024 limited edition of 1,000 bottles whose blend was created with AI from barrel data and ten years of feedback. Both articles may draw on brand-supplied material.",
+  "short_description": "Founding partner of the AI consultancy Futuristas.ai, which worked with the Middas cachaça brand. Middas released a 2024 limited edition of 1,000 bottles whose blend was created with AI from barrel data and ten years of feedback. Both articles may draw on brand-supplied material.",
   "source_urls": [
    "https://www.terra.com.br/vida-e-estilo/degusta/brasileiros-criam-primeira-cachaca-do-mundo-feita-por-inteligencia-artificial-saiba-o-valor,8ab85c348b4a9189342c3e616bf4e42crrk04y2e.html",
    "https://www.em.com.br/degusta/2025/01/7034699-conheca-a-cachaca-com-flocos-de-ouro-criada-por-inteligencia-artificial.html"
@@ -12090,7 +12090,7 @@
    "wine"
   ],
   "ai_use_case": "explainable ai for grape harvest and winemaking operations",
-  "ai_maturity": "pilot",
+  "ai_maturity": "research",
   "short_description": "Director of Inria Chile with a doctorate in artificial intelligence. In May 2024 Vina Concha y Toro announced Vendimia 5.0, an initiative with Inria Chile to build explainable AI tools for grape harvest and winemaking.",
   "source_urls": [
    "https://conchaytoro.com/en/?p=67574",
@@ -12282,7 +12282,7 @@
   ],
   "ai_use_case": "ai insights engine inside brewery management software",
   "ai_maturity": "shipping",
-  "short_description": "Pulkit K. Agrawal founded Beer30 brewery management software after working as a process engineer at Ballast Point Brewing. In October 2026 the company launched Beer30 Insights, an AI insights engine that works on a brewery's own data.",
+  "short_description": "Pulkit K. Agrawal founded The 5th Ingredient, which makes Beer30 brewery management software, after working as a process engineer at Ballast Point Brewing. In October 2026 the company launched Beer30 Insights, an AI insights engine that works on a brewery's own data.",
   "source_urls": [
    "https://the5thingredient.com/beer30-insights-press-release/",
    "https://the5thingredient.com/team/"
@@ -12302,7 +12302,7 @@
   ],
   "ai_use_case": "ai data capture and reporting in winery software",
   "ai_maturity": "shipping",
-  "short_description": "Ashley Leonard is founder and CEO of InnoVint, a winery production software company. Leonard holds a viticulture and enology degree from UC Davis. In January 2026 InnoVint announced AI features for analysis import, report generation plus work order creation.",
+  "short_description": "Ashley Leonard is founder and CEO of InnoVint, a winery production software company. Leonard holds a viticulture and enology degree from UC Davis. In January 2026 InnoVint announced AI features for analysis import, report generation and work order creation.",
   "source_urls": [
    "https://www.innovint.us/about/",
    "https://www.innovint.us/insight/intelligent-winery-workflows-powered-by-ai/"
@@ -12322,7 +12322,7 @@
   ],
   "ai_use_case": "ai taste profile recommendation for wine",
   "ai_maturity": "shipping",
-  "short_description": "Pam Dillon is CEO and co-founder of Preferabli, a sensory AI recommendation platform for wine, spirits or food. In June 2026 The Wine Society partnered with Preferabli for AI-based wine recommendations.",
+  "short_description": "Pam Dillon is CEO and co-founder of Preferabli, a sensory AI recommendation platform for wine, spirits and food. In June 2026 The Wine Society partnered with Preferabli for AI-based wine recommendations.",
   "source_urls": [
    "https://www.prnewswire.co.uk/news-releases/the-wine-society-announces-partnership-with-preferabli-302791698.html",
    "https://harpers.co.uk/news/fullstory.php/aid/35931/The_Wine_Society_embraces_AI-powered_recommendations.html"
@@ -12342,8 +12342,8 @@
    "wine"
   ],
   "ai_use_case": "digital twins and sensors for vineyard irrigation",
-  "ai_maturity": "shipping",
-  "short_description": "Devon Wright is co-founder and CEO of Lumo, a precision irrigation company that describes itself as building hardware with soil sensors plus digital twins for specialty crops including vineyards. Wright is listed as a speaker on building AI-powered vineyard tools at the 2027 Unified Wine and Grape Symposium.",
+  "ai_maturity": "pilot",
+  "short_description": "Devon Wright is co-founder and CEO of Lumo, a precision irrigation company that describes itself as building hardware with soil sensors and digital twins for specialty crops including vineyards. Wright is listed as a speaker on building AI-powered vineyard tools at the 2027 Unified Wine and Grape Symposium. The pages read do not name an AI feature in Lumo's own product.",
   "source_urls": [
    "https://www.unifiedsymposium.org/session/dirt-to-dashboard-building-ai-powered-tools-across-vineyard-operations/",
    "https://lumo.ag/team/"
@@ -12364,7 +12364,7 @@
   ],
   "ai_use_case": "ai tools for vineyard operations",
   "ai_maturity": "pilot",
-  "short_description": "McKenna Jeffries manages vineyard properties in the San Benito, Monterey plus San Luis Obispo counties for Vineyard Professional Services. The Unified Symposium says Jeffries develops and implements AI-powered tools and data-driven solutions across vineyard operations. The Vineyard Team board page spells the surname Jefferies.",
+  "short_description": "McKenna Jeffries manages vineyard properties in the San Benito, Monterey and San Luis Obispo counties for Vineyard Professional Services. The Unified Symposium says Jeffries develops and implements AI-powered tools and data-driven solutions across vineyard operations. The Vineyard Team board page spells the surname Jefferies.",
   "source_urls": [
    "https://www.unifiedsymposium.org/session/dirt-to-dashboard-building-ai-powered-tools-across-vineyard-operations/",
    "https://www.vineyardteam.org/board-of-directors/"
@@ -12405,7 +12405,7 @@
    "wine"
   ],
   "ai_use_case": "machine learning prediction of grapevine freezing tolerance",
-  "ai_maturity": "shipping",
+  "ai_maturity": "research",
   "short_description": "Jason Londo is an associate professor of fruit crop physiology at Cornell AgriTech. Londo co-authored NYUS.2, an automated machine learning model that predicts grapevine freezing tolerance across North America. Londo also co-authored the VineColD database for monitoring cold hardiness.",
   "source_urls": [
    "https://cals.cornell.edu/people/jason-londo",
@@ -12427,7 +12427,7 @@
    "wine"
   ],
   "ai_use_case": "machine learning prediction of grapevine freezing tolerance",
-  "ai_maturity": "shipping",
+  "ai_maturity": "research",
   "short_description": "Hongrui Wang is first author of NYUS.2, an automated machine learning model for grapevine freezing tolerance. Wang is also first author on the VineColD database for tracking cold hardiness. Both papers list a Cornell AgriTech affiliation; the current role is not confirmed.",
   "source_urls": [
    "https://doi.org/10.1093/hr/uhad286",
@@ -12491,7 +12491,7 @@
   ],
   "ai_use_case": "foundation models for grape cluster phenotyping",
   "ai_maturity": "research",
-  "short_description": "Luis Diaz-Garcia works in viticulture and enology at UC Davis. Diaz-Garcia's 2024 and 2025 papers use segmentation foundation models to measure grape cluster architecture, compactness plus yield traits.",
+  "short_description": "Luis Diaz-Garcia works in viticulture and enology at UC Davis. Diaz-Garcia's 2024 and 2025 papers use segmentation foundation models to measure grape cluster architecture, compactness and yield traits.",
   "source_urls": [
    "https://pubmed.ncbi.nlm.nih.gov/38939746/",
    "https://pubmed.ncbi.nlm.nih.gov/41353497/"
@@ -12617,7 +12617,7 @@
   ],
   "ai_use_case": "computer vision yield forecasting from farm video (GreenView)",
   "ai_maturity": "shipping",
-  "short_description": "Co-founder and CEO of Bitwise Agronomy, whose GreenView product uses AI on video footage to forecast crop yield. AgriFutures lists wine grapes among the crops GreenView works with; the company's current About page focuses on berry growers. Dates are page metadata (AgriFutures 2024, About page modified June 2026).",
+  "short_description": "Co-founder and CEO of Bitwise Agronomy, whose GreenView product uses AI on video footage to forecast crop yield. AgriFutures lists wine grapes among the crops GreenView works with; the company's current About page focuses on berry growers.",
   "source_urls": [
    "https://agrifutures.com.au/people/fiona-turner/",
    "https://bitwiseag.com/about/"
@@ -12765,7 +12765,7 @@
   ],
   "ai_use_case": "smartphone and camera imaging of vineyards",
   "ai_maturity": "research",
-  "short_description": "Principal Scientist in viticulture and program leader at SARDI, previously National Viticulturist at Treasury Wine Estates (2011 to 2015). The profile describes smartphone and action camera systems for vine water status and trunk disease. Co-author of a 2021 paper on instance segmentation of stomata and a 2026 paper mapping vine leaf area from smartphone images.",
+  "short_description": "Principal Scientist in viticulture and programme leader at SARDI, previously National Viticulturist at Treasury Wine Estates (2011 to 2015). The profile describes smartphone and action camera systems for vine water status and trunk disease. Co-author of a 2021 paper on instance segmentation of stomata and a 2026 paper mapping vine leaf area from smartphone images.",
   "source_urls": [
    "https://researchers.adelaide.edu.au/profile/paul.petrie",
    "https://doi.org/10.1155/ajgw/4187566"
@@ -12786,7 +12786,7 @@
   ],
   "ai_use_case": "machine learning identification of whisky from portable raman spectra",
   "ai_maturity": "research",
-  "short_description": "Researcher at Adelaide University and co-author of a 2024 paper on learning algorithms for identifying whisky with portable Raman spectroscopy. The profile page was read for name and institution only.",
+  "short_description": "Researcher at Adelaide University and co-author of a 2024 paper on learning algorithms for identifying whisky with portable Raman spectroscopy. The profile page confirms the institution, not the AI work.",
   "source_urls": [
    "https://researchers.adelaide.edu.au/profile/erik.schartner",
    "https://doi.org/10.1016/j.crfs.2024.100729"
@@ -13145,7 +13145,7 @@
   ],
   "ai_use_case": "ai assistant for factory floor operations",
   "ai_maturity": "shipping",
-  "short_description": "Venezuelan founder who set up Allie in Mexico with Nicolas DeGiorgis, an AI company for heavy industry and manufacturing. Interviewed as CEO and co-founder, Sandoval described using AI and mathematical models on plant machine and sensor data, with food and beverage among the sectors served. A 2025 article names Heineken among Allie's food and beverage customers.",
+  "short_description": "Venezuelan founder who set up Allie, an AI company for heavy industry and manufacturing, in Mexico with Nicolas DeGiorgis. Interviewed as CEO and co-founder, Sandoval described using AI and mathematical models on plant machine and sensor data, with food and beverage among the sectors served. A 2025 article names Heineken among Allie's food and beverage customers.",
   "source_urls": [
    "https://www.elnacional.com/2023/09/allie-la-startup-creada-por-un-venezolano-que-desarrollo-una-solucion-tecnologica-basada-en-ia-para-las-fabricas/",
    "https://www.corresponsables.com/mx/buen-gobierno/allie-systems-ayuda-a-las-empresas-a-ser-sostenibles-con-la-inteligencia-artificial/",
@@ -13167,7 +13167,7 @@
   ],
   "ai_use_case": "ai assistant for factory floor operations",
   "ai_maturity": "shipping",
-  "short_description": "Co-founded Allie with Alex Sandoval, an AI company for heavy industry and manufacturing whose FactoryGPT assistant answers questions about plant operations. A 2025 article names Heineken among Allie's food and beverage customers.",
+  "short_description": "Co-founded Allie, an AI company for heavy industry and manufacturing, with Alex Sandoval. Its FactoryGPT assistant answers questions about plant operations. A 2025 article names Heineken among Allie's food and beverage customers.",
   "source_urls": [
    "https://www.elnacional.com/2023/09/allie-la-startup-creada-por-un-venezolano-que-desarrollo-una-solucion-tecnologica-basada-en-ia-para-las-fabricas/",
    "https://mundostartups.com/allie-lleva-inteligencia-artificial-a-las-fabricas/11360"
