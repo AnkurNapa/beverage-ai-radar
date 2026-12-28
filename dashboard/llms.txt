@@ -1,6 +1,6 @@
 # Beverage-AI Radar
 
-> A curated, source-cited landscape of 2340 companies applying artificial intelligence, machine learning and data analytics to the beer, whiskey and wine industries, plus the wider food and beverage majors and data platforms working alongside them. Maintained by Ankur Napa. Last updated 2026-12-28.
+> A curated, source-cited landscape of 2353 companies applying artificial intelligence, machine learning and data analytics to the beer, whiskey and wine industries, plus the wider food and beverage majors and data platforms working alongside them. Maintained by Ankur Napa. Last updated 2026-12-28.
 
 ## What this is
 
@@ -11,8 +11,8 @@ human confirms them. Treat `verified: false` as provisional.
 
 ## Coverage
 
-- Verticals: wine (717), beer (580), multiple (569), food (246), whiskey (199), non_alcoholic (29)
-- Countries: United States (519), unknown (328), United Kingdom (166), Germany (161), India (121), France (112), Australia (94), Italy (93), Spain (59), China (59), Japan (53), Canada (52)
+- Verticals: wine (722), beer (586), multiple (570), food (247), whiskey (199), non_alcoholic (29)
+- Countries: United States (519), unknown (330), United Kingdom (166), Germany (161), India (121), France (112), Australia (94), Italy (93), Spain (59), China (59), Japan (53), Canada (53)
 
 ## Data
 

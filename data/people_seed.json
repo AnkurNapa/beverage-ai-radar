@@ -13132,5 +13132,138 @@
   ],
   "first_seen": "2024-11-14",
   "last_seen": "2024-11-14"
+ },
+ {
+  "name": "Alex Sandoval",
+  "role": "CEO and co-founder, Allie",
+  "company": "Allie AI",
+  "company_is_current": null,
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "ai assistant for factory floor operations",
+  "ai_maturity": "shipping",
+  "short_description": "Venezuelan founder who set up Allie in Mexico with Nicolas DeGiorgis, an AI company for heavy industry and manufacturing. Interviewed as CEO and co-founder, Sandoval described using AI and mathematical models on plant machine and sensor data, with food and beverage among the sectors served. A 2025 article names Heineken among Allie's food and beverage customers.",
+  "source_urls": [
+   "https://www.elnacional.com/2023/09/allie-la-startup-creada-por-un-venezolano-que-desarrollo-una-solucion-tecnologica-basada-en-ia-para-las-fabricas/",
+   "https://www.corresponsables.com/mx/buen-gobierno/allie-systems-ayuda-a-las-empresas-a-ser-sostenibles-con-la-inteligencia-artificial/",
+   "https://mundostartups.com/allie-lleva-inteligencia-artificial-a-las-fabricas/11360"
+  ],
+  "first_seen": "2023-09-23",
+  "last_seen": "2025-07-30",
+  "location": "Mexico"
+ },
+ {
+  "name": "Nicolas DeGiorgis",
+  "role": "Co-founder, Allie",
+  "company": "Allie AI",
+  "company_is_current": null,
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "ai assistant for factory floor operations",
+  "ai_maturity": "shipping",
+  "short_description": "Co-founded Allie with Alex Sandoval, an AI company for heavy industry and manufacturing whose FactoryGPT assistant answers questions about plant operations. A 2025 article names Heineken among Allie's food and beverage customers.",
+  "source_urls": [
+   "https://www.elnacional.com/2023/09/allie-la-startup-creada-por-un-venezolano-que-desarrollo-una-solucion-tecnologica-basada-en-ia-para-las-fabricas/",
+   "https://mundostartups.com/allie-lleva-inteligencia-artificial-a-las-fabricas/11360"
+  ],
+  "first_seen": "2023-09-23",
+  "last_seen": "2025-07-30",
+  "location": "Mexico"
+ },
+ {
+  "name": "Dominic Dinardo",
+  "role": "CEO and co-founder, Aforza",
+  "company": "Aforza",
+  "company_is_current": true,
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "ai sales execution and trade promotion for drinks producers",
+  "ai_maturity": "shipping",
+  "short_description": "CEO and co-founder of Aforza, which makes AI, cloud and mobile software for consumer goods companies. In January 2025 Aforza announced that BrewDog, a customer of over three years, would adopt its Ava AI for on-trade sales. Aforza also lists Namibia Breweries as a customer.",
+  "source_urls": [
+   "https://aforza.com/leadership/",
+   "https://www.prnewswire.com/news-releases/cloud-and-mobile-solution-aforza-advances-digital-transformation-of-consumer-goods-companies-with-22-million-series-a-301353870.html",
+   "https://timesofindia.indiatimes.com/technology/tech-news/ltimindtree-to-setup-training-academy-in-association-with-aforza/articleshow/109079198.cms",
+   "https://aforza.com/press-release-brewdog-expands-partnership-with-aforza-to-drive-on-trade-success-and-embrace-the-power-of-ava-aforzas-vertical-ai/",
+   "https://aforza.com/namibia-breweries/"
+  ],
+  "first_seen": "2021-08-12",
+  "last_seen": "2025-01-27"
+ },
+ {
+  "name": "Leandro Maciel de Almeida",
+  "role": "Co-founder and CTO, Aromalytics; professor, Centro de Informatica, UFPE",
+  "company": "Aromalytics",
+  "company_is_current": true,
+  "location": "Recife, Brazil",
+  "linkedin": null,
+  "vertical": "multiple",
+  "verticals": [
+   "whiskey",
+   "beer"
+  ],
+  "ai_use_case": "electronic nose with ai to detect methanol and adulteration in drinks",
+  "ai_maturity": "pilot",
+  "short_description": "Co-founder and CTO of Aromalytics and a professor at the Centro de Informatica of the Federal University of Pernambuco (UFPE). Almeida explains in 2025 press coverage how the team's electronic nose feeds aroma data to AI that learns the signature of a drink, to flag methanol or dilution in alcoholic beverages; the methanol version had then been tested only in the laboratory. The company site also lists proofs of concept that include hops.",
+  "source_urls": [
+   "https://www.diariodepernambuco.com.br/tecnologia/2026/08/11721003-professor-da-ufpe-lidera-tecnologia-de-nariz-eletronico-que-identifica-aromas-com-ia.html",
+   "https://jovempan.com.br/brasil/pesquisadores-brasileiros-criam-teste-rapido-para-bebidas-adulteradas/",
+   "https://canaltech.com.br/ciencia/nariz-eletronico-brasil-ja-tem-teste-rapido-que-identifica-bebida-com-metanol/",
+   "https://aromalyticsai.com/"
+  ],
+  "first_seen": "2025-10-20",
+  "last_seen": "2026-08-12"
+ },
+ {
+  "name": "Peter Watts",
+  "role": "Managing Director, Canadian Malting Barley Technical Centre (CMBTC)",
+  "company": "Canadian Malting Barley Technical Centre (CMBTC)",
+  "company_is_current": true,
+  "location": "Winnipeg, Canada",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "image-based ai barley variety purity testing",
+  "ai_maturity": "pilot",
+  "short_description": "Managing Director of the CMBTC, a not-for-profit malting barley research centre in Winnipeg, in post since 2014 according to the staff page. In a September 2025 GrainsWest article Watts describes the CMBTC and ZoomAgri partnership, begun in 2023, to build an AI algorithm that identifies and scores varietal purity for 11 Canadian malting and feed barley varieties. Two ZoomAgri units were installed in May 2025 and the algorithm was still in development, with 96 to 98 per cent accuracy targeted.",
+  "source_urls": [
+   "https://cmbtc.com/about/staff",
+   "https://grainswest.com/2025/09/ai-revolution-improves-analysis/"
+  ],
+  "first_seen": "2025-09-01",
+  "last_seen": "2025-09-01"
+ },
+ {
+  "name": "Matti Järveläinen",
+  "role": "Co-founder, Collo (ColloidTek Oy)",
+  "company": "Collo (ColloidTek Oy)",
+  "company_is_current": null,
+  "location": "Tampere, Finland",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "radio frequency liquid fingerprinting with AI analytics for CIP and changeover optimisation",
+  "ai_maturity": "shipping",
+  "short_description": "Co-founder of Collo, whose analyser reads liquids in the pipe with a radio frequency sensor and uses AI to turn the signal into process insight for food and beverage plants, including cleaning and product changeovers. The research behind it began at Tampere University of Technology in 2015. IoT Insider quoted Järveläinen as CEO in August 2024 when Collo raised 5 million euros.",
+  "source_urls": [
+   "https://www.collo.fi/about",
+   "https://www.collo.fi/our-innovation",
+   "https://www.iotinsider.com/industries/industrial/iot-analyser-company-collo-secures-e5-million-in-funding/"
+  ],
+  "first_seen": "2024-08-13",
+  "last_seen": "2024-08-13"
  }
 ]

@@ -34378,13 +34378,15 @@
     "vertical": "food",
     "ai_use_case": "generative ai platform for personalised marketing content",
     "ai_maturity": "shipping",
-    "short_description": "Global snacking group. On 26 September 2024 it announced a new platform with Accenture and Publicis Groupe that uses AI and generative AI to create personalised text, images and video for its brands, on a data core that processes real-time data. The evidence is a marketing and content platform, not production or supply chain AI. No later dated evidence was read in this pass.",
+    "short_description": "Global snacking group. On 26 September 2024 it announced a new platform with Accenture and Publicis Groupe that uses AI and generative AI to create personalised text, images and video for its brands, on a data core that processes real-time data. In 2026 it was reported to be using AI in product development too: Retail Gazette described a tool that generates recipe ideas for experts to assess and The Business Times reported AI in flavour work at its Singapore technical centre.",
     "source_urls": [
       "https://ir.mondelezinternational.com/news-releases/news-release-details/mondelez-international-joins-forces-accenture-and-publicis",
-      "https://newsroom.accenture.com/news/2024/mondelez-international-joins-forces-with-accenture-and-publicis-groupe-to-advance-ai-powered-marketing-capabilities"
+      "https://newsroom.accenture.com/news/2024/mondelez-international-joins-forces-with-accenture-and-publicis-groupe-to-advance-ai-powered-marketing-capabilities",
+      "https://www.businesstimes.com.sg/companies-markets/chilli-crab-ritz-how-ai-shaking-mondelezs-singapore-snack-lab",
+      "https://www.retailgazette.co.uk/blog/2026/07/loreal-and-mondelez-turn-to-ai-to-speed-up-product-innovation/"
     ],
     "first_seen": "2024-09-26",
-    "last_seen": "2024-09-26",
+    "last_seen": "2026-10-31",
     "discovered_by": "scout:browser_pw",
     "verified": false
   },
@@ -36586,5 +36588,141 @@
     "discovered_by": "scout:wine",
     "verified": false,
     "first_seen": "2026-07-29"
+  },
+  {
+    "name": "Wines of Argentina (WofA)",
+    "domain": "winesofargentina.org",
+    "hq_location": "Mendoza, Argentina",
+    "vertical": "wine",
+    "ai_use_case": "wine knowledge connector for chatgpt and claude plus a site assistant",
+    "ai_maturity": "shipping",
+    "short_description": "Export promotion body for Argentine wine, whose member wineries account for 78% of the country's wine exports according to Vinalitica. It publishes an MCP connector that lets people ask ChatGPT or Claude about Argentine wineries, regions and grapes using its own content, with no login needed. An AI assistant has run on its website and blog since 10 December 2026 in Spanish, English and Portuguese. The AI account is its own; the independent source covers its data partnership with Vinalitica.",
+    "source_urls": [
+      "https://winesofargentina.org/es/programs/ia",
+      "https://www.vinetur.com/es/20261220113692/wines-of-argentina-will-use-customs-data-to-track-members-exports.html"
+    ],
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-20",
+    "discovered_by": "curated",
+    "verified": false
+  },
+  {
+    "name": "Vinalitica",
+    "domain": "vinalitica.com",
+    "vertical": "wine",
+    "ai_use_case": "plain language questions on wine trade and customs data",
+    "ai_maturity": "shipping",
+    "short_description": "Wine market data platform built on customs records, showing importers, exporters, brands, prices and volumes across about 20 import markets plus exports from Argentina and Chile. Its assistant, Vini, answers plain language questions and builds dashboards; the site does not name the model behind it. In December 2026 it became strategic data partner of Wines of Argentina. It lists Bodegas Bianchi and Les Grands Chais de France among its users.",
+    "source_urls": [
+      "https://vinalitica.com",
+      "https://www.vinalitica.com/vini.html",
+      "https://winesofargentina.org/es/programs/ia",
+      "https://www.vinetur.com/es/20261220113692/wines-of-argentina-will-use-customs-data-to-track-members-exports.html"
+    ],
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "discovered_by": "curated",
+    "verified": false
+  },
+  {
+    "name": "GrainSense",
+    "domain": "grainsense.com",
+    "hq_location": "Finland",
+    "vertical": "food",
+    "ai_use_case": "near infrared grain analysis for protein, moisture, oil and carbohydrate",
+    "ai_maturity": "none",
+    "short_description": "Finnish maker of near infrared grain analysers in handheld, laboratory and combine harvester versions, used by farms, mills and breweries. It says it has over 2,500 customers in more than 48 countries. DICKEY-john agreed in February 2025 to sell its products under its own brand. The pages read make no AI claim.",
+    "source_urls": [
+      "https://www.grainsense.com",
+      "https://grainsense.com/blogs/news",
+      "https://hpj.com/2025/02/27/grain-moisture-meter-industry-leader-to-partner-with-analyzer/"
+    ],
+    "first_seen": "2025-02-27",
+    "last_seen": "2026-10-30",
+    "discovered_by": "curated",
+    "verified": false
+  },
+  {
+    "name": "SolarWine",
+    "domain": "solarwine.ai",
+    "hq_location": "Yeruham, Israel",
+    "vertical": "wine",
+    "ai_use_case": "machine learning control of vineyard solar panels",
+    "ai_maturity": "pilot",
+    "total_raised": "$600,000 in funding and grants",
+    "short_description": "Israeli agrivoltaics startup that fits solar panels above vines, generating power while controlling how much sun the grapes receive. In April 2025 its CTO told ISRAEL21c that machine learning controls the panels to balance energy between the grape and the grid. The first panels went over half a dunam (500 square metres) of vines at Yerucham Winery. In August 2026 the company said it had signed its first 6 MW commercial deployment; that post does not mention AI.",
+    "source_urls": [
+      "https://solarwine.ai/",
+      "https://archive.israel21c.org/the-startup-turning-vineyards-into-energy-powerhouses/",
+      "https://solarwine.ai/insights/from-validation-to-commercial-scale"
+    ],
+    "first_seen": "2025-04-23",
+    "last_seen": "2025-04-23",
+    "key_people": "Eli Safra (CTO), Dan Goldblat (co-founder)",
+    "people": [
+      {
+        "name": "Eli Safra",
+        "role": "Chief Technical Officer"
+      },
+      {
+        "name": "Dan Goldblat",
+        "role": "Co-founder"
+      }
+    ],
+    "discovered_by": "curated",
+    "verified": false
+  },
+  {
+    "name": "Agricultural Research Organization (Volcani Institute)",
+    "domain": "agri.gov.il",
+    "hq_location": "Rishon LeZion, Israel",
+    "vertical": "wine",
+    "ai_use_case": "vineyard water stress and disease modelling",
+    "ai_maturity": "research",
+    "short_description": "Israel's public agricultural research institute. Its researchers co-authored a random forest model predicting crop water stress in a Cabernet Sauvignon vineyard for precision irrigation (2024) and a support vector machine that detected grapevine downy mildew from thermal images (2022). This is published research, not a commercial product.",
+    "source_urls": [
+      "https://www.agri.gov.il/en/home/",
+      "https://doi.org/10.1016/j.compag.2024.109578",
+      "https://doi.org/10.3390/s22093585"
+    ],
+    "first_seen": "2022-05-08",
+    "last_seen": "2024-12-01",
+    "discovered_by": "scout:frontier_companies",
+    "verified": false
+  },
+  {
+    "name": "Information Technologies Institute (CERTH-ITI)",
+    "domain": "iti.gr",
+    "hq_location": "Thessaloniki, Greece",
+    "vertical": "wine",
+    "ai_use_case": "deep learning for grape bunch segmentation and maturity estimation",
+    "ai_maturity": "research",
+    "short_description": "Public research institute of CERTH. In 2023 its researchers published the CERTH grape dataset of around 2,500 images and almost 10,000 annotated bunches, with deep learning baselines for bunch segmentation and maturity estimation in viticulture. It is a research dataset, not a product.",
+    "source_urls": [
+      "https://www.iti.gr/iti/en/home/",
+      "https://doi.org/10.3390/agronomy13081995"
+    ],
+    "first_seen": "2023-07-27",
+    "last_seen": "2023-07-27",
+    "discovered_by": "scout:frontier_companies",
+    "verified": false
+  },
+  {
+    "name": "IPATEC (CONICET-UNCo)",
+    "domain": "ipatec.conicet.gov.ar",
+    "hq_location": "Bariloche, Argentina",
+    "vertical": "beer",
+    "ai_use_case": "yeast cell counting and viability from photographs",
+    "ai_maturity": "pilot",
+    "short_description": "Public research institute in Patagonia behind Microbrew.ar, a web and mobile app that helps craft brewers reuse yeast by calculating pitch rates and keeping fermentation records. A premium version uses AI to count cells and estimate viability from a photograph; in November 2026 it was still being validated. The team also designed the Brewscopio, a low cost portable microscope with 3D printed parts. Built with the software company Innqube.",
+    "source_urls": [
+      "https://ipatec.conicet.gov.ar/",
+      "https://www.microbrew.com.ar/",
+      "https://www.rionegro.com.ar/sociedad/ciencia-e-inteligencia-artificial-al-servicio-de-la-cerveza-artesanal-cientificos-del-conicet-crearon-microbrew-ar-4801535/"
+    ],
+    "first_seen": "2026-11-17",
+    "last_seen": "2026-11-17",
+    "discovered_by": "curated",
+    "verified": false
   }
 ]
