@@ -16,6 +16,22 @@
     "sort": "2027-01-26"
   },
   {
+    "title": "ENOMAQ 2027",
+    "url": "https://www.feriazaragoza.es/enomaq",
+    "organiser": "Feria de Zaragoza",
+    "location": "Zaragoza",
+    "country": "Spain",
+    "vertical": "multiple",
+    "summary": "Trade show for wine, beer and olive oil machinery and process technology.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-01-26",
+    "end": "2027-01-28",
+    "state": "upcoming",
+    "sort": "2027-01-26"
+  },
+  {
     "title": "WSWA Access LIVE 2027",
     "url": "https://accesslive.wswa.org/",
     "organiser": "Wine & Spirits Wholesalers of America",
@@ -192,6 +208,22 @@
     "sort": "2027-03-09"
   },
   {
+    "title": "111th VLB International Brewing and Engineering Congress",
+    "url": "https://www.vlb-berlin.org/en/meschede2027",
+    "organiser": "VLB Berlin",
+    "location": "Meschede",
+    "country": "Germany",
+    "vertical": "beer",
+    "summary": "Technical brewing and engineering congress at the Stadthalle Meschede.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-03-09",
+    "end": "2027-03-11",
+    "state": "upcoming",
+    "sort": "2027-03-09"
+  },
+  {
     "title": "Gulfood 2027",
     "url": "https://www.gulfood.com/",
     "organiser": "Dubai World Trade Centre",
@@ -272,6 +304,22 @@
     "sort": "2027-04-05"
   },
   {
+    "title": "CiderCon 2027",
+    "url": "https://www.ciderassociation.org/cidercon2027",
+    "organiser": "American Cider Association",
+    "location": "San Antonio",
+    "country": "United States",
+    "vertical": "multiple",
+    "summary": "Cider industry conference for producers, co-located with the Craft Brewers Conference.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-04-05",
+    "end": "2027-04-07",
+    "state": "upcoming",
+    "sort": "2027-04-05"
+  },
+  {
     "title": "Vinitaly 2027",
     "url": "https://www.vinitaly.com/en/",
     "organiser": "Veronafiere",
@@ -286,6 +334,22 @@
     "end": "2027-04-14",
     "state": "upcoming",
     "sort": "2027-04-11"
+  },
+  {
+    "title": "ProWine Tokyo 2027",
+    "url": "https://www.prowine-tokyo.com/en/fair/",
+    "organiser": "Messe Düsseldorf Japan",
+    "location": "Tokyo",
+    "country": "Japan",
+    "vertical": "multiple",
+    "summary": "Wine and spirits trade fair at Tokyo Big Sight for importers, retailers and hospitality buyers.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-04-13",
+    "end": "2027-04-15",
+    "state": "upcoming",
+    "sort": "2027-04-13"
   },
   {
     "title": "ForBeer, ForVini, ForDestila and ForÁgua 2027",
@@ -336,6 +400,38 @@
     "sort": "2027-04-20"
   },
   {
+    "title": "Wine South America 2027",
+    "url": "https://www.winesa.com.br/",
+    "organiser": "Milanez & Milaneze",
+    "location": "Bento Gonçalves",
+    "country": "Brazil",
+    "vertical": "wine",
+    "summary": "Professional wine trade fair for producers and buyers in Brazil's main wine region.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-05-04",
+    "end": "2027-05-06",
+    "state": "upcoming",
+    "sort": "2027-05-04"
+  },
+  {
+    "title": "ProWine Hong Kong 2027",
+    "url": "https://www.prowine-hongkong.com/",
+    "organiser": "Informa Markets and Messe Düsseldorf",
+    "location": "Hong Kong",
+    "country": "Hong Kong",
+    "vertical": "multiple",
+    "summary": "Wine and spirits trade fair for buyers in Hong Kong and the region.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-05-10",
+    "end": "2027-05-12",
+    "state": "upcoming",
+    "sort": "2027-05-10"
+  },
+  {
     "title": "Vinexpo Americas 2027",
     "url": "https://vinexpo-americas.com/newfront",
     "organiser": "Vinexposium",
@@ -366,6 +462,22 @@
     "end": "2027-05-19",
     "state": "upcoming",
     "sort": "2027-05-17"
+  },
+  {
+    "title": "VLB Africa Brewing and Beverage Conference 2027",
+    "url": "https://www.vlb-berlin.org/en/ABC2027",
+    "organiser": "VLB Berlin",
+    "location": "Lagos",
+    "country": "Nigeria",
+    "vertical": "multiple",
+    "summary": "Technical conference for brewing and beverage producers in Africa.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-05-31",
+    "end": "2027-06-02",
+    "state": "upcoming",
+    "sort": "2027-05-31"
   },
   {
     "title": "Fi Africa & ProPak MENA 2027",
@@ -432,6 +544,22 @@
     "sort": "2027-06-08"
   },
   {
+    "title": "ProPak Asia 2027",
+    "url": "https://www.propakasia.com/ppka/2027/en/about.asp",
+    "organiser": "Informa Markets",
+    "location": "Bangkok",
+    "country": "Thailand",
+    "vertical": "food",
+    "summary": "Processing and packaging exhibition for food, drink and other manufacturers at IMPACT Muang Thong Thani.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-06-09",
+    "end": "2027-06-12",
+    "state": "upcoming",
+    "sort": "2027-06-09"
+  },
+  {
     "title": "ASEV National Conference 2027",
     "url": "https://www.asev.org/events/",
     "organiser": "American Society for Enology and Viticulture",
@@ -446,6 +574,22 @@
     "end": "2027-06-17",
     "state": "upcoming",
     "sort": "2027-06-14"
+  },
+  {
+    "title": "Seoul International Wines & Spirits Expo 2027",
+    "url": "https://siwse.com/",
+    "organiser": "Korea International Exhibition",
+    "location": "Seoul",
+    "country": "South Korea",
+    "vertical": "multiple",
+    "summary": "Wine and spirits exhibition at COEX for importers, producers and visitors.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-06-17",
+    "end": "2027-06-19",
+    "state": "upcoming",
+    "sort": "2027-06-17"
   },
   {
     "title": "Fispal Tecnologia 2027",
@@ -512,6 +656,22 @@
     "sort": "2027-07-11"
   },
   {
+    "title": "Tales of the Cocktail 2027",
+    "url": "https://talesofthecocktail.org/events/tales-of-the-cocktail-new-orleans/",
+    "organiser": "Tales of the Cocktail Foundation",
+    "location": "New Orleans",
+    "country": "United States",
+    "vertical": "multiple",
+    "summary": "Cocktail industry conference for bartenders, distillers and drinks professionals.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-07-25",
+    "end": "2027-07-30",
+    "state": "upcoming",
+    "sort": "2027-07-25"
+  },
+  {
     "title": "ADI Craft Spirits Conference & Expo 2027",
     "url": "https://distilling.com/event/adi-2027-pittsburgh/",
     "organiser": "American Distilling Institute",
@@ -528,6 +688,22 @@
     "sort": "2027-08-25"
   },
   {
+    "title": "Brews & Spirits Expo 2027",
+    "url": "https://www.brewsnspiritsexpo.com/",
+    "organiser": "PDA Ventures",
+    "location": "Bengaluru",
+    "country": "India",
+    "vertical": "multiple",
+    "summary": "Trade expo for the beer, wine and spirits industry at the KTPO Convention Centre.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-09-15",
+    "end": "2027-09-17",
+    "state": "upcoming",
+    "sort": "2027-09-15"
+  },
+  {
     "title": "Foodtech Packtech 2027",
     "url": "https://foodtechpacktech.co.nz/",
     "organiser": "Foodtech Packtech",
@@ -542,6 +718,22 @@
     "end": "2027-09-23",
     "state": "upcoming",
     "sort": "2027-09-21"
+  },
+  {
+    "title": "drinktec India 2027",
+    "url": "https://drinktec-india.com/",
+    "organiser": "Messe München",
+    "location": "Mumbai",
+    "country": "India",
+    "vertical": "multiple",
+    "summary": "Trade fair for the beverage, dairy and liquid food industry at the Bombay Exhibition Centre.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-09-23",
+    "end": "2027-09-25",
+    "state": "upcoming",
+    "sort": "2027-09-23"
   },
   {
     "title": "PACK EXPO Las Vegas 2027",
@@ -608,6 +800,70 @@
     "sort": "2027-10-09"
   },
   {
+    "title": "Gulfood Manufacturing 2027",
+    "url": "https://gulfoodmanufacturing.com/",
+    "organiser": "Dubai World Trade Centre",
+    "location": "Dubai",
+    "country": "United Arab Emirates",
+    "vertical": "food",
+    "summary": "Food and beverage manufacturing exhibition at the Dubai Exhibition Centre for processors and suppliers.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-11-02",
+    "end": "2027-11-04",
+    "state": "upcoming",
+    "sort": "2027-11-02"
+  },
+  {
+    "title": "ProWine Shanghai 2027",
+    "url": "https://www.prowine-shanghai.com/en/",
+    "organiser": "Messe Düsseldorf China",
+    "location": "Shanghai",
+    "country": "China",
+    "vertical": "multiple",
+    "summary": "Wine and spirits trade fair for the mainland China market.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-11-10",
+    "end": "2027-11-12",
+    "state": "upcoming",
+    "sort": "2027-11-10"
+  },
+  {
+    "title": "ENOEXPO 2027",
+    "url": "https://enoexpo.krakow.pl/en",
+    "organiser": "Targi w Krakowie",
+    "location": "Kraków",
+    "country": "Poland",
+    "vertical": "wine",
+    "summary": "Wine trade fair at EXPO Kraków for producers, importers and hospitality buyers.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-11-17",
+    "end": "2027-11-19",
+    "state": "upcoming",
+    "sort": "2027-11-17"
+  },
+  {
+    "title": "17th Ibero-American VLB Symposium Brewing & Beverage Technology",
+    "url": "https://www.vlb-berlin.org/en/nicaragua2027",
+    "organiser": "VLB Berlin",
+    "location": "Managua",
+    "country": "Nicaragua",
+    "vertical": "beer",
+    "summary": "Brewing and beverage technology symposium for the Latin American and Iberian industry.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-11-22",
+    "end": "2027-11-24",
+    "state": "upcoming",
+    "sort": "2027-11-22"
+  },
+  {
     "title": "SITEVI 2027",
     "url": "https://www.sitevi.com/en/content/infos-pratiques",
     "organiser": "AgriVitiEvents",
@@ -638,6 +894,38 @@
     "end": "2027-12-01",
     "state": "upcoming",
     "sort": "2027-11-30"
+  },
+  {
+    "title": "Drink Japan 2027",
+    "url": "https://www.drinkjapan.jp/",
+    "organiser": "RX Japan",
+    "location": "Chiba",
+    "country": "Japan",
+    "vertical": "multiple",
+    "summary": "Exhibition on beverage and liquid food development and manufacturing at Makuhari Messe.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-12-01",
+    "end": "2027-12-03",
+    "state": "upcoming",
+    "sort": "2027-12-01"
+  },
+  {
+    "title": "WIN Expo 2027 (North Coast Wine Industry Expo)",
+    "url": "https://wineindustryexpo.com/",
+    "organiser": "Wine Industry Network",
+    "location": "Santa Rosa",
+    "country": "United States",
+    "vertical": "wine",
+    "summary": "Wine industry trade show and conference for wineries and growers at the Sonoma County Fairgrounds.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2027-12-02",
+    "end": "2027-12-02",
+    "state": "upcoming",
+    "sort": "2027-12-02"
   },
   {
     "title": "Alimentaria and Hostelco 2028",
@@ -702,6 +990,22 @@
     "end": "2028-09-15",
     "state": "upcoming",
     "sort": "2028-09-11"
+  },
+  {
+    "title": "Vinitech-Sifel 2028",
+    "url": "https://www.vinitech-sifel.com/en",
+    "organiser": "Vinitech-Sifel",
+    "location": "Bordeaux",
+    "country": "France",
+    "vertical": "wine",
+    "summary": "Equipment and innovation trade show for vine, wine, fruit and vegetable producers.",
+    "speakers": [],
+    "mode": "in-person",
+    "speaking": false,
+    "start": "2028-11-28",
+    "end": "2028-11-30",
+    "state": "upcoming",
+    "sort": "2028-11-28"
   },
   {
     "title": "IBD events and courses",

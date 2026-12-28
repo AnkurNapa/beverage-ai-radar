@@ -11352,5 +11352,1785 @@
   ],
   "first_seen": "2024-02-06",
   "last_seen": "2024-10-25"
+ },
+ {
+  "name": "Aviva Peeters",
+  "role": "Spatial data researcher, TerraVision Lab",
+  "company": "TerraVision Lab",
+  "location": "Midreshet Ben-Gurion, Israel",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "spatial machine learning for vineyard water stress and precision irrigation",
+  "ai_maturity": "research",
+  "short_description": "Affiliated with TerraVision Lab in Israel. Co-authored a 2021 sampling design algorithm tested on a commercial Cabernet Sauvignon wine grape vineyard and is first author of a 2024 paper on a spatial machine learning model that predicts crop water stress index for vineyard irrigation.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8329933/",
+   "https://doi.org/10.1016/j.compag.2024.109578"
+  ],
+  "first_seen": "2021-08-01",
+  "last_seen": "2024-12-01",
+  "company_is_current": null
+ },
+ {
+  "name": "Yafit Cohen",
+  "role": "Researcher, Institute of Agricultural Engineering, Agricultural Research Organization (Volcani Center)",
+  "company": "Agricultural Research Organization (Volcani Center)",
+  "location": "Rishon LeZion, Israel",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "spatial machine learning for vineyard water stress and precision irrigation",
+  "ai_maturity": "research",
+  "short_description": "Researcher at the Volcani Center in Israel. Co-authored a 2021 sampling design algorithm tested on a commercial Cabernet Sauvignon wine grape vineyard and a 2024 paper on a spatial machine learning model for vineyard water stress.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8329933/",
+   "https://doi.org/10.1016/j.compag.2024.109578"
+  ],
+  "first_seen": "2021-08-01",
+  "last_seen": "2024-12-01",
+  "company_is_current": null
+ },
+ {
+  "name": "Victor Alchanatis",
+  "role": "Researcher, Agricultural Engineering, Agricultural Research Organization (Volcani Center)",
+  "company": "Agricultural Research Organization (Volcani Center)",
+  "location": "Rishon LeZion, Israel",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "thermal imaging and machine learning for grapevine disease and water stress",
+  "ai_maturity": "research",
+  "short_description": "Agricultural engineering researcher at the Volcani Center. Co-authored a 2022 study that detected downy mildew on greenhouse grapevine leaves from thermal images with a support vector machine and a 2024 paper on a spatial machine learning model for vineyard water stress.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9104212/",
+   "https://doi.org/10.1016/j.compag.2024.109578"
+  ],
+  "first_seen": "2022-05-08",
+  "last_seen": "2024-12-01",
+  "company_is_current": null
+ },
+ {
+  "name": "Astrid Buica",
+  "role": "Wine researcher, South African Grape and Wine Research Institute and School for Data Science and Computational Thinking, Stellenbosch University",
+  "company": "Stellenbosch University",
+  "location": "Stellenbosch, South Africa",
+  "linkedin": null,
+  "vertical": "multiple",
+  "verticals": [
+   "wine",
+   "beer"
+  ],
+  "ai_use_case": "data fusion and chemometrics on wine, beer and gin chemistry and sensory data",
+  "ai_maturity": "research",
+  "short_description": "Affiliated with the grape and wine research institute and the data science school at Stellenbosch University. Co-authored work fusing mass spectrometry data from white wines and fusing sensory and chemical data from craft beer and gin, using multiple factor analysis and clustering.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068406/",
+   "https://doi.org/10.1007/s00217-022-04198-2"
+  ],
+  "first_seen": "2023-01-19",
+  "last_seen": "2023-03-21",
+  "company_is_current": null
+ },
+ {
+  "name": "Mpho Mafata",
+  "role": "Data fusion researcher, Stellenbosch University",
+  "company": "Stellenbosch University",
+  "location": "Stellenbosch, South Africa",
+  "linkedin": null,
+  "vertical": "multiple",
+  "verticals": [
+   "wine",
+   "beer"
+  ],
+  "ai_use_case": "data fusion and cluster analysis of beverage chemistry and sensory data",
+  "ai_maturity": "research",
+  "short_description": "Affiliated with the School for Data Science and Computational Thinking and the grape and wine research institute at Stellenbosch University. First author of 2023 studies on data fusion of untargeted mass spectrometry data from white wines and of sensory and chemical data from craft beer and gin.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068406/",
+   "https://doi.org/10.1007/s00217-022-04198-2"
+  ],
+  "first_seen": "2023-01-19",
+  "last_seen": "2023-03-21",
+  "company_is_current": null
+ },
+ {
+  "name": "Dana Alina Magdas",
+  "role": "Senior Researcher I and Scientific Director, INCDTIM Cluj-Napoca",
+  "company": "National Institute for Research and Development of Isotopic and Molecular Technologies (INCDTIM)",
+  "company_is_current": true,
+  "location": "Cluj-Napoca, Romania",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning for wine authentication from nmr data",
+  "ai_maturity": "research",
+  "short_description": "Dana Alina Magdas is listed on the INCDTIM staff page as Senior Researcher I and Scientific Director, in the isotopic, elemental and molecular fingerprinting group. Magdas co-authored a 2025 paper on machine learning for wine recognition based on 1H-NMR spectroscopy. The last-seen date is the modification date in the staff page metadata.",
+  "source_urls": [
+   "https://ro.itim-cj.ro/acasa/personal/",
+   "https://doi.org/10.3390/beverages11020045"
+  ],
+  "first_seen": "2025-03-27",
+  "last_seen": "2026-09-18"
+ },
+ {
+  "name": "Tomica Hrenar",
+  "role": "Professor, Department of Chemistry, University of Zagreb Faculty of Science",
+  "company": "University of Zagreb Faculty of Science",
+  "company_is_current": true,
+  "location": "Zagreb, Croatia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep reinforcement learning to classify sparkling wines by origin",
+  "ai_maturity": "research",
+  "short_description": "Tomica Hrenar is a full professor in the physical chemistry division of the chemistry department at the University of Zagreb. Hrenar is a corresponding author of a 2024 study that classified Croatian sparkling wines by geographical origin from NMR and ICP-MS data with tensor decomposition and deep reinforcement learning, with software and methodology credited to Hrenar among others.",
+  "source_urls": [
+   "https://www.chem.pmf.hr/chem/o_nama/zavodi/zfk/djelatnici_i_nastava",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10847605/"
+  ],
+  "first_seen": "2024-01-28",
+  "last_seen": "2024-01-28"
+ },
+ {
+  "name": "Ilija Kamenko",
+  "role": "Researcher and managing board member, Institute for Artificial Intelligence Research and Development of Serbia",
+  "company": "Institute for Artificial Intelligence Research and Development of Serbia",
+  "company_is_current": true,
+  "location": "Novi Sad, Serbia",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "neural network and genetic algorithm optimisation of brewing wort",
+  "ai_maturity": "research",
+  "short_description": "Ilija Kamenko co-authored a 2024 study that used an artificial neural network and a genetic algorithm to model and optimise wort production with triticale as a brewing adjunct, contributing to the methodology and investigation. The institute team page lists Kamenko as a member of its managing board.",
+  "source_urls": [
+   "https://ivi.ac.rs/our-team/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10815448/"
+  ],
+  "first_seen": "2024-01-22",
+  "last_seen": "2024-01-22"
+ },
+ {
+  "name": "Piotr M. Szczypiński",
+  "role": "Professor and Head of the Medical Electronics Group, Institute of Electronics, Lodz University of Technology",
+  "company": "Lodz University of Technology",
+  "company_is_current": true,
+  "location": "Lodz, Poland",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "computer vision to sort malting barley kernels",
+  "ai_maturity": "research",
+  "short_description": "Piotr M. Szczypiński is a professor at the Institute of Electronics of Lodz University of Technology who specialises in computer image analysis. Szczypiński co-wrote a 2024 study that classifies individual malting barley kernels with dual-sided imaging, a deep neural network and a mechanical sorter.",
+  "source_urls": [
+   "https://qmazda.p.lodz.pl/pms/HomeBiography.html",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11436987/"
+  ],
+  "first_seen": "2024-09-27",
+  "last_seen": "2024-09-27"
+ },
+ {
+  "name": "Michał Kozłowski",
+  "role": "Researcher, University of Warmia and Mazury in Olsztyn",
+  "company": "University of Warmia and Mazury in Olsztyn",
+  "company_is_current": null,
+  "location": "Olsztyn, Poland",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "convolutional neural networks for malting barley quality",
+  "ai_maturity": "research",
+  "short_description": "Michał Kozłowski is first author of a 2024 study that classifies malting barley kernel defects and varieties with a deep neural network and a mechanical sorting system. Kozłowski also co-authored a 2019 chapter on barley defect identification with convolutional neural networks. The current post rests on the paper affiliation only. The 2019 record gives a year without a day, so first_seen uses the 2024 paper.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11436987/",
+   "https://doi.org/10.1007/978-3-030-23762-2_17"
+  ],
+  "first_seen": "2024-09-27",
+  "last_seen": "2024-09-27"
+ },
+ {
+  "name": "Piotr Boniecki",
+  "role": "Researcher, Department of Biosystems Engineering, Poznań University of Life Sciences",
+  "company": "Poznań University of Life Sciences",
+  "company_is_current": null,
+  "location": "Poznan, Poland",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "neural image analysis of damaged malting barley",
+  "ai_maturity": "research",
+  "short_description": "Piotr Boniecki is first author of 2021 and 2022 studies that use neural networks and digital image descriptors to assess the quality of malting barley and find damaged or contaminated grains. Boniecki is credited with the software in the 2022 study. The current post rests on the paper affiliation only.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9459746/",
+   "https://doi.org/10.3390/s21175696"
+  ],
+  "first_seen": "2021-08-24",
+  "last_seen": "2022-08-31"
+ },
+ {
+  "name": "Ana Jurinjak Tušek",
+  "role": "Researcher, University of Zagreb Faculty of Food Technology and Biotechnology",
+  "company": "University of Zagreb Faculty of Food Technology and Biotechnology",
+  "company_is_current": null,
+  "location": "Zagreb, Croatia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "neural network models for composting winery grape skins",
+  "ai_maturity": "research",
+  "short_description": "Ana Jurinjak Tušek co-authored 2024 and 2026 studies that use artificial neural networks to model the composting of grape skin, a winemaking by-product. The author contribution statement of the 2024 study credits Jurinjak Tušek with the software. The current post rests on paper affiliations only.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10967755/",
+   "https://doi.org/10.3390/agronomy16141331"
+  ],
+  "first_seen": "2024-03-16",
+  "last_seen": "2026-07-12"
+ },
+ {
+  "name": "Emilija Stojmenova Duh",
+  "role": "Associate Professor and Senior Research Associate, Faculty of Electrical Engineering, University of Ljubljana",
+  "company": "University of Ljubljana Faculty of Electrical Engineering",
+  "company_is_current": true,
+  "location": "Ljubljana, Slovenia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning to forecast vineyard irrigation from sensor data",
+  "ai_maturity": "research",
+  "short_description": "Emilija Stojmenova Duh is an associate professor in the telecommunications laboratory of the Ljubljana electrical engineering faculty. Stojmenova Duh co-authored a 2025 study that uses machine learning on soil, climate and irrigation records to forecast irrigation needs. The vineyard data in the study came from southwestern Idaho in the United States.",
+  "source_urls": [
+   "https://fe.uni-lj.si/en/employee-directory/emilija-stojmenova-duh/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12197019/"
+  ],
+  "first_seen": "2025-06-11",
+  "last_seen": "2025-06-11"
+ },
+ {
+  "name": "Anna Kicherer",
+  "role": "Head of the Digitalisation and Precision Viticulture work group, Institute for Grapevine Breeding Geilweilerhof, Julius Kuehn-Institut",
+  "company": "Julius Kuehn-Institut",
+  "company_is_current": true,
+  "location": "Siebeldingen, Germany",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "sensor and image based grapevine phenotyping",
+  "ai_maturity": "research",
+  "short_description": "Heads the digitalisation and precision viticulture work group at the JKI Institute for Grapevine Breeding, with tasks that include image interpretation algorithms, modelling of sensor data and AI. Co-author of deep learning work on estimating grapevine berries hidden behind leaves (2022) and senior author of a 2026 study using hyperspectral imaging and classification models to tell grapevine yellows diseases apart.",
+  "source_urls": [
+   "https://www.julius-kuehn.de/en/zr/staff/p/anna-kicherer",
+   "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2022.830026/full",
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.729097/full"
+  ],
+  "first_seen": "2022-03-25",
+  "last_seen": "2026-03-19"
+ },
+ {
+  "name": "Ribana Roscher",
+  "role": "Remote sensing and machine learning researcher, Institute of Geodesy and Geoinformation, University of Bonn",
+  "company": "University of Bonn",
+  "company_is_current": null,
+  "location": "Bonn, Germany",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning for grapevine berry health and yield estimation",
+  "ai_maturity": "research",
+  "short_description": "Senior author of 2022 papers from the University of Bonn Remote Sensing Group that use variational autoencoders to detect damaged grapevine berries and generative adversarial networks to estimate berries hidden behind leaves. The role is as stated in those 2022 papers, one of which also lists an affiliation with the TUM International AI Future Lab.",
+  "source_urls": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.729097/full",
+   "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2022.830026/full"
+  ],
+  "first_seen": "2022-03-25",
+  "last_seen": "2022-06-01"
+ },
+ {
+  "name": "Laura Zabawa",
+  "role": "Researcher, Institute of Geodesy and Geoinformation, University of Bonn",
+  "company": "University of Bonn",
+  "company_is_current": null,
+  "location": "Bonn, Germany",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "image and point cloud analysis for vineyard yield and canopy traits",
+  "ai_maturity": "research",
+  "short_description": "Geodesy researcher at the University of Bonn who co-authored a variational autoencoder method for spotting damaged grapevine berries (2022) and a 3D point cloud method for extracting vine height and canopy measures from vineyard rows (2023). The role is as stated in those papers.",
+  "source_urls": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.729097/full",
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1244384/full",
+   "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2022.830026/full"
+  ],
+  "first_seen": "2022-03-25",
+  "last_seen": "2023-11-14"
+ },
+ {
+  "name": "Doris Schicker",
+  "role": "Researcher, Sensory Analytics and Technologies, Fraunhofer Institute for Process Engineering and Packaging IVV",
+  "company": "Fraunhofer IVV",
+  "company_is_current": null,
+  "location": "Freising, Germany",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "machine learning prediction of whisky odour from molecular composition",
+  "ai_maturity": "research",
+  "short_description": "Researcher in sensory analytics at Fraunhofer IVV and co-author of a 2024 study that used machine learning, including a convolutional neural network, to classify whiskies as American or Scotch and predict their main odour attributes. First author of the 2023 OWSum odour prediction algorithm used in that work. The role is as stated in those papers.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659623/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164323/"
+  ],
+  "first_seen": "2023-05-07",
+  "last_seen": "2024-12-19"
+ },
+ {
+  "name": "Satnam Singh",
+  "role": "Researcher, Sensory Analytics and Technologies, Fraunhofer Institute for Process Engineering and Packaging IVV",
+  "company": "Fraunhofer IVV",
+  "company_is_current": null,
+  "location": "Freising, Germany",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "machine learning prediction of whisky odour from molecular composition",
+  "ai_maturity": "research",
+  "short_description": "First author of a 2024 study from Fraunhofer IVV that combined automated chemical analysis, an 11 person sensory panel and machine learning to predict the odour of whiskies from their molecules. Also co-authored the OWSum odour prediction algorithm. The role is as stated in those papers.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659623/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10164323/"
+  ],
+  "first_seen": "2023-05-07",
+  "last_seen": "2024-12-19"
+ },
+ {
+  "name": "Joao Valente",
+  "role": "Researcher, Spanish National Research Council (CSIC)",
+  "company": "CSIC",
+  "company_is_current": null,
+  "location": "Spain",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "grape bunch detection and tracking from uav video",
+  "ai_maturity": "research",
+  "short_description": "Researcher affiliated with CSIC on a 2026 conference paper on grape bunch detection from drone imagery on edge hardware. Senior author of the 2024 GrapeMOTS drone vineyard dataset and a 2025 smartphone grape detection framework.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11869025/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11994920/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11063988/",
+   "https://doi.org/10.1109/cafe70690.2026.11836130",
+   "https://doi.org/10.1016/j.dib.2024.110432",
+   "https://doi.org/10.1016/j.heliyon.2025.e42525"
+  ],
+  "first_seen": "2024-04-16",
+  "last_seen": "2026-09-01"
+ },
+ {
+  "name": "Mar Ariza-Sentis",
+  "role": "Researcher, Information Technology Group, Wageningen University and Research",
+  "company": "Wageningen University and Research",
+  "company_is_current": null,
+  "location": "Wageningen, Netherlands",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "object detection and tracking of grape bunches from drone video",
+  "ai_maturity": "research",
+  "short_description": "Researcher in the Wageningen Information Technology Group and first author of GrapeMOTS, a drone vineyard dataset with annotated grape bunches for object detection and tracking (2024). Co-authored a 2025 AI framework for smartphone based grape detection and vineyard management. The role is as stated in those papers.",
+  "source_urls": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11063988/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11869025/"
+  ],
+  "first_seen": "2024-04-16",
+  "last_seen": "2025-02-06"
+ },
+ {
+  "name": "Stefan Paetzold",
+  "role": "Soil scientist, Institute of Crop Science and Resource Conservation (INRES), University of Bonn",
+  "company": "University of Bonn",
+  "company_is_current": null,
+  "location": "Bonn, Germany",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning calibration of soil sensors in vineyards",
+  "ai_maturity": "research",
+  "short_description": "Soil scientist at the University of Bonn and co-author of a 2024 study that applied four machine learning algorithms to gamma-ray spectrometry to map clay content in vineyard soils across four German wine regions. The role is as stated in that paper.",
+  "source_urls": [
+   "https://www.mdpi.com/1424-8220/24/14/4528",
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1253458/full"
+  ],
+  "first_seen": "2024-07-12",
+  "last_seen": "2024-07-12"
+ },
+ {
+  "name": "Yuto Fujiwara",
+  "role": "Researcher, Institute for Future Beverages, Kirin Holdings",
+  "company": "Kirin Holdings",
+  "company_is_current": true,
+  "location": "Japan",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "preference ai linking beer components to consumer liking",
+  "ai_maturity": "shipping",
+  "short_description": "Researcher at the Kirin Holdings Institute for Future Beverages who developed FJWLA, a preference AI that combines consumer survey and component analysis data. ITmedia reported in November 2026 that Kirin Beer used it for the first time on a product in the Harekaze renewal. The article gives the name as 藤原優人 and the English spelling here is unconfirmed.",
+  "source_urls": [
+   "https://www.itmedia.co.jp/business/articles/2611/11/news008.html",
+   "https://www.kirinholdings.com/jp/newsroom/release/2025/1212_01.html"
+  ],
+  "first_seen": "2025-12-15",
+  "last_seen": "2026-11-11"
+ },
+ {
+  "name": "Kengo Suzuki",
+  "role": "President and Representative Director, Tsunan Sake Brewery",
+  "company": "Tsunan Sake Brewery",
+  "company_is_current": true,
+  "location": "Tsunan, Niigata, Japan",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "generative ai support for sake brewing decisions",
+  "ai_maturity": "shipping",
+  "short_description": "President of Tsunan Sake Brewery in Niigata. The brewery reports that it has used a generative AI system with retrieval over brewing literature and its own records since December 2023, with the toji making final decisions. Suzuki lectured on it to the Society for Biotechnology, Japan, in September 2026.",
+  "source_urls": [
+   "https://prtimes.jp/main/html/rd/p/000000178.000054865.html",
+   "https://www.niikei.jp/1420631/"
+  ],
+  "first_seen": "2025-02-08",
+  "last_seen": "2026-10-03"
+ },
+ {
+  "name": "Hai Du",
+  "role": "Professor, School of Biotechnology, Jiangnan University",
+  "company": "Jiangnan University",
+  "company_is_current": true,
+  "location": "Wuxi, China",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "machine learning for daqu quality grading in baijiu",
+  "ai_maturity": "research",
+  "short_description": "Professor at Jiangnan University working on liquor brewing engineering and microbiology. Co-authored 2025 and 2026 studies using machine learning and ensemble models on Daqu, the baijiu fermentation starter, including rapid quality grading.",
+  "source_urls": [
+   "https://biotech.jiangnan.edu.cn/szdw1/jzyg/zg1/dh.htm",
+   "https://pubmed.ncbi.nlm.nih.gov/41956682/"
+  ],
+  "first_seen": "2026-03-25",
+  "last_seen": "2026-03-25"
+ },
+ {
+  "name": "Ke Tang",
+  "role": "Professor, School of Biotechnology, Jiangnan University",
+  "company": "Jiangnan University",
+  "company_is_current": true,
+  "location": "Wuxi, China",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "eeg and machine learning for whisky consumer preference",
+  "ai_maturity": "research",
+  "short_description": "Professor at Jiangnan University working on flavour chemistry and sensory science of alcoholic drinks who also sits on Chinese industry committees for whisky and brandy. Co-authored a 2026 study using EEG features and machine learning to analyse consumer preference for whisky.",
+  "source_urls": [
+   "https://biotech.jiangnan.edu.cn/szdw1/jzyg/zg1/tk.htm",
+   "https://pubmed.ncbi.nlm.nih.gov/42668646/"
+  ],
+  "first_seen": "2026-08-20",
+  "last_seen": "2026-08-20"
+ },
+ {
+  "name": "Qun Wu",
+  "role": "Professor, School of Biotechnology, Jiangnan University",
+  "company": "Jiangnan University",
+  "company_is_current": true,
+  "location": "Wuxi, China",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "transformer model predicting baijiu fermentation microbiota",
+  "ai_maturity": "research",
+  "short_description": "Professor at Jiangnan University working on the microbial ecology of baijiu brewing. Co-authored a 2026 study that built a Transformer-based model to predict microbiota at the end of stacking fermentation for sauce-aroma baijiu.",
+  "source_urls": [
+   "https://biotech.jiangnan.edu.cn/szdw1/jzyg/zg1/wq.htm",
+   "https://pubmed.ncbi.nlm.nih.gov/42215204/"
+  ],
+  "first_seen": "2026-04-16",
+  "last_seen": "2026-04-16"
+ },
+ {
+  "name": "Jianping Tian",
+  "role": "Researcher, School of Mechanical Engineering, Sichuan University of Science and Engineering",
+  "company": "Sichuan University of Science and Engineering",
+  "company_is_current": null,
+  "location": "Yibin, China",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "hyperspectral imaging and deep learning for baijiu production",
+  "ai_maturity": "research",
+  "short_description": "Listed with the School of Mechanical Engineering at Sichuan University of Science and Engineering on baijiu studies. Co-authored work applying hyperspectral imaging with deep learning to brewing sorghum identification and baijiu adulteration detection.",
+  "source_urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/40541145/",
+   "https://doi.org/10.1002/jsfa.12344"
+  ],
+  "first_seen": "2022-11-29",
+  "last_seen": "2025-06-17"
+ },
+ {
+  "name": "Yuan Liu",
+  "role": "Researcher, Department of Food Science and Technology, Shanghai Jiao Tong University",
+  "company": "Shanghai Jiao Tong University",
+  "company_is_current": null,
+  "location": "Shanghai, China",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "machine learning on baijiu sensory and chemical profiles",
+  "ai_maturity": "research",
+  "short_description": "Listed with the Department of Food Science and Technology at Shanghai Jiao Tong University. Co-authored a 2026 study combining sensory panels, E-tongue, GC-TOFMS and machine learning to assess mouthfeel in sauce-aroma baijiu, after EEG work on baijiu flavour perception.",
+  "source_urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/42976615/",
+   "https://doi.org/10.1016/j.foodchem.2025.145864"
+  ],
+  "first_seen": "2025-08-07",
+  "last_seen": "2026-10-29"
+ },
+ {
+  "name": "Shuay-Tsyr Ho",
+  "role": "Associate Professor, Department of Agricultural Economics, National Taiwan University",
+  "company": "National Taiwan University",
+  "company_is_current": true,
+  "location": "Taipei, Taiwan",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning analysis of wine purchase behaviour",
+  "ai_maturity": "research",
+  "short_description": "Associate professor of agricultural economics at National Taiwan University who publishes on wine and alcohol markets. Co-authored a 2023 study using a machine learning approach to analyse variety seeking in US wine purchases.",
+  "source_urls": [
+   "https://www.agec.ntu.edu.tw/zh_tw/teacher/teacher1/%E4%BD%95%E7%8E%87%E6%85%88-5444465",
+   "https://doi.org/10.2139/ssrn.4607796"
+  ],
+  "first_seen": "2023-10-23",
+  "last_seen": "2023-10-23"
+ },
+ {
+  "name": "Nicolas Ceroni",
+  "role": "Founder, Bukana",
+  "company": "Bukana",
+  "company_is_current": null,
+  "location": "Chile",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "machine learning recipe design for craft beer",
+  "ai_maturity": "shipping",
+  "short_description": "Civil engineer with a business analytics master's from Universidad de Chile who founded the craft brewery Bukana with two friends. Built, first as a thesis, an algorithm trained on more than 10,000 beer recipes that Bukana uses to suggest new recipes. Role as reported in June 2025; some of these articles may draw on the same university or founder material.",
+  "source_urls": [
+   "https://www.elmostrador.cl/revista-jengibre/gastronomia/2025/06/11/chileno-crea-cerveza-artesanal-con-inteligencia-artificial/",
+   "https://www.meganoticias.cl/nacional/489674-cerveza-creada-con-inteligencia-artificial-por-chilenos-bukana-cervecia-precio-pdp-23-06-2025.html",
+   "https://www.cooperativaciencia.cl/tecnologia/2025/06/10/bukana-la-cerveza-artesanal-chilena-creada-con-inteligencia-artificial/"
+  ],
+  "first_seen": "2025-06-10",
+  "last_seen": "2025-06-23"
+ },
+ {
+  "name": "Diego Libkind",
+  "role": "Researcher, CONICET, IPATEC (CONICET and Universidad Nacional del Comahue)",
+  "company": "IPATEC (CONICET-UNCo)",
+  "company_is_current": true,
+  "location": "Bariloche, Argentina",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "image-based yeast counting and fermentation data for craft breweries",
+  "ai_maturity": "pilot",
+  "short_description": "Leads the team behind Microbrew.ar, a web and mobile platform for yeast reuse and fermentation records in craft breweries, built with the software company Innqube. The automatic cell count and viability estimate from photographs was still in validation in November 2026. The two news articles cited appear to rest on the same CONICET material and count as one source; the second source is a 2025 brewing yeast paper.",
+  "source_urls": [
+   "https://www.rionegro.com.ar/sociedad/ciencia-e-inteligencia-artificial-al-servicio-de-la-cerveza-artesanal-cientificos-del-conicet-crearon-microbrew-ar-4801535/",
+   "https://www.lagaceta.com.ar/nota/1162788/sociedad/datos-e-ia-para-mejorar-cerveza-artesanal-asi-funciona-plataforma-creada-argentina.html",
+   "https://doi.org/10.3390/fermentation11090499"
+  ],
+  "first_seen": "2025-08-26",
+  "last_seen": "2026-11-18"
+ },
+ {
+  "name": "Julieta Burini",
+  "role": "Brewing microbiology and quality specialist, Microbrew.ar team, IPATEC",
+  "company": "IPATEC (CONICET-UNCo)",
+  "company_is_current": true,
+  "location": "Bariloche, Argentina",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "data platform and ai cell counting for brewery yeast management",
+  "ai_maturity": "pilot",
+  "short_description": "Member of the Microbrew.ar team at IPATEC, quoted in November 2026 on why small breweries struggle to run yeast controls without a laboratory. The platform combines fermentation records with an AI cell counting feature still in validation. The two news articles appear to rest on the same CONICET material and count as one source; the second source is a 2025 paper on brewing applications of Saccharomyces eubayanus.",
+  "source_urls": [
+   "https://www.rionegro.com.ar/sociedad/ciencia-e-inteligencia-artificial-al-servicio-de-la-cerveza-artesanal-cientificos-del-conicet-crearon-microbrew-ar-4801535/",
+   "https://www.lagaceta.com.ar/nota/1162788/sociedad/datos-e-ia-para-mejorar-cerveza-artesanal-asi-funciona-plataforma-creada-argentina.html",
+   "https://doi.org/10.3390/fermentation11090499"
+  ],
+  "first_seen": "2025-08-26",
+  "last_seen": "2026-11-18"
+ },
+ {
+  "name": "Joao Almeida",
+  "role": "Founding partner, Futuristas.ai; partner in Middas cachaca",
+  "company": "Futuristas.ai",
+  "company_is_current": null,
+  "location": "Brazil",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "ai agent that composed a cachaca blend",
+  "ai_maturity": "shipping",
+  "short_description": "Founding partner of the AI consultancy Futuristas.ai, which worked with the Middas cachaca brand. Middas released a 2024 limited edition of 1,000 bottles whose blend was created with AI from barrel data and ten years of feedback. Both articles may draw on brand-supplied material.",
+  "source_urls": [
+   "https://www.terra.com.br/vida-e-estilo/degusta/brasileiros-criam-primeira-cachaca-do-mundo-feita-por-inteligencia-artificial-saiba-o-valor,8ab85c348b4a9189342c3e616bf4e42crrk04y2e.html",
+   "https://www.em.com.br/degusta/2025/01/7034699-conheca-a-cachaca-com-flocos-de-ouro-criada-por-inteligencia-artificial.html"
+  ],
+  "first_seen": "2024-11-22",
+  "last_seen": "2025-01-15"
+ },
+ {
+  "name": "Leandro Dias",
+  "role": "Owner, Middas cachaca",
+  "company": "Middas",
+  "company_is_current": null,
+  "location": "Dracena, Brazil",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "ai-assisted cachaca blending",
+  "ai_maturity": "shipping",
+  "short_description": "Owner of the Middas cachaca brand, responsible for its annual owners' blend. Used an AI agent, built with Futuristas.ai, to compile customer feedback and barrel data into the 2024 blend. Both articles may draw on brand-supplied material.",
+  "source_urls": [
+   "https://www.terra.com.br/vida-e-estilo/degusta/brasileiros-criam-primeira-cachaca-do-mundo-feita-por-inteligencia-artificial-saiba-o-valor,8ab85c348b4a9189342c3e616bf4e42crrk04y2e.html",
+   "https://www.em.com.br/degusta/2025/01/7034699-conheca-a-cachaca-com-flocos-de-ouro-criada-por-inteligencia-artificial.html"
+  ],
+  "first_seen": "2024-11-22",
+  "last_seen": "2025-01-15"
+ },
+ {
+  "name": "Nayat Sanchez-Pi",
+  "role": "Director, Inria Chile",
+  "company": "Inria Chile",
+  "company_is_current": null,
+  "location": "Santiago, Chile",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "explainable ai for grape harvest and winemaking operations",
+  "ai_maturity": "pilot",
+  "short_description": "Director of Inria Chile with a doctorate in artificial intelligence. In May 2024 Vina Concha y Toro announced Vendimia 5.0, an initiative with Inria Chile to build explainable AI tools for grape harvest and winemaking.",
+  "source_urls": [
+   "https://conchaytoro.com/en/?p=67574",
+   "https://www.elmostrador.cl/noticias/pais/2024/12/01/directora-de-inria-chile-la-ia-es-solo-comparable-con-el-descubrimiento-del-fuego/"
+  ],
+  "first_seen": "2024-05-14",
+  "last_seen": "2024-12-01"
+ },
+ {
+  "name": "Jose Ricardo Perez-Correa",
+  "role": "Full Professor, Chemical and Bioprocess Engineering, Pontificia Universidad Catolica de Chile",
+  "company": "Pontificia Universidad Catolica de Chile",
+  "company_is_current": true,
+  "location": "Santiago, Chile",
+  "linkedin": null,
+  "vertical": "multiple",
+  "verticals": [
+   "wine",
+   "whiskey"
+  ],
+  "ai_use_case": "data mining and neural networks for wine fermentation and fruit spirits",
+  "ai_maturity": "research",
+  "short_description": "Professor whose listed specialities include modelling, optimisation, distillation and fermentation. Co-authored a 2007 Food Control paper using data mining to predict problem industrial wine fermentations and the staff page also lists work applying neural networks to fruit spirit aroma data.",
+  "source_urls": [
+   "https://www.ing.uc.cl/academicos-e-investigadores/jose-ricardo-perez-correa/",
+   "https://doi.org/10.1016/j.foodcont.2006.09.010"
+  ],
+  "first_seen": "2007-12-01",
+  "last_seen": "2025-01-03"
+ },
+ {
+  "name": "Alejandra Urtubia",
+  "role": "Researcher, Chemical and Environmental Engineering, Universidad Tecnica Federico Santa Maria",
+  "company": "Universidad Tecnica Federico Santa Maria",
+  "company_is_current": null,
+  "location": "Valparaiso, Chile",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "neural networks, support vector machines and data mining to detect problem wine fermentations",
+  "ai_maturity": "research",
+  "short_description": "Co-authored a 2007 Food Control paper on using data mining to predict problem industrial wine fermentations and a 2015 paper applying neural networks and support vector machines to abnormal fermentations. A 2025 paper on wine-related bacteria lists a UTFSM affiliation.",
+  "source_urls": [
+   "https://doi.org/10.1016/j.foodcont.2006.09.010",
+   "https://journal.info.unlp.edu.ar/JCST/article/view/522",
+   "https://doi.org/10.3390/foods14010143"
+  ],
+  "first_seen": "2007-12-01",
+  "last_seen": "2025-01-06"
+ },
+ {
+  "name": "Maria del Rosario Sun-Kou",
+  "role": "Principal Professor, Chemistry, Pontificia Universidad Catolica del Peru",
+  "company": "Pontificia Universidad Catolica del Peru",
+  "company_is_current": true,
+  "location": "Lima, Peru",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "electronic nose and machine learning to classify pisco varieties",
+  "ai_maturity": "research",
+  "short_description": "Full-time chemistry professor whose university profile lists a 2019 to 2021 project on checking pisco quality against its designation of origin with an electronic nose and a patent on the device. Co-authored a 2023 Sensors paper using neural networks, support vector machines and random forests to tell pisco varieties apart.",
+  "source_urls": [
+   "https://www.pucp.edu.pe/profesor/maria-del-rosario-sun-kou/",
+   "https://doi.org/10.3390/s23135864"
+  ],
+  "first_seen": "2023-06-24",
+  "last_seen": "2023-06-24"
+ },
+ {
+  "name": "Grace Ferreira Ghesti",
+  "role": "Researcher, brewing bioprocesses laboratory, University of Brasilia",
+  "company": "University of Brasilia",
+  "company_is_current": null,
+  "location": "Brasilia, Brazil",
+  "linkedin": null,
+  "vertical": "multiple",
+  "verticals": [
+   "beer",
+   "whiskey"
+  ],
+  "ai_use_case": "predictive ai model for barrel wood and toasting choices in cachaca",
+  "ai_maturity": "research",
+  "short_description": "University of Brasilia researcher in brewing bioprocesses and catalysis. Co-authored a 2026 Molecules paper that used an AI model to choose native woods and heat treatment for cachaca ageing and a 2024 study of mixed cultures in Berliner Weisse beer.",
+  "source_urls": [
+   "https://doi.org/10.3390/molecules31040633",
+   "https://doi.org/10.3390/fermentation10070363"
+  ],
+  "first_seen": "2024-07-17",
+  "last_seen": "2026-02-12"
+ },
+ {
+  "name": "Everton Sergio Estracanholli",
+  "role": "Researcher, BR Tecnologia em Bebidas",
+  "company": "BR Tecnologia em Bebidas",
+  "company_is_current": null,
+  "location": "Sao Carlos, Brazil",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "infrared spectroscopy and neural networks for real-time wort sugar monitoring",
+  "ai_maturity": "research",
+  "short_description": "Wrote a 2012 University of Sao Paulo doctoral thesis on optical measurement of carbohydrates and ethanol in brewing wort. Lead author of a 2024 paper on equipment that combines FTIR and neural network analysis to follow sugars during mashing, with a BR Tecnologia em Bebidas affiliation.",
+  "source_urls": [
+   "https://doi.org/10.11606/t.76.2012.tde-17122012-150125",
+   "https://doi.org/10.1007/s13197-024-06128-4"
+  ],
+  "first_seen": "2012-10-08",
+  "last_seen": "2024-12-13"
+ },
+ {
+  "name": "Carlos Adam Conte-Junior",
+  "role": "Researcher, Food Science Graduate Program, Federal University of Rio de Janeiro",
+  "company": "Federal University of Rio de Janeiro",
+  "company_is_current": null,
+  "location": "Rio de Janeiro, Brazil",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "chemometrics and support vector machines for beer ageing and brand authentication",
+  "ai_maturity": "research",
+  "short_description": "UFRJ researcher who co-authored a 2020 review on managing beer ageing with chemometrics and a 2022 study separating Brazilian lagers by maker and brand from electrochemical data using classifiers including support vector machines.",
+  "source_urls": [
+   "https://doi.org/10.1111/1541-4337.12642",
+   "https://doi.org/10.1038/s41598-022-09632-9"
+  ],
+  "first_seen": "2020-10-03",
+  "last_seen": "2022-04-04"
+ },
+ {
+  "name": "Nicolas Ratkovich",
+  "role": "Researcher, Chemical and Food Engineering, Universidad de los Andes",
+  "company": "Universidad de los Andes",
+  "company_is_current": null,
+  "location": "Bogota, Colombia",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "machine learning to link distilled spirit compounds with flavour descriptors",
+  "ai_maturity": "research",
+  "short_description": "Universidad de los Andes researcher who co-authored a 2024 Foods paper using machine learning to build a flavour wheel for distilled spirits from chemical compound data and a 2023 review of cachaca production and flavour.",
+  "source_urls": [
+   "https://doi.org/10.3390/foods13244142",
+   "https://doi.org/10.3390/foods12173325"
+  ],
+  "first_seen": "2023-09-04",
+  "last_seen": "2024-12-20"
+ },
+ {
+  "name": "Daniel dos Santos Costa",
+  "role": "Researcher, Agricultural and Environmental Engineering, Federal University of Sao Francisco Valley",
+  "company": "Federal University of Sao Francisco Valley",
+  "company_is_current": null,
+  "location": "Juazeiro, Brazil",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning and reflectance spectroscopy to grade wine grape maturity",
+  "ai_maturity": "research",
+  "short_description": "Lead author of a 2019 study that built visible and near-infrared models to predict wine grape quality and maturity and co-author of a 2020 paper that classified Syrah and Cabernet Sauvignon grape maturation with deep learning.",
+  "source_urls": [
+   "https://doi.org/10.1016/j.postharvbio.2018.12.010",
+   "https://doi.org/10.1002/jsfa.10824"
+  ],
+  "first_seen": "2019-04-01",
+  "last_seen": "2020-10-02"
+ },
+ {
+  "name": "Pulkit K. Agrawal",
+  "role": "Founder and CEO, The 5th Ingredient",
+  "company": "The 5th Ingredient (Beer30)",
+  "company_is_current": true,
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "ai insights engine inside brewery management software",
+  "ai_maturity": "shipping",
+  "short_description": "Pulkit K. Agrawal founded Beer30 brewery management software after working as a process engineer at Ballast Point Brewing. In October 2026 the company launched Beer30 Insights, an AI insights engine that works on a brewery's own data.",
+  "source_urls": [
+   "https://the5thingredient.com/beer30-insights-press-release/",
+   "https://the5thingredient.com/team/"
+  ],
+  "first_seen": "2026-10-14",
+  "last_seen": "2026-10-14"
+ },
+ {
+  "name": "Ashley Leonard",
+  "role": "Founder and CEO, InnoVint",
+  "company": "InnoVint",
+  "company_is_current": true,
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai data capture and reporting in winery software",
+  "ai_maturity": "shipping",
+  "short_description": "Ashley Leonard is founder and CEO of InnoVint, a winery production software company. Leonard holds a viticulture and enology degree from UC Davis. In January 2026 InnoVint announced AI features for analysis import, report generation plus work order creation.",
+  "source_urls": [
+   "https://www.innovint.us/about/",
+   "https://www.innovint.us/insight/intelligent-winery-workflows-powered-by-ai/"
+  ],
+  "first_seen": "2026-01-22",
+  "last_seen": "2026-02-26"
+ },
+ {
+  "name": "Pam Dillon",
+  "role": "CEO and Co-founder, Preferabli",
+  "company": "Preferabli",
+  "company_is_current": true,
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai taste profile recommendation for wine",
+  "ai_maturity": "shipping",
+  "short_description": "Pam Dillon is CEO and co-founder of Preferabli, a sensory AI recommendation platform for wine, spirits or food. In June 2026 The Wine Society partnered with Preferabli for AI-based wine recommendations.",
+  "source_urls": [
+   "https://www.prnewswire.co.uk/news-releases/the-wine-society-announces-partnership-with-preferabli-302791698.html",
+   "https://harpers.co.uk/news/fullstory.php/aid/35931/The_Wine_Society_embraces_AI-powered_recommendations.html"
+  ],
+  "first_seen": "2026-06-04",
+  "last_seen": "2026-06-04"
+ },
+ {
+  "name": "Devon Wright",
+  "role": "CEO and Co-founder, Lumo",
+  "company": "Lumo",
+  "company_is_current": true,
+  "location": "California, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "digital twins and sensors for vineyard irrigation",
+  "ai_maturity": "shipping",
+  "short_description": "Devon Wright is co-founder and CEO of Lumo, a precision irrigation company that describes itself as building hardware with soil sensors plus digital twins for specialty crops including vineyards. Wright is listed as a speaker on building AI-powered vineyard tools at the 2027 Unified Wine and Grape Symposium.",
+  "source_urls": [
+   "https://www.unifiedsymposium.org/session/dirt-to-dashboard-building-ai-powered-tools-across-vineyard-operations/",
+   "https://lumo.ag/team/"
+  ],
+  "first_seen": "2026-09-16",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "name": "McKenna Jeffries",
+  "role": "Tri-Counties Manager, Vineyard Professional Services",
+  "company": "Vineyard Professional Services",
+  "company_is_current": true,
+  "location": "California, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai tools for vineyard operations",
+  "ai_maturity": "pilot",
+  "short_description": "McKenna Jeffries manages vineyard properties in the San Benito, Monterey plus San Luis Obispo counties for Vineyard Professional Services. The Unified Symposium says Jeffries develops and implements AI-powered tools and data-driven solutions across vineyard operations. The Vineyard Team board page spells the surname Jefferies.",
+  "source_urls": [
+   "https://www.unifiedsymposium.org/session/dirt-to-dashboard-building-ai-powered-tools-across-vineyard-operations/",
+   "https://www.vineyardteam.org/board-of-directors/"
+  ],
+  "first_seen": "2026-09-16",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "name": "Alireza Pourreza",
+  "role": "Associate Professor of Extension and Director, Digital Agriculture Lab, UC Davis",
+  "company": "University of California, Davis",
+  "company_is_current": true,
+  "location": "Davis, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "remote sensing models for grapevine nutrients",
+  "ai_maturity": "research",
+  "short_description": "Alireza Pourreza directs the Digital Agriculture Lab at UC Davis, which builds data-driven decision support tools from remote sensing. Pourreza co-authored 2025 work on spectral modelling of grapevine leaf traits and nutrients and is listed to speak on vineyard nutrition at the 2027 Unified Symposium.",
+  "source_urls": [
+   "https://www.unifiedsymposium.org/session/precision-vineyard-nutrition-management-in-the-21st-century/",
+   "https://pubmed.ncbi.nlm.nih.gov/42041008/"
+  ],
+  "first_seen": "2025-11-17",
+  "last_seen": "2025-11-17"
+ },
+ {
+  "name": "Jason Londo",
+  "role": "Associate Professor, Cornell AgriTech",
+  "company": "Cornell University",
+  "company_is_current": true,
+  "location": "Geneva, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning prediction of grapevine freezing tolerance",
+  "ai_maturity": "shipping",
+  "short_description": "Jason Londo is an associate professor of fruit crop physiology at Cornell AgriTech. Londo co-authored NYUS.2, an automated machine learning model that predicts grapevine freezing tolerance across North America. Londo also co-authored the VineColD database for monitoring cold hardiness.",
+  "source_urls": [
+   "https://cals.cornell.edu/people/jason-londo",
+   "https://doi.org/10.1093/hr/uhad286",
+   "https://doi.org/10.1093/database/baaf055"
+  ],
+  "first_seen": "2023-12-29",
+  "last_seen": "2025-01-01"
+ },
+ {
+  "name": "Hongrui Wang",
+  "role": "Researcher, Cornell AgriTech",
+  "company": "Cornell University",
+  "company_is_current": null,
+  "location": "Geneva, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning prediction of grapevine freezing tolerance",
+  "ai_maturity": "shipping",
+  "short_description": "Hongrui Wang is first author of NYUS.2, an automated machine learning model for grapevine freezing tolerance. Wang is also first author on the VineColD database for tracking cold hardiness. Both papers list a Cornell AgriTech affiliation; the current role is not confirmed.",
+  "source_urls": [
+   "https://doi.org/10.1093/hr/uhad286",
+   "https://doi.org/10.1093/database/baaf055"
+  ],
+  "first_seen": "2023-12-29",
+  "last_seen": "2025-01-01"
+ },
+ {
+  "name": "Ilias Tagkopoulos",
+  "role": "Professor of Computer Science, UC Davis",
+  "company": "University of California, Davis",
+  "company_is_current": true,
+  "location": "Davis, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "machine learning prediction of smoke taint in wine",
+  "ai_maturity": "research",
+  "short_description": "Ilias Tagkopoulos is a computer science professor at UC Davis whose lab applies machine learning to biological questions. Tagkopoulos co-authored a 2024 study that predicts smoke taint in wine from volatile compounds.",
+  "source_urls": [
+   "https://faculty.engineering.ucdavis.edu/tagkopoulos/",
+   "https://doi.org/10.1021/acs.jafc.3c07019"
+  ],
+  "first_seen": "2024-03-27",
+  "last_seen": "2024-03-27"
+ },
+ {
+  "name": "Anita Oberholster",
+  "role": "Researcher, Department of Viticulture and Enology, UC Davis",
+  "company": "University of California, Davis",
+  "company_is_current": null,
+  "location": "Davis, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "predictive models for smoke taint and fermentation",
+  "ai_maturity": "research",
+  "short_description": "Anita Oberholster works in viticulture and enology at UC Davis. Oberholster co-authored a 2024 machine learning study on smoke taint prediction and a 2019 study predicting fermentation dynamics in concrete egg fermenters.",
+  "source_urls": [
+   "https://doi.org/10.1021/acs.jafc.3c07019",
+   "https://doi.org/10.1111/ajgw.12397"
+  ],
+  "first_seen": "2019-05-27",
+  "last_seen": "2024-03-27"
+ },
+ {
+  "name": "Luis Diaz-Garcia",
+  "role": "Researcher, Department of Viticulture and Enology, UC Davis",
+  "company": "University of California, Davis",
+  "company_is_current": null,
+  "location": "Davis, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "foundation models for grape cluster phenotyping",
+  "ai_maturity": "research",
+  "short_description": "Luis Diaz-Garcia works in viticulture and enology at UC Davis. Diaz-Garcia's 2024 and 2025 papers use segmentation foundation models to measure grape cluster architecture, compactness plus yield traits.",
+  "source_urls": [
+   "https://pubmed.ncbi.nlm.nih.gov/38939746/",
+   "https://pubmed.ncbi.nlm.nih.gov/41353497/"
+  ],
+  "first_seen": "2024-06-27",
+  "last_seen": "2025-12-06"
+ },
+ {
+  "name": "Monica L. Cooper",
+  "role": "Researcher, UC Cooperative Extension, Napa",
+  "company": "University of California Cooperative Extension",
+  "company_is_current": null,
+  "location": "Napa, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai decision support for grapevine virus symptoms",
+  "ai_maturity": "research",
+  "short_description": "Monica Cooper is with UC Cooperative Extension in Napa, working on vineyard diseases including grapevine red blotch. Cooper co-authored a 2025 paper on an AI-based decision support tool for visual assessment of leafroll and red blotch symptoms.",
+  "source_urls": [
+   "https://doi.org/10.1094/pdis-09-24-2048-re",
+   "https://doi.org/10.3390/insects15090664"
+  ],
+  "first_seen": "2024-08-31",
+  "last_seen": "2025-07-23"
+ },
+ {
+  "name": "Anne Fennell",
+  "role": "Researcher, South Dakota State University",
+  "company": "South Dakota State University",
+  "company_is_current": null,
+  "location": "Brookings, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "hyperspectral imaging and ai for grapevine phenotyping",
+  "ai_maturity": "research",
+  "short_description": "Anne Fennell is a plant scientist at South Dakota State University. Fennell co-authored work using hyperspectral imaging and AI to estimate grapevine photosynthesis and rootstock effects.",
+  "source_urls": [
+   "https://doi.org/10.3389/fpls.2024.1409821",
+   "https://doi.org/10.22541/au.167365612.21752279/v1"
+  ],
+  "first_seen": "2023-01-14",
+  "last_seen": "2024-09-19"
+ },
+ {
+  "name": "Jing Cao",
+  "role": "Professor and Chair, Department of Statistics and Data Science, Southern Methodist University",
+  "company": "Southern Methodist University",
+  "company_is_current": true,
+  "location": "Dallas, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "neural networks for wine review classification",
+  "ai_maturity": "research",
+  "short_description": "Jing Cao chairs the Department of Statistics and Data Science at Southern Methodist University. Cao co-authored a 2022 Journal of Wine Economics paper on neural network wine review classification.",
+  "source_urls": [
+   "https://www.smu.edu/dedman/academics/departments/statistics/people",
+   "https://doi.org/10.1017/jwe.2022.2"
+  ],
+  "first_seen": "2022-02-01",
+  "last_seen": "2022-02-01"
+ },
+ {
+  "name": "Bernard Chen",
+  "role": "Researcher, Department of Computer Science and Engineering, University of Central Arkansas",
+  "company": "University of Central Arkansas",
+  "company_is_current": null,
+  "location": "Conway, United States",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "wineinformatics and wine score prediction",
+  "ai_maturity": "research",
+  "short_description": "Bernard Chen is a computer scientist at the University of Central Arkansas who publishes on wineinformatics, applying data mining to wine reviews. This work includes papers on neural networks and wine score prediction.",
+  "source_urls": [
+   "https://doi.org/10.3390/fermentation10120598",
+   "https://doi.org/10.3390/fermentation9070629"
+  ],
+  "first_seen": "2023-07-01",
+  "last_seen": "2024-11-23"
+ },
+ {
+  "name": "Jenny Lemieux",
+  "role": "Co-Founder and CEO, Vivid Machines",
+  "company": "Vivid Machines",
+  "company_is_current": true,
+  "location": "Canada",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "computer vision for vineyard crop monitoring",
+  "ai_maturity": "shipping",
+  "short_description": "Jenny Lemieux is co-founder and CEO of Vivid Machines, which sells an AI-powered computer vision camera for vineyards and orchards. A 2025 company article describes its use for vineyard disease management and canopy health.",
+  "source_urls": [
+   "https://www.vivid-machines.com/",
+   "https://www.vivid-machines.com/blog/early-detection-better-protection---ais-role-in-vineyard-disease-management-canopy-health"
+  ],
+  "first_seen": "2025-04-29",
+  "last_seen": "2025-04-29"
+ },
+ {
+  "name": "Fiona Turner",
+  "role": "Co-founder and CEO, Bitwise Agronomy",
+  "company": "Bitwise Agronomy",
+  "company_is_current": true,
+  "location": "Tasmania, Australia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "computer vision yield forecasting from farm video (GreenView)",
+  "ai_maturity": "shipping",
+  "short_description": "Co-founder and CEO of Bitwise Agronomy, whose GreenView product uses AI on video footage to forecast crop yield. AgriFutures lists wine grapes among the crops GreenView works with; the company's current About page focuses on berry growers. Dates are page metadata (AgriFutures 2024, About page modified June 2026).",
+  "source_urls": [
+   "https://agrifutures.com.au/people/fiona-turner/",
+   "https://bitwiseag.com/about/"
+  ],
+  "first_seen": "2024-04-26",
+  "last_seen": "2026-06-29"
+ },
+ {
+  "name": "Denham D'Silva",
+  "role": "CEO, Deep Liquid; founder, Barossa Valley Brewing",
+  "company": "Deep Liquid",
+  "company_is_current": true,
+  "location": "Barossa Valley, Australia",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "machine learning beer recipe design and drinker feedback analysis",
+  "ai_maturity": "shipping",
+  "short_description": "CEO of Deep Liquid and founder of Barossa Valley Brewing. Beer & Brewer reported in December 2026 that the brewery's Rodney IPA was developed by a model using 260,000 existing recipes and that Deep Liquid was formed in 2021 with machine intelligence experts. Deep Liquid's site describes the model as trained on over 200,000 recipes.",
+  "source_urls": [
+   "https://www.beerandbrewer.com/deep-liquid-brings-ai-innovation-to-brewing/",
+   "https://www.deepliquid.ai/"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "name": "Richard Green",
+  "role": "Professor of Computer Science and Software Engineering, University of Canterbury",
+  "company": "University of Canterbury",
+  "company_is_current": true,
+  "location": "Christchurch, New Zealand",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning 3d vine reconstruction for grape yield estimation and pruning",
+  "ai_maturity": "research",
+  "short_description": "Professor at the University of Canterbury heading its Computer Vision Research Lab. Rural Delivery (July 2025, month only) names Green as principal investigator of the Occlusion Project, which uses scanning robots and deep learning to estimate vineyard yield. Also a co-author of a 2026 paper on graph neural networks for grape vine pruning.",
+  "source_urls": [
+   "https://profiles.canterbury.ac.nz/Richard-Green",
+   "https://ruraldelivery.net.nz/posts/Estimating-Yield--UC-Vision",
+   "https://doi.org/10.1016/j.eswa.2025.129778"
+  ],
+  "first_seen": "2025-07-01",
+  "last_seen": "2026-03-01"
+ },
+ {
+  "name": "Oliver Batchelor",
+  "role": "Project Manager, Occlusion Project, University of Canterbury",
+  "company": "University of Canterbury",
+  "company_is_current": null,
+  "location": "Christchurch, New Zealand",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "gaussian splatting and deep learning models of grapevines",
+  "ai_maturity": "research",
+  "short_description": "Rural Delivery (July 2025, month only) names Dr Batchelor as University of Canterbury project manager on the Occlusion Project, a vineyard yield scanning robot using Gaussian splatting and deep learning. Also a co-author of a 2026 paper on automated grape vine pruning. Role not checked against a university staff page.",
+  "source_urls": [
+   "https://ruraldelivery.net.nz/posts/Estimating-Yield--UC-Vision",
+   "https://doi.org/10.1016/j.eswa.2025.129778"
+  ],
+  "first_seen": "2025-07-01",
+  "last_seen": "2026-03-01"
+ },
+ {
+  "name": "Henry Williams",
+  "role": "Senior Research Fellow, University of Auckland",
+  "company": "University of Auckland",
+  "company_is_current": true,
+  "location": "Auckland, New Zealand",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "robotic grape vine pruning",
+  "ai_maturity": "research",
+  "short_description": "Senior Research Fellow at the University of Auckland leading the Robot Learning Team at its robotics research centre (CARES). The staff page states Williams was technical lead on a project on grape vine pruning and fruit thinning. Co-author of a 2026 paper generating grape vine pruning solutions with graph neural networks.",
+  "source_urls": [
+   "https://profiles.auckland.ac.nz/henry-williams",
+   "https://doi.org/10.1016/j.eswa.2025.129778"
+  ],
+  "first_seen": "2026-03-01",
+  "last_seen": "2026-03-01"
+ },
+ {
+  "name": "Armin Werner",
+  "role": "Principal Science Advisor, Lincoln Agritech",
+  "company": "Lincoln Agritech",
+  "company_is_current": true,
+  "location": "Lincoln, New Zealand",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "ai and robotics for grape vine pruning",
+  "ai_maturity": "research",
+  "short_description": "Principal Science Advisor at Lincoln Agritech since joining in 2013, working on digital farming, sensors and AI for decision making. The vineyard link is co-authorship of a 2026 paper on graph neural networks for automated grape vine pruning.",
+  "source_urls": [
+   "https://lincolnagritech.co.nz/about-us/our-team/armin-werner/",
+   "https://doi.org/10.1016/j.eswa.2025.129778"
+  ],
+  "first_seen": "2026-03-01",
+  "last_seen": "2026-03-01"
+ },
+ {
+  "name": "Mark Whitty",
+  "role": "Adjunct Senior Lecturer, UNSW Sydney",
+  "company": "UNSW Sydney",
+  "company_is_current": true,
+  "location": "Sydney, Australia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "computer vision for grape yield estimation and vine measurement",
+  "ai_maturity": "research",
+  "short_description": "Adjunct Senior Lecturer in mechatronics at UNSW with research on digital viticulture. The staff page lists work on grape bunch detection, berry counting and yield estimation, including a Wine Australia funded yield project (2014 to 2017). Co-author of a 2026 paper on mapping vine leaf area from smartphone imagery.",
+  "source_urls": [
+   "https://www.unsw.edu.au/staff/mark-whitty",
+   "https://doi.org/10.1155/ajgw/4187566"
+  ],
+  "first_seen": "2026-03-29",
+  "last_seen": "2026-03-29"
+ },
+ {
+  "name": "Paul Petrie",
+  "role": "Principal Scientist Viticulture, South Australian Research and Development Institute",
+  "company": "South Australian Research and Development Institute",
+  "company_is_current": true,
+  "location": "Adelaide, Australia",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "smartphone and camera imaging of vineyards",
+  "ai_maturity": "research",
+  "short_description": "Principal Scientist in viticulture and program leader at SARDI, previously National Viticulturist at Treasury Wine Estates (2011 to 2015). The profile describes smartphone and action camera systems for vine water status and trunk disease. Co-author of a 2021 paper on instance segmentation of stomata and a 2026 paper mapping vine leaf area from smartphone images.",
+  "source_urls": [
+   "https://researchers.adelaide.edu.au/profile/paul.petrie",
+   "https://doi.org/10.1155/ajgw/4187566"
+  ],
+  "first_seen": "2026-03-29",
+  "last_seen": "2026-03-29"
+ },
+ {
+  "name": "Erik Schartner",
+  "role": "Researcher, Adelaide University",
+  "company": "Adelaide University",
+  "company_is_current": true,
+  "location": "Adelaide, Australia",
+  "linkedin": null,
+  "vertical": "whiskey",
+  "verticals": [
+   "whiskey"
+  ],
+  "ai_use_case": "machine learning identification of whisky from portable raman spectra",
+  "ai_maturity": "research",
+  "short_description": "Researcher at Adelaide University and co-author of a 2024 paper on learning algorithms for identifying whisky with portable Raman spectroscopy. The profile page was read for name and institution only.",
+  "source_urls": [
+   "https://researchers.adelaide.edu.au/profile/erik.schartner",
+   "https://doi.org/10.1016/j.crfs.2024.100729"
+  ],
+  "first_seen": "2024-04-01",
+  "last_seen": "2024-04-01"
+ },
+ {
+  "name": "Filipe Neves dos Santos",
+  "role": "Assistant Professor, University of Porto (FEUP); Senior Researcher, INESC TEC",
+  "company": "INESC TEC",
+  "company_is_current": true,
+  "location": "Porto, Portugal",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "vineyard robotics and grapevine flower estimation",
+  "ai_maturity": "research",
+  "short_description": "Founded and leads the TRIBE Lab for robotics and IoT in precision agriculture at INESC TEC, with work on field robots, perception and AI for steep-slope terrain. Co-author of a 2025 paper using computer vision to segment grapevine inflorescences and estimate flower numbers.",
+  "source_urls": [
+   "https://inesctec.pt/en/people/filipe-neves-santos",
+   "https://doi.org/10.1016/j.atech.2024.100690"
+  ],
+  "first_seen": "2025-03-01",
+  "last_seen": "2025-03-01"
+ },
+ {
+  "name": "Joaquim J. Sousa",
+  "role": "Senior Researcher, INESC TEC; Assistant Professor, University of Tras-os-Montes and Alto Douro",
+  "company": "University of Tras-os-Montes and Alto Douro",
+  "company_is_current": true,
+  "location": "Vila Real, Portugal",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning on uav imagery of vineyards",
+  "ai_maturity": "research",
+  "short_description": "Senior researcher at INESC TEC's CRIIS centre and assistant professor at UTAD. Co-author of work on deep learning grapevine segmentation in drone imagery, grapevine row detection and remote sensing of grapevine disease.",
+  "source_urls": [
+   "https://inesctec.pt/pt-PT/pessoas/joaquim-jo-o-sousa",
+   "https://doi.org/10.3390/s24248172",
+   "https://doi.org/10.1016/j.compag.2024.109372"
+  ],
+  "first_seen": "2024-11-01",
+  "last_seen": "2025-11-12"
+ },
+ {
+  "name": "Antonio Cunha",
+  "role": "Senior Researcher, INESC TEC; Associate Professor, University of Tras-os-Montes and Alto Douro",
+  "company": "University of Tras-os-Montes and Alto Douro",
+  "company_is_current": true,
+  "location": "Vila Real, Portugal",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning for grapevine variety identification",
+  "ai_maturity": "research",
+  "short_description": "Senior researcher at INESC TEC's CRIIS centre and associate professor at UTAD. Co-author of a 2024 systematic review of deep learning and machine learning for identifying grapevine varieties.",
+  "source_urls": [
+   "https://inesctec.pt/pt-PT/pessoas/ant-nio-cunha",
+   "https://doi.org/10.3390/agriengineering6040277"
+  ],
+  "first_seen": "2024-12-16",
+  "last_seen": "2024-12-16"
+ },
+ {
+  "name": "Mario Cunha",
+  "role": "Senior Researcher, INESC TEC; Full Professor, Faculty of Sciences, University of Porto",
+  "company": "University of Porto",
+  "company_is_current": true,
+  "location": "Porto, Portugal",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "computer vision for grapevine flower estimation",
+  "ai_maturity": "research",
+  "short_description": "Full professor at the Faculty of Sciences of the University of Porto and senior researcher at INESC TEC, whose project list includes VineShieldDT. Senior author on a 2025 paper using computer vision to segment grapevine inflorescences and estimate flower numbers.",
+  "source_urls": [
+   "https://inesctec.pt/pt-PT/pessoas/m-rio-cunha",
+   "https://doi.org/10.1016/j.atech.2024.100690"
+  ],
+  "first_seen": "2025-03-01",
+  "last_seen": "2025-03-01"
+ },
+ {
+  "name": "Luis Padua",
+  "role": "Researcher, CITAB, University of Tras-os-Montes and Alto Douro",
+  "company": "University of Tras-os-Montes and Alto Douro",
+  "company_is_current": null,
+  "location": "Vila Real, Portugal",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "remote sensing and image data for grapevine disease and vineyard rows",
+  "ai_maturity": "research",
+  "short_description": "Researcher affiliated with CITAB at UTAD. Lead or senior author on papers on grapevine row detection from aerial imagery, remote sensing tools for grapevine disease and a labelled leaf image dataset of grapevine disease symptoms.",
+  "source_urls": [
+   "https://doi.org/10.3390/s24248172",
+   "https://doi.org/10.1016/j.compag.2024.109372",
+   "https://doi.org/10.1016/j.dib.2026.112743"
+  ],
+  "first_seen": "2024-11-01",
+  "last_seen": "2026-06-01"
+ },
+ {
+  "name": "Ines Hernandez",
+  "role": "Researcher, Televitis Research Group, University of La Rioja",
+  "company": "University of La Rioja",
+  "company_is_current": null,
+  "location": "Logrono, Spain",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning for in-field grapevine disease detection",
+  "ai_maturity": "research",
+  "short_description": "Researcher in the Televitis group at the University of La Rioja and ICVV. First author of a 2024 paper on detecting and locating grapevine disease symptoms with explainable deep learning and co-author of 2025 work on early detection of grapevine inflorescences.",
+  "source_urls": [
+   "https://doi.org/10.1016/j.compag.2024.109478",
+   "https://doi.org/10.3390/agriculture15141495"
+  ],
+  "first_seen": "2024-11-01",
+  "last_seen": "2025-07-11"
+ },
+ {
+  "name": "Sergio Velez",
+  "role": "Researcher, JRU Drone Technology, University of Burgos",
+  "company": "University of Burgos",
+  "company_is_current": null,
+  "location": "Burgos, Spain",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "uav imagery and ai for grape detection and vineyard management",
+  "ai_maturity": "research",
+  "short_description": "Researcher in the Drone Technology joint research unit at the University of Burgos on a Beatriz Galindo distinguished researcher contract. First author of a 2025 framework using drone video to train smartphone-based grape detection and co-author of a 2025 OENO One paper on image analysis of grape bunch weight.",
+  "source_urls": [
+   "https://oeno-one.eu/article/view/9309",
+   "https://doi.org/10.1016/j.heliyon.2025.e42525"
+  ],
+  "first_seen": "2025-02-01",
+  "last_seen": "2025-06-16"
+ },
+ {
+  "name": "Luca Ghiani",
+  "role": "Researcher, Department of Biomedical Sciences, University of Sassari",
+  "company": "University of Sassari",
+  "company_is_current": null,
+  "location": "Sassari, Italy",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning detection of vineyard diseases and pests",
+  "ai_maturity": "research",
+  "short_description": "Researcher at the University of Sassari and its innovative agriculture centre. First author of a 2025 paper on automated detection of downy and powdery mildew symptoms in vineyards and co-author of 2026 work detecting grapevine hopperburn with deep learning.",
+  "source_urls": [
+   "https://doaj.org/api/search/articles/doi:10.1016%2Fj.atech.2025.100877",
+   "https://doaj.org/api/search/articles/doi:10.1016%2Fj.atech.2026.102576"
+  ],
+  "first_seen": "2025-08-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "name": "Filippo Gambella",
+  "role": "Researcher, University of Sassari",
+  "company": "University of Sassari",
+  "company_is_current": null,
+  "location": "Sassari, Italy",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning and uav tools for vineyard management",
+  "ai_maturity": "research",
+  "short_description": "University of Sassari researcher and senior author of 2025 and 2026 papers using deep learning to detect downy mildew, powdery mildew and hopperburn symptoms in vineyards.",
+  "source_urls": [
+   "https://doaj.org/api/search/articles/doi:10.1016%2Fj.atech.2025.100877",
+   "https://doaj.org/api/search/articles/doi:10.1016%2Fj.atech.2026.102576"
+  ],
+  "first_seen": "2025-08-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "name": "Lucas Mohimont",
+  "role": "Researcher, LICIIS, University of Reims Champagne-Ardenne (2023; current role not confirmed)",
+  "company": "University of Reims Champagne-Ardenne",
+  "company_is_current": null,
+  "location": "Reims, France",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "deep learning for post-harvest grape disease detection",
+  "ai_maturity": "research",
+  "short_description": "Published from the LICIIS laboratory at the University of Reims Champagne-Ardenne in 2022 and 2023 on lightweight CNN and deep learning models that detect grape diseases after harvest. No newer source was found, so the role may be past.",
+  "source_urls": [
+   "https://doi.org/10.3233/aise220029",
+   "https://doi.org/10.3233/aise230025"
+  ],
+  "first_seen": "2022-06-14",
+  "last_seen": "2023-06-22"
+ },
+ {
+  "name": "Russ Clarke",
+  "role": "Co-founder, Amity Brew Co",
+  "company": "Amity Brew Co",
+  "company_is_current": true,
+  "location": "Leeds, United Kingdom",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "ai assistant queries and live dashboards on brewery management data",
+  "ai_maturity": "pilot",
+  "short_description": "Co-founder of Amity Brew Co in Yorkshire. In a joint talk recorded at the 2026 Brewers Congress, Clarke explained how AI assistants such as Claude can be connected to brewery software such as Breww to question a brewery's own data. The talk also showed live dashboards and warned that AI outputs can be wrong and need checking.",
+  "source_urls": [
+   "https://www.brewersjournal.info/241-using-ai-to-your-advantage-in-the-brewhouse/",
+   "https://www.brewersjournal.info/amity-brew-co-celebrates-one-year-at-new-facility/"
+  ],
+  "first_seen": "2026-08-06",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "name": "Andy Parker",
+  "role": "Founder, Elusive Brewing",
+  "company": "Elusive Brewing",
+  "company_is_current": true,
+  "location": "Finchampstead, United Kingdom",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "ai assistant queries and live dashboards on brewery management data",
+  "ai_maturity": "pilot",
+  "short_description": "Founder of Elusive Brewing in Finchampstead, Berkshire. Parker was listed for a Brewers Congress talk titled AI and its role in your brewery. In the joint talk recorded at the 2026 Congress, Parker explained how AI assistants such as Claude can be connected to brewery software such as Breww to question a brewery's own data.",
+  "source_urls": [
+   "https://www.brewersjournal.info/241-using-ai-to-your-advantage-in-the-brewhouse/",
+   "https://www.brewersjournal.info/andy-parker-elusive-brewing/"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "name": "Natalia Efremova",
+  "role": "Lecturer in Digital Economy, Queen Mary University of London",
+  "company": "Queen Mary University of London",
+  "company_is_current": null,
+  "location": "London, United Kingdom",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "vineyard detection from satellite imagery with transformer models",
+  "ai_maturity": "research",
+  "short_description": "Machine learning researcher listed by Queen Mary University of London as a lecturer in Digital Economy in 2023, with work on AI and satellite imagery for agriculture. Co-author of a 2025 EGU abstract on detecting vineyards from multitemporal Sentinel-2 images with a Transformer model. A 2025 IGARSS paper on Sentinel-2 forecasting also gives Queen Mary and the Alan Turing Institute as affiliations.",
+  "source_urls": [
+   "https://www.qmul.ac.uk/deri/news-and-events/events-2026/items/deri-seminar-with-natalia-efremova-leveraging-ai-and-satellite-imagery-for-sustainable-agriculture.html",
+   "https://doi.org/10.5194/egusphere-egu24-20025",
+   "https://doi.org/10.1109/igarss55030.2025.11242724"
+  ],
+  "first_seen": "2023-02-09",
+  "last_seen": "2025-08-03"
+ },
+ {
+  "name": "Weiying Zhao",
+  "role": "Researcher, Deep Planet",
+  "company": "Deep Planet",
+  "company_is_current": null,
+  "location": "London, United Kingdom",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "vineyard detection and satellite imagery forecasting",
+  "ai_maturity": "research",
+  "short_description": "First author of a 2025 EGU abstract on detecting vineyards from multitemporal Sentinel-2 images with a Transformer model. First author of a 2025 IGARSS paper on predicting Sentinel-2 imagery with an attention BiLSTM, which gives Deep Planet, London as the affiliation. The sources give no job title.",
+  "source_urls": [
+   "https://doi.org/10.5194/egusphere-egu24-20025",
+   "https://doi.org/10.1109/igarss55030.2025.11242724"
+  ],
+  "first_seen": "2025-01-20",
+  "last_seen": "2025-08-03"
+ },
+ {
+  "name": "Marc Cavazza",
+  "role": "Researcher, National Institute of Informatics",
+  "company": "National Institute of Informatics",
+  "company_is_current": null,
+  "location": "Tokyo, Japan",
+  "linkedin": null,
+  "vertical": "beer",
+  "verticals": [
+   "beer"
+  ],
+  "ai_use_case": "evolutionary computation to optimise beer recipes against organoleptic targets",
+  "ai_maturity": "research",
+  "short_description": "Co-author with Mohammad Majid al-Rifaie of the University of Greenwich of 2022 work that uses swarm intelligence and evolutionary computation to optimise the organoleptic properties of beer in simulation. The work appears in the journal Foods and at the GECCO conference. Both give the National Institute of Informatics, Tokyo as the affiliation.",
+  "source_urls": [
+   "https://www.mdpi.com/2304-8158/11/3/351",
+   "https://doi.org/10.1145/3520304.3529017"
+  ],
+  "first_seen": "2022-01-26",
+  "last_seen": "2022-07-09"
+ },
+ {
+  "name": "Chang Liu",
+  "role": "CEO, Extend Robotics",
+  "company": "Extend Robotics",
+  "company_is_current": true,
+  "location": "United Kingdom",
+  "linkedin": null,
+  "vertical": "wine",
+  "verticals": [
+   "wine"
+  ],
+  "ai_use_case": "robotic grape harvesting with vr teleoperation and ai ripeness sensing",
+  "ai_maturity": "pilot",
+  "short_description": "Named as CEO of Extend Robotics on the company's own site. A 2024 company post by Liu describes a project with Queen Mary University of London that brings robotic grape picking, with AI-driven visual ripeness sensors, to Saffron Grange vineyard in Essex.",
+  "source_urls": [
+   "https://www.extendrobotics.com/agriculture",
+   "https://www.extendrobotics.com/post/revolutionising-grape-harvesting-with-extend-robotics-an-agricultural-innovation-case-study"
+  ],
+  "first_seen": "2024-11-14",
+  "last_seen": "2024-11-14"
  }
 ]
