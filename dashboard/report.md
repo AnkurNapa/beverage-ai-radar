@@ -1,6 +1,6 @@
 # Beverage-AI Landscape Radar
 
-Snapshot: 2026-12-06. 1813 active, 342 dormant.
+Snapshot: 2026-12-28. 1813 active, 342 dormant.
 
 ## Active companies
 
